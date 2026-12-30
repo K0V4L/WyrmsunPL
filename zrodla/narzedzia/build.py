@@ -46,6 +46,7 @@ for s,t in T.items():
     h=cat[s].split(':')[0]
     if h in OKC and s!=t and ids[s]!=948 and not s.startswith('- '):
         assert '\t' not in s+t; rows.append((s,t))
+rows=[r for r in rows if r[0] not in ("only","true","false")]  # wartosci sterujace w ui.lua
 open(OUT+'teksty.tsv','w',encoding='utf8').write(''.join(f'{a}\t{b}\n' for a,b in sorted(rows)))
 print('teksty',len(rows))
 # zmiany wierszowe

@@ -96,7 +96,7 @@ my $str = qr/(?:[^"\\]|\\.)*/s;
 my $lstr = qr/(?:[^"\\\n]|\\.)*/;
 
 my ($ntext, $nline, $nfile, @warn) = (0, 0, 0);
-sub lookup { my ($s) = @_; my $k = $s; $k =~ s/\\'/'/g; return undef unless exists $text{$k}; ++$ntext; return $text{$k} }
+sub lookup { my ($s) = @_; my $k = $s; $k =~ s/\\'/'/g; return undef if $k =~ /^(?:only|true|false)\z/ || !exists $text{$k}; ++$ntext; return $text{$k} }
 
 my %files = map { $_ => 1 } keys %lines;
 find({ no_chdir => 1, wanted => sub {
@@ -142,7 +142,13 @@ for my $f (sort keys %files) {
 	}
 
 	if ($t ne $orig) { install($f, $orig, $t); ++$nfile }
-	elsif (exists $done{$f}) { delete $done{$f}; save_list() }
+	elsif (exists $done{$f}) {
+		# poprzednia wersja spolszczenia zmieniała ten plik, a ta już nie: wraca oryginał
+		spew("$game/$f", $orig) if slurp("$game/$f") ne $orig;
+		unlink "$bak/$f";
+		delete $done{$f};
+		save_list();
+	}
 }
 
 install('translations/wyr-pl.po', original('translations/wyr-pl.po'), slurp("$src/wyr-pl.po"));

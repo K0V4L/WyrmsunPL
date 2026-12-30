@@ -209,7 +209,7 @@
 208|Zaznacz
 209|~<Wydarzenie: %s~>
 210|Cykl:
-211|Szybkość:
+211|Tempo:
 212|Nie można budować w innym świecie
 213|%s nie może upuścić: %s.
 214|Posiadasz ~<%d~> × %s
@@ -350,11 +350,11 @@
 349|Przetwarzanie drewna:
 350|Przetwarzanie kamienia:
 351|Przetwarzanie żelaza:
-352|Obrażenia:
+352|Atak:
 353|Celność:
 354|Zasięg:
 355|Wzrok:
-356|Poziom:
+356|Poz.:
 357|Cecha:
 358|Pancerz:
 359|Unik:

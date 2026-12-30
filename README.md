@@ -23,7 +23,7 @@ Uruchom tak samo `Odinstaluj spolszczenie.command`. Oryginalne pliki wrócą z k
 
 - dzieła literackie w encyklopedii (Edda, sagi i podobne, około 310 tysięcy znaków),
 - większość nazw miejsc i imion oraz obce tytuły zadań,
-- kilka komunikatów wpisanych na stałe w program, np. cele „Own the … settlement” na mapie.
+- kilka komunikatów wpisanych na stałe w program, np. cele „… must survive” i „Own the … settlement” na mapie.
 
 W grze wieloosobowej wszyscy gracze powinni mieć te same pliki, więc przed grą z osobami bez spolszczenia lepiej je odinstalować.
 

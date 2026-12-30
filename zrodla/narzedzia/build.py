@@ -47,7 +47,14 @@ for s,t in T.items():
     if h in OKC and s!=t and ids[s]!=948 and not s.startswith('- '):
         assert '\t' not in s+t; rows.append((s,t))
 rows=[r for r in rows if r[0] not in ("only","true","false")]  # wartosci sterujace w ui.lua
-open(OUT+'teksty.tsv','w',encoding='utf8').write(''.join(f'{a}\t{b}\n' for a,b in sorted(rows)))
+# dialogi i cele kampanii ze skryptow lua (tr/L*.tsv: oryginal, tlumaczenie)
+import glob
+L={}
+for f in sorted(glob.glob('/tmp/w/tr/L*.tsv')):
+    for l in rd(f).splitlines():
+        a,b=l.split('\t'); L[a.replace("\\'","'")]=b
+rows=[(a,b,'') for a,b in rows if a not in L]+[(a,b,'\tk' if len(a.split())<4 else '') for a,b in L.items()]
+open(OUT+'teksty.tsv','w',encoding='utf8').write(''.join(f'{a}\t{b}{k}\n' for a,b,k in sorted(rows)))
 print('teksty',len(rows))
 # zmiany wierszowe
 E={}

@@ -81,8 +81,9 @@ sub install {
 
 print "Folder gry: $game\n";
 
-my %text;
-for (split /\n/, slurp("$src/teksty.tsv")) { my ($a, $b) = split /\t/; $text{$a} = $b }
+# znacznik "k": krótki tekst (cel zadania, opcja dialogu), podmieniany w całych skryptach
+my (%text, %short);
+for (split /\n/, slurp("$src/teksty.tsv")) { my ($a, $b, $k) = split /\t/; $text{$a} = $b; $short{$a} = 1 if $k }
 
 my %lines;
 for (split /\n/, slurp("$src/wiersze.tsv")) {
@@ -138,7 +139,7 @@ for my $f (sort keys %files) {
 	} elsif ($f !~ m{^interface/}) {
 		$t =~ s{(\b$luakeys\s*=\s*(?:_\()?")($lstr)(")}{ my ($a, $s, $c) = ($1, $2, $3); my $r = lookup($s); $a . (defined $r ? $r : $s) . $c }ge;
 		# pełne zdania w pozostałych miejscach skryptów (porady, dialogi, zdarzenia)
-		$t =~ s{(")($lstr)(")}{ my ($a, $s, $c) = ($1, $2, $3); my $r = $s =~ /^\S+(?: +\S+){3,}/ ? lookup($s) : undef; $a . (defined $r ? $r : $s) . $c }ge;
+		$t =~ s{(")($lstr)(")}{ my ($a, $s, $c) = ($1, $2, $3); my $r = $short{$s} || $s =~ /^\S+(?: +\S+){3,}/ ? lookup($s) : undef; $a . (defined $r ? $r : $s) . $c }ge;
 	}
 
 	if ($t ne $orig) { install($f, $orig, $t); ++$nfile }

@@ -637,7 +637,7 @@ msgid "Cycle:"
 msgstr "Cykl:"
 
 msgid "Speed:"
-msgstr "Szybkość:"
+msgstr "Tempo:"
 
 msgid "Cannot build in another world"
 msgstr "Nie można budować w innym świecie"
@@ -1051,7 +1051,7 @@ msgid "Iron Processing:"
 msgstr "Przetwarzanie żelaza:"
 
 msgid "Damage:"
-msgstr "Obrażenia:"
+msgstr "Atak:"
 
 msgid "Accuracy:"
 msgstr "Celność:"
@@ -1063,7 +1063,7 @@ msgid "Sight:"
 msgstr "Wzrok:"
 
 msgid "Level:"
-msgstr "Poziom:"
+msgstr "Poz.:"
 
 msgid "Trait:"
 msgstr "Cecha:"

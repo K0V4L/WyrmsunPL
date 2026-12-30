@@ -1,0 +1,112 @@
+4199|Piękna statuetka
+4200|Jeden z naszych mistrzów brązownictwa w miejscu [unit.name] wykonał piękną statuetkę! To niezwykłe arcydzieło przyciągnęło wzrok wielu i osiągnie dobrą cenę.
+4202|Obfite żniwa
+4203|Radujcie się, tegoroczne żniwa były wyjątkowo obfite! Nasi rolnicy zwożą nadwyżki na targ i sprzedają je z zyskiem.
+4205|+100 ~<miedzi~> za każdą farmę
+4206|Bójka w koszarach
+4207|Wśród szkolonych rekrutów wybuchła bójka ([unit.name])! Zaczęło się od niefortunnego żartu, ktoś poczuł się urażony i wkrótce poszły w ruch pięści. Miejscowy dowódca donosi, że potrzebuje pieniędzy na naprawę szkód, a także drewna na nowe meble w miejsce połamanych.
+4209|Olbrzymi grzyb
+4210|Wyhodowano olbrzymiego grzyba ([unit.name])! Na miejscowym konkursie bez trudu zdobył nagrodę dla największego okazu, a jego sława zaczęła się szerzyć. Kilku bogaczy, ciekawych jego smaku, złożyło hojne oferty, więc grzyba da się sprzedać z dobrym zyskiem.
+4212|Wspaniały stół
+4213|Jeden z naszych mistrzów ciesielskich wykonał przewspaniały stół ([unit.name])! Piękny mebel zachwycił wielu i osiągnie dobrą cenę.
+4214|Zakaz jedzenia koniny
+4215|Zebrany w Mercji synod zakazał dawnego zwyczaju jedzenia koniny, uznając go za niezgodny z nauką chrześcijańską.
+4216|Fridfrode, przyjacielu, nareszcie znów się spotykamy!
+4217|Fiolnerze, witaj w moim domu!
+4218|Frode miał wielki dom, a w nim olbrzymią kadź, wysoką na wiele łokci i zbitą z potężnych bali. Stała w dolnej izbie. Nad nią był strych z otworem w podłodze, przez który wlewano do kadzi trunek. Kadź pełna była niezwykle mocnego miodu.
+4219|Wieczorem zaprowadzono Fiolnera i jego świtę na sąsiedni strych, by się przespali. W nocy wyszedł na galerię, szukając wychodka, a był bardzo senny i okrutnie pijany. Wracając do siebie, poszedł galerią do drzwi innego strychu, wszedł do środka i noga mu się omsknęła...
+4220|~<*Test poziomu nieudany*~>
+4221|...i Fiolner wpadł do kadzi z miodem i utonął.
+4222|W dworze Frodego straszne słowo,\nZłowieszczy głos rozbrzmiewał ową\nNocą, gdy krzyk zwiastował zgon,\nUsłyszał go Frodego dom.\nA gdy Frode przybył śmiały,\nFiolner, wódz Szwedów okazały,\nW dworze Frodego tonął już\nW morzu bez wiatru i bez burz.
+4223|~<*Test poziomu udany*~>
+4224|...ale Fiolner złapał równowagę. I to w samą porę, jak zaraz się zorientował, bo o mało nie wpadł do kadzi z miodem i nie utonął.
+4225|Ależ to było dobre piwo... i cóż za niezwykły kamień tu widzę... jest wielki jak dom!
+4226|...a pod nim siedzi krasnolud?!
+4227|Ano. A ty kto?
+4228|Jestem Svegdir, król Szwedów z rodu Ynglingów. Ślubowałem odnaleźć siedzibę Odyna w Asgardzie.
+4229|No to żeś ją znalazł. Jest tu most między światami: wystarczy wejść w kamień, a wyjdziesz w Asgardzie. Widzisz? Tu jest ukryte wejście. Zwykle nie da się z niego skorzystać, ale z czasem posiadłem magię, która mi na to pozwala.
+4230|Svegdir wbiegł do kamienia, a ten natychmiast się za nim zamknął.
+4231|Głupi człowiek! Owszem, jest tu portal, ale wiedzie do okrutnego świata Jotunheimu... Nie ma jednak obaw: jego dusza wkrótce spotka Odyna, tak jak pragnął, gdy tylko ettiny rozprawią się z ciałem!
+4232|Krasnolud, co z Durina rodu\nW skałach unika dnia i słońca wschodu,\nPodstępnie zwiódł Svegdira śmiałego:\nKról dał wiarę słowom jego.\nBez trwogi bohater naprzód bieży,\nW kamiennej paszczy progi wchodzi świeże:\nRozwarła się, zamknęła – przepadł on\nW sali Saekmime, gdzie olbrzymów tron.
+4233|Coś tu nie gra... krasnolud nie mówi całej prawdy.
+4234|Chętnie wejdę w kamień, krasnoludzie, ale dopiero po tobie.
+4235|Niestety, nie potrzebuję podróżować do tamtej krainy.
+4236|To była pułapka, prawda? Gotuj się na śmierć, stworze!
+4237|[unit.name], w trudach podróży, dociera do pięknie zbudowanego gospodarstwa i zastanawia się, czy można tu przenocować. Przy zabudowaniach siwy, brodaty starzec rąbie drewno. [unit.simple_name] wita go jako ojca domu i pyta o nocleg. Starzec odpowiada, że to nie on jest ojcem domu i że trzeba pójść do kuchni i zapytać jego ojca.
+4238|[unit.simple_name] wchodzi do kuchni i widzi przy palenisku człowieka starszego niż poprzedni. Zadaje mu to samo pytanie, ale starzec odpowiada, że on także nie jest ojcem domu i że trzeba zapytać jego ojca, który siedzi w izbie.
+4239|[unit.simple_name] wchodzi do izby i widzi przy stole jeszcze starszego człowieka, drżącego z zimna. Pyta, czy można przenocować w domu po trudach podróży. Starzec odkłada wielką księgę, którą czytał, i odpowiada, że nie jest ojcem domu. Każe porozmawiać ze swoim ojcem, który siedzi na drewnianej ławie.
+4240|[unit.simple_name] wchodzi do izby i widzi przy stole jeszcze starszego człowieka, drżącego z zimna. Pyta, czy można przenocować w domu po trudach podróży. Starzec odpowiada, że nie jest ojcem domu, i każe porozmawiać ze swoim ojcem, który siedzi na drewnianej ławie.
+4241|[unit.simple_name] podchodzi do ławy i znajduje na niej jeszcze starszego człowieka, skulonego, o drżących dłoniach. Łagodnie prosi o nocleg, ale starzec odpowiada, że on też nie jest ojcem domu i że trzeba porozmawiać z jego ojcem, który leży w łóżku.
+4242|W łóżku leży bardzo stary człowiek. [unit.simple_name] pyta go, czy można spędzić noc w domu. Starzec prawie się nie rusza, żywe są tylko jego wielkie oczy. Mówi, że on także nie jest ojcem domu i że trzeba porozmawiać z jego ojcem, który leży w kołysce.
+4243|[unit.simple_name] podchodzi do kołyski i patrzy na leżącego w niej maleńkiego, niezmiernie starego człowieka. Słyszy ciche pokasływanie i pyta, czy po trudach podróży można zatrzymać się w domu. Starzec długo nie odpowiada, a w końcu mówi, że on również nie jest ojcem domu, i każe porozmawiać ze swoim ojcem, który siedzi w rogu wiszącym na ścianie.
+4244|[unit.simple_name] rozgląda się po ścianie i po chwili znajduje róg. Zagląda do środka i odkrywa maleńkiego, prastarego człowieczka, tak zniedołężniałego, że ledwie przypomina człowieka. W przestrachu krzykiem pyta go, czy można przenocować w domu. Ojciec domu zgadza się na nocleg i czule mówi do gościa „maleństwo”.
+4246|+100 PD oraz pełne PŻ i mana. Otrzymuje: [unit.name]
+4247|Na dalekiej północy boga Freya zwano też innym imieniem: Yngve. Jeszcze długo potem uchodziło ono w Szwecji za zaszczytne, dlatego potomków rodu, który się od niego wywodził, nazywano Ynglingami. Jeden z nich, Fiolner, objął władzę nad Szwecją i starał się doprowadzić ją do wielkości, gromadząc potęgę i bogactwa...
+4248|Zakrzywione miecze
+4249|Jeden z naszych rzemieślników wykuł dwa zakrzywione miecze z brązu i na jednym wyrył wizerunek okrętu. Choć nie nadają się zbytnio do walki, zdobią ceremonie i przynoszą właścicielowi prestiż.
+4250|Słoneczny rydwan
+4251|Jeden z naszych rzemieślników wykonał z brązu delikatną figurkę słonecznego rydwanu. Przedstawia boskiego konia, który niesie słońce w wiecznej podróży po niebie.
+4253|Mój pan, bóg Thunraz, wyjawił mi, że na wschodzie leży wyspa. Mam tam rozpalić swoje ognisko i sprowadzić na nią ludzkie życie.
+4254|Nareszcie mój dwór jest gotowy. Ale to nie wystarczy. Ślubowałem służyć Thunrazowi i jeśli to ma być mój dom, na wyspie musi stanąć także świątynia boga.
+4255|Świątynia Thunraza jest ukończona. Odtąd moc boga będzie chronić tę wyspę.
+4256|Naszym ludziom dobrze się na wyspie wiedzie i jest ich coraz więcej... Wkrótce będziemy musieli zasiedlić nowe ziemie, inaczej wyspa się przeludni. Słyszałem pogłoski o żyznych wybrzeżach nad rzeką, za morzem, na południu...
+4257|Znam równie dobrze jak ty, drogi Konradzie, ogrom mojego zadania. Gdziekolwiek się zwrócę, widzę trudności, a każda wymaga niemal nadludzkich zdolności. Niemcy i Italia, tak od siebie oddalone, tkwią w rozpaczliwych zawikłaniach, czuję jednak, że mam dość siły i odwagi, by stawić temu czoło i sprostać wysokiej godności.
+4258|Książęta byli tego pewni, gdy cię wybierali.
+4259|Z bożą pomocą okażę się godny ich zaufania. Dzieje naszego ludu uczą, że człowiek powołany do wielkich zadań, który pokłada ufność w Bogu, jest pewnym przewodnikiem i obrońcą ludu i często w krótkim czasie dokonuje wielkich rzeczy. Niezrównany Karol Wielki zjednoczył wszystkie stany w potężną całość, zmusił najbardziej krnąbrnych do uznania swej władzy, w jednym pokoleniu wykorzenił pogaństwo, naprawił obyczaje ludu wspaniałą nauką chrześcijańską i ustanowił dobrze urządzone Cesarstwo.
+4260|Później, gdy książęta nie umieli skorzystać z jego dzieła, gdy bratobójcze walki pochłonęły najlepszych i spustoszyły kraj, przez wiele lat znosili tę hańbę i uginali karki pod jarzmem barbarzyńskich Madziarów – aż przyszedł niezrównany Henryk, z dawną powagą i dawnymi cnotami, i sprawił, że barbarzyńcy drżeli na samo imię Niemiec.
+4261|Jak wiernie przechowujesz w pamięci czyny wielkich!
+4262|Tak, ślubowałem, że ci mężowie, a nade wszystko Karol, szlachetny twórca niemieckiej potęgi, przez świat nazwany Wielkim, a przez Kościół wyniesiony, będą mi stałym wzorem. Władza niemiecka znów zatriumfuje, a niemieckie Cesarstwo rozkwitnie jak za dawnych dni.
+4263|A jednak ileż przeszkód stoi na drodze do tego dzieła!
+4264|Karol także napotykał przeszkody, i to z pewnością nie mniejsze, a jednak w końcu je pokonał. Znalazł najskuteczniejsze lekarstwa na zło swoich czasów i my musimy zrobić to samo.
+4265|Ale dziś zło jest zupełnie inne.
+4266|Myślę, że bardzo podobne. On musiał złamać potęgę wielkich książąt i osłonić prosty lud, a to właśnie musimy zrobić i my.
+4267|Pierwsze zadanie może być niewykonalne, bo niezwykle trudno orzec, co książęta słusznie odziedziczyli, a co sobie przywłaszczyli.
+4268|W takich wypadkach będziemy musieli zapobiec dalszemu wzrostowi ich potęgi – takiego lekarstwa próbował już Henryk. Wielkie miasta ze swoim rzemiosłem i handlem, gdzie sztuki i nauki uprawia się pilniej niż w niejednym rycerskim zamku, muszą użyć bogactwa i siły, by poskromić zuchwalstwo i karać łamanie praw. Dzięki temu będą mogły pomagać sobie nawzajem i same rządzić swoimi sprawami. Z pewnością lepiej wiedzą, co im służy, niż ktoś daleki, kto nie zna ich położenia.
+4269|To mocno wpłynie na powszechny dobrobyt.
+4270|Zaiste. Cesarz znajdzie w każdym mieście gotową siłę, która ukarze tych, co dziś bezkarnie łamią prawo. Władza strzegąca prawa jest dziś tak daleko, że uchodzą z łupem za bezpieczne mury.
+4271|A co z ludźmi na wsi?
+4272|Oni także muszą mieć ochronę prawa i nikt nie może samowolnie nimi rządzić.
+4273|Wybacz, szlachetny panie. Włoskie miasta same rządzą swoimi sprawami. Możni odziedziczyli swoje dobra po przodkach i swobodnie obcują z prostym ludem, a jednak miasta te nie zaznają błogosławieństw wolności.
+4274|To prawda, ale mylnie pojmują swoje położenie i dobro. Śnią o sławie starożytnego Rzymu, lecz nie mają najmniejszego pojęcia o jego wzniosłych cnotach. Gdzie znajdziesz tam Mucjusza, Fabrycjusza czy Cyncynata? Za to na każdym kroku trafisz na Katylinę, Nerona albo Heliogabala. „Wolność dla nas, dla innych żadna” – oto dewiza miast lombardzkich, tak samo jak Rzymu. To jest przyczyna ich upadku.
+4275|I spodziewasz się utrzymać tam silną władzę?
+4276|Z bożą pomocą – tak. Poskromię ich zuchwalstwo, ale przyznam im wszystkie prawa zapisane w przywilejach. Jeśli będę żądał tylko tego, co należy się władcy, bronił słabych przed silnymi i rządził stanowczo i rozważnie, może się to udać.
+4277|Czy rozważyłeś jednak, jakie przeszkody mogą ci postawić władze świeckie i duchowne? Jeśli te drugie zwrócą się przeciw tobie, przekonasz się, że klątwy i interdykty to broń groźna i dalekosiężna.
+4278|Wszelka cześć książętom Kościoła, którzy sprawują jego święte posługi, ale we wszystkich stosunkach z nimi moim wzorem będzie wielki Karol. Sprawy duchowe będę szanował i chronił, tak jak mój wielki poprzednik. Gdy jednak ktoś bezprawnie naruszy cesarskie prawa i przywileje, sprzeciwię się równie stanowczo jak on. Każdy musi znać swoje miejsce. Będę baczył, by nie mieszać się do spraw duchowych, gdy nie mam do tego prawa.
+4279|Połączenie władzy duchownej i świeckiej nigdy nie przyniosło nic dobrego.
+4280|Właśnie dlatego lepiej, by były rozdzielone. Cesarzowi miecz, biskupowi Pismo. Jeśli Bóg mi pomoże i da mi szczęście zdobyć jako władcy takich przyjaciół, jakich mam jako Fryderyk Szwabski, nie będę się obawiał.
+4281|Dość już, szlachetni panowie. Dzięki za wasz trud i służbę. Świętujcie teraz z nami ten szczęśliwy dzień. Na pewno jesteście znużeni.
+4283|O, panie, jakże moglibyśmy znużyć się opowiadaniem o wielkich czynach przodków? Czyż nie są one źródłem wszystkich radości i smutków teraźniejszości i przyszłości? Czyż nie zachęcają do naśladowania szlachetnych czynów i ćwiczenia się w cnotach rycerskich?
+4284|Pamięć o nich to skarb na wieki, ale i my byliśmy świadkami czynów godnych naszych przodków, choć ich wynik nie był tak szczęśliwy.
+4285|O, opowiedz nam o waszych czynach w Ziemi Świętej wśród tureckich hord, choćby prawdziwa relacja miała przyćmić naszą radość.
+4286|Jak widzicie, nie wracamy tak liczni ani tak okazali, jak wyruszaliśmy. Piękny był to wtedy widok: blisko siedemdziesiąt tysięcy ciężkozbrojnych rycerzy, nie licząc pieszych, jadących na świętą wojnę. Węgry i Grecja zdumiały się na widok tych zastępów i cieszyły z pewnej zguby tureckiej armii. Ach, zdrada tych łotrów, którzy czekali od nas wybawienia, a potem stawiali nam na drodze przeszkody niemal nie do pokonania!
+4287|Żądali wygórowanych cen za żywność. Gdy naszym głodnym ludziom brakowało pieniędzy, musieli zdobywać strawę siłą. Wynikło z tego wiele krwawych zwad i do Azji Mniejszej dotarliśmy w końcu w nędzy i srogim utrapieniu. Tam dopiero zaczęły się nasze prawdziwe nieszczęścia, bo Grecy doprowadzili swoje łotrostwo do ostateczności. Nieraz, gdy nasza armia, która na swoje nieszczęście wybrała krótszą, lecz groźniejszą drogę, docierała do miast, nie wpuszczano nas do środka.
+4288|Jedzenie można było dostać tylko w koszach spuszczanych z murów, i to za zdziercze ceny. „Pieniądze albo życie!” Często, gdy pieniądze wciągnięto na górę, liny już nie spuszczano, a nieszczęśnika, który może oddał ostatni grosz, tylko wyśmiewano. A jeśli nawet coś za nasze pieniądze dostaliśmy, było to nędzne, ledwie jadalne, a czasem zatrute. Bywało, że w chlebie znajdowano wapno, od którego umarło kilku naszych na wpół zagłodzonych wojowników.
+4289|Straszne! Czy to po chrześcijańsku?
+4290|Grecy obeszli się z nami jeszcze gorzej niż pogańscy Turcy i na zawsze pozostanie to ich hańbą. Ich przewodnicy umyślnie nas zwodzili. Nieraz znikali o świcie, gdy byli najbardziej potrzebni. Pewnego razu, ku naszemu zdumieniu, łotry te niemal wydały nas w ręce Saracenów.
+4291|Za tureckie złoto zawiedli nas na jałowe pustkowie. Tam Turcy nagle na nas uderzyli, otoczyli nas na niemal bezkresnej równinie i władali bronią tak zręcznie i zabójczo, że w kilka dni poległa większa część niemieckiej armii. Do Bizancjum wróciła ledwie dziesiąta jej część. Należeliśmy do szczęśliwców, ale życzliwe przyjęcie u greckiego cesarza było marną zapłatą za nasze nieszczęścia. Hańba ludowi, który woli patrzeć na zgubę swoich obrońców, niż wesprzeć ich przeciw groźnemu wrogowi!
+4292|Niezbyt wdzięczni za tę gościnę, ruszyliśmy w dalszy odwrót, gdy tylko było to możliwe. W Nicei spotkaliśmy Francuzów, którzy na początku mieli siły równe naszym, a spotkały ich podobne nieszczęścia. Większość wyrżnęli Turcy. Umówiono się, że reszta zostanie przewieziona do Antiochii, dokąd król Francji popłynął statkiem. Zamiast dotrzymać słowa, Grecy zamknęli ich jednak w ciemnych norach i zostawili na pastwę głodu i chorób.
+4293|Okropne!
+4294|Ale prawdziwe. Czy uwierzycie, gdy powiem, że tysiące ludzi dobrowolnie poddały się Turkom, bo spodziewały się od nich lepszego traktowania niż od współwyznawców – i takiego zaznały?
+4295|W końcu dotarliśmy do Jerozolimy, dokąd przybyli też obaj władcy. Choć przerzedzeni i na wpół zagłodzeni, odważyliśmy się oblegać Damaszek. Znów jednak pokrzyżowali nam szyki tamtejsi chrześcijanie, którzy za tureckie złoto pomagali wrogowi i nam przeszkadzali.
+4296|Jak więc widzicie, wróciliśmy bogaci w czyny, lecz nieuwieńczeni zwycięstwem.
+4297|To nie nasza wina, a jednak nie godzi się winić Opatrzności. Równie niesłusznie byłoby czynić wyrzuty opatowi Bernardowi z Clairvaux, który nawoływał do krucjaty, jak nas obciążać za klęskę przedsięwzięcia, którego sukcesu był pewien. Wobec zdrady na nic największe ludzkie umiejętności. Wielkie dzieło uwolnienia Grobu Świętego nie powiedzie się, dopóki wszyscy jego uczestnicy nie będą ożywieni chrześcijańską miłością i zgodą i nie zjednoczą się we wspólnym celu, nie pozwalając, by cokolwiek ich od niego odwiodło.
+4298|Przekonanie elektorów, by wybrali mnie na cesarza rzymskiego, było trudne, a to dopiero początek. Muszę umocnić władzę w Niemczech, jeśli mam dokonać wielkich czynów.
+4299|Osobista wizyta u kilku najpotężniejszych wasali mogłaby bardzo pomóc w ich zjednaniu. Mój kuzyn, Henryk Lew, włada rozległymi ziemiami w Saksonii na północy. Książę Czech Władysław II rządzi słowiańskimi ziemiami na wschodzie.
+4300|Choć wybrano mnie na cesarza, moja koronacja jeszcze się nie odbyła. Cesarza może koronować tylko papież, więc muszę udać się do Rzymu. Bez koronacji nigdy nie będę w oczach wasali w pełni prawowitym władcą.
+4301|Wasza Cesarska Mość. Cieszę się z wizyty w moich włościach. Jak dobrze wiesz, jestem twoim wiernym wasalem. Mam jednak prośbę.
+4302|Mój lud, Czesi, różni się od Niemców językiem i obyczajem. Słuszne byłoby więc, by Czechy stały się osobnym królestwem, oddzielonym od Królestwa Niemieckiego, lecz wciąż w granicach Świętego Cesarstwa Rzymskiego.
+4303|Władysławie, rozumiem zasadność twojej prośby. Rozważę ją.
+4304|Na razie jestem jedynie cesarzem elektem. Nie zostałem jeszcze koronowany i do tego czasu twoja prośba musi poczekać. Tylko koronowany cesarz ma prawo ustanowić króla.
+4305|W Svarinshaug aż roi się od krasnoludów. Gdy nasi przodkowie przybyli na te skaliste wzgórza, było nas niewielu, ale od tamtej pory bardzo się rozmnożyliśmy. Towarzysze! Nadszedł czas, by opuścić ziemię ojców i znaleźć nowy dom.
+4306|Krasnoludy Złotego Kopyta, Hroptatyr wskazał mi drogę! Za bagnami Aurvang na południowym wschodzie rozciągają się pola piasku, zwane Joruvellir. To z pewnością surowe miejsce, ale da się tam żyć, i to bezpiecznie. Tam założymy nowe królestwo!
+4307|Przez bagna Aurvang? Tam roi się od goblinów, musimy uważać...
+4308|Porada: dobrze chroń górników, bo jeśli ich stracisz, nie zdołasz wypełnić celów.
+4309|Porada: możesz umieścić w karawanie zwiadowców, by rzucali z niej toporami. Jeśli zamiast nich umieścisz w niej górników, będą bezpieczniejsi.
+4310|Miałem zeszłej nocy dziwny sen... Potężna postać Hroptatyra poprowadziła mnie w głąb gór. Znalazłem tam wirujące, mistyczne przejście. Wszedłem w nie, a po drugiej stronie... był nowy świat. Nawet powietrze było tam inne.
+4311|Nie lekceważ tej wizji, Durinie. Musiał ją zesłać sam Hroptatyr. Wybrano cię do ważnego zadania: masz znaleźć to tajemnicze przejście i poprowadzić krasnoludy do nowego świata, by nasz lud mógł się tam osiedlić.
+4312|Posłucham twojej rady, mędrcze.
+4313|Sekwanowie zaprosili nas, Swebów, do Galii, byśmy pomogli im i ich arweńskim sojusznikom w walce z plemieniem Eduów. Przyjdziemy im z pomocą, choć nasze ambicje są większe, niż się spodziewają... Gdy Eduowie zostaną pokonani, cała Galia stanie przed nami otworem, dojrzała do podboju!
+4314|Dzięki temu wielkiemu zwycięstwu piękne pola Galii należą do nas. Ucztujmy teraz przy galijskim winie!
+4315|Ruszymy my, dzieci Wilczego Rodu, i głos poślemy w dal:\nPaszcza oręża morskiej bestii wypowie słowo walk;\nA wy, wojownicy, słuchajcie i śpieszcie,\nprzywdziejcie zbroje swe,\nI ani na pole, ani na łąkę nie schodźcie już tego dnia.
+3569|Zaznacz ratusz i kliknij przycisk szkolenia robotnika, by wyszkolić jednostkę.
+4282|Minnesinger

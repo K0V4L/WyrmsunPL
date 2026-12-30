@@ -1,0 +1,74 @@
+3569|Zaznacz ratusz i kliknij przycisk szkolenia robotnika, by wyszkolić jednostkę.
+3572|Zaznacz robotnika, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk budowy farmy, by postawić budynek.
+3575|Zaznacz tartak i kliknij przycisk „Wytwarzaj meble”, by robotnicy mogli w nim robić meble. Potem zaznacz robotnika i kliknij tartak prawym przyciskiem, a zacznie przerabiać drewno na meble. Jeśli masz targ, meble będą sprzedawane automatycznie.
+3578|Zaznacz robotnika, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk budowy stajni, by postawić budynek.
+3581|Zaznacz robotnika, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk budowy przystani, by postawić budynek.
+3584|Zaznacz robotnika i kliknij prawym przyciskiem złoże żelaza, by zbudować kopalnię i rozpocząć wydobycie.
+3587|Zaznacz robotnika, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk budowy tartaku, by postawić budynek. Tartak daje premię do przetwarzania drewna: z tej samej ilości ściętego drewna otrzymujesz go więcej. Można też do niego znosić drewno.
+3590|Zaznacz kuźnię i kliknij przycisk „Żelazna tarcza”, by zbadać ulepszenie. Zwiększa ono pancerz jednostek walczących wręcz.
+3593|Zaznacz robotnika i kliknij prawym przyciskiem złoże srebra, by zbudować kopalnię i rozpocząć wydobycie. Srebro można też wydobywać, klikając prawym przyciskiem skałę ze srebrem.
+3596|Zaznacz robotnika i kliknij prawym przyciskiem skałę, ścianę jaskini lub stos kamieni, by wydobywać kamień.
+3601|Zaznacz świątynię i kliknij przycisk „Thunor”, by czcić to bóstwo.
+3604|Zaznacz świątynię i kliknij przycisk „Tiw”, by czcić to bóstwo.
+3607|Zaznacz robotnika i kliknij prawym przyciskiem drzewo lub stos drewna, by zbierać drewno.
+3612|Zaznacz robotnika i kliknij prawym przyciskiem złoże miedzi, by zbudować kopalnię i rozpocząć wydobycie. Miedź można też wydobywać, klikając prawym przyciskiem skałę z miedzią.
+3615|Zaznacz robotnika, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk budowy świątyni, by postawić budynek.
+3618|Zaznacz robotnika, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk budowy farmy, by postawić budynek.
+3621|Zaznacz koszary i kliknij przycisk szkolenia piechoty, by wyszkolić jednostkę. To podstawowa jednostka wojskowa.
+3625|Zaznacz tartak i kliknij przycisk „Wytwarzaj meble”, by robotnicy mogli w nim robić meble. Potem zaznacz robotnika i kliknij tartak prawym przyciskiem, a zacznie przerabiać drewno na meble. Jeśli masz targ, meble będą sprzedawane automatycznie.
+3630|Zaznacz robotnika i kliknij prawym przyciskiem złoże miedzi, by zbudować kopalnię i rozpocząć wydobycie. Miedź można też wydobywać, klikając prawym przyciskiem skałę z miedzią.
+3633|Zaznacz robotnika i kliknij prawym przyciskiem złoże złota, by zbudować kopalnię i rozpocząć wydobycie. Złoto można też wydobywać, klikając prawym przyciskiem skałę ze złotem.
+3636|Zaznacz robotnika, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk budowy przystani, by postawić budynek.
+3639|Zaznacz robotnika i kliknij prawym przyciskiem złoże żelaza, by zbudować kopalnię i rozpocząć wydobycie.
+3642|Zaznacz robotnika, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk budowy farmy, by postawić budynek.
+3645|Zaznacz robotnika i kliknij prawym przyciskiem złoże srebra, by zbudować kopalnię i rozpocząć wydobycie. Srebro można też wydobywać, klikając prawym przyciskiem skałę ze srebrem.
+3648|Zaznacz kuźnię i kliknij przycisk „Żelazna tarcza”, by zbadać ulepszenie. Zwiększa ono pancerz jednostek walczących wręcz.
+3651|Zaznacz robotnika, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk budowy kuźni, by postawić budynek. Do kuźni można znosić miedź i inne metale.
+3654|Zaznacz robotnika, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk budowy tartaku, by postawić budynek. Tartak daje premię do przetwarzania drewna: z tej samej ilości ściętego drewna otrzymujesz go więcej. Można też do niego znosić drewno.
+3657|Zaznacz robotnika i kliknij prawym przyciskiem skałę, ścianę jaskini lub stos kamieni, by wydobywać kamień.
+3666|Zaznacz świątynię i kliknij przycisk „Tyr”, by czcić to bóstwo.
+3671|Zaznacz robotnika i kliknij prawym przyciskiem drzewo lub stos drewna, by zbierać drewno.
+3676|Zaznacz ratusz, kliknij przycisk „Uchwal prawo”, a potem „Ustanów monarchię”, by zdobyć ulepszenie.
+3681|Zaznacz koszary i kliknij przycisk szkolenia piechoty, by wyszkolić jednostkę.
+3694|Zaznacz ratusz, kliknij przycisk „Uchwal prawo”, a potem „Wprowadź poddaństwo”, by zdobyć ulepszenie.
+3704|Zaznacz robotnika i kliknij prawym przyciskiem złoże miedzi, by zbudować kopalnię i rozpocząć wydobycie. Miedź można też wydobywać, klikając prawym przyciskiem skałę z miedzią.
+3707|Zaznacz robotnika, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk budowy kuźni, by postawić budynek. Do kuźni można znosić miedź i inne metale.
+3710|Zaznacz robotnika i kliknij prawym przyciskiem drzewo, by zbierać drewno.
+3713|Zaznacz robotnika, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk budowy świątyni, by postawić budynek.
+3716|Zaznacz świątynię i kliknij przycisk szkolenia kapłana, by wyszkolić jednostkę. Kapłan rzuca czary, które zależą od czczonych bóstw.
+3719|Zaznacz robotnika i kliknij prawym przyciskiem złoże złota, by zbudować kopalnię i rozpocząć wydobycie. Złoto można też wydobywać, klikając prawym przyciskiem skałę ze złotem.
+3722|Zaznacz robotnika, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk budowy przystani, by postawić budynek.
+3728|Zaznacz kuźnię i kliknij przycisk „Obróbka żelaza”, by zbadać ulepszenie. Pozwala ono budować na złożach kopalnie żelaza i mithrilu. Dostarczone żelazo i mithril są przeliczane na miedź.
+3731|Zaznacz robotnika, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk budowy farmy, by postawić budynek.
+3734|Zaznacz robotnika, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk budowy kuźni, by postawić budynek potrzebny w tym zadaniu.
+3739|Zaznacz robotnika, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk budowy tartaku, by postawić budynek. Tartak daje premię do przetwarzania drewna: z tej samej ilości ściętego drewna otrzymujesz go więcej. Można też do niego znosić drewno.
+3742|Zaznacz robotnika i kliknij prawym przyciskiem złoże srebra, by zbudować kopalnię i rozpocząć wydobycie. Srebro można też wydobywać, klikając prawym przyciskiem skałę ze srebrem.
+3745|Zaznacz kuźnię i kliknij przycisk „Tarcza z brązu”, by zbadać ulepszenie. Zwiększa ono pancerz jednostek walczących wręcz.
+3748|Zaznacz koszary i kliknij przycisk szkolenia strzelca, by wyszkolić jednostkę. To podstawowa jednostka dystansowa.
+3754|Zaznacz robotnika i kliknij prawym przyciskiem skałę, ścianę jaskini lub stos kamieni, by wydobywać kamień.
+3758|Zaznacz robotnika, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk budowy świątyni, by postawić budynek potrzebny w tym zadaniu. Postaw ją w pobliżu ratusza w osadzie [site:stockholm.current_cultural_name].
+3769|Zaznacz robotnika i kliknij prawym przyciskiem drzewo lub stos drewna, by zbierać drewno.
+3780|Zaznacz tartak i kliknij przycisk „Wytwarzaj meble”, by robotnicy mogli w nim robić meble. Potem zaznacz robotnika i kliknij tartak prawym przyciskiem, a zacznie przerabiać drewno na meble. Jeśli masz targ, meble będą sprzedawane automatycznie.
+3783|Zaznacz robotnika, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk budowy farmy, by postawić budynek.
+3786|Zaznacz robotnika i kliknij prawym przyciskiem złoże srebra, by zbudować kopalnię i rozpocząć wydobycie. Srebro można też wydobywać, klikając prawym przyciskiem skałę ze srebrem.
+3789|Zaznacz kuźnię i kliknij przycisk „Żelazna tarcza”, by zbadać ulepszenie. Zwiększa ono pancerz jednostek walczących wręcz.
+3792|Zaznacz robotnika i kliknij prawym przyciskiem skałę, ścianę jaskini lub stos kamieni, by wydobywać kamień.
+3797|Zaznacz robotnika, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk budowy przystani, by postawić budynek.
+3802|Zaznacz robotnika, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk budowy tartaku, by postawić budynek. Tartak daje premię do przetwarzania drewna: z tej samej ilości ściętego drewna otrzymujesz go więcej. Można też do niego znosić drewno.
+3819|Zaznacz robotnika i kliknij prawym przyciskiem złoże złota, by zbudować kopalnię i rozpocząć wydobycie. Złoto można też wydobywać, klikając prawym przyciskiem skałę ze złotem.
+3832|Zaznacz robotnika i kliknij prawym przyciskiem drzewo lub stos drewna, by zbierać drewno.
+3874|Zaznacz robotnika, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk budowy stajni, by postawić budynek.
+3877|Zaznacz robotnika, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk budowy kościoła, by postawić budynek.
+3880|Zaznacz robotnika i kliknij prawym przyciskiem złoże miedzi, by zbudować kopalnię i rozpocząć wydobycie. Miedź można też wydobywać, klikając prawym przyciskiem skałę z miedzią.
+3883|Zaznacz robotnika, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk budowy kuźni, by postawić budynek. Do kuźni można znosić miedź i inne metale.
+3886|Zaznacz robotnika i kliknij prawym przyciskiem drzewo, by zbierać drewno.
+3889|Zaznacz twierdzę i kliknij przycisk „Pismo”, by zbadać ulepszenie. Przyspiesza ono badania w budynkach.
+3892|Zaznacz robotnika i kliknij prawym przyciskiem złoże żelaza, by zbudować kopalnię i rozpocząć wydobycie.
+3895|Zaznacz koszary i kliknij przycisk szkolenia piechoty, by wyszkolić jednostkę. To podstawowa jednostka wojskowa.
+3898|Zaznacz świątynię i kliknij przycisk szkolenia kapłana, by wyszkolić jednostkę. Kapłan rzuca czary, które zależą od czczonych bóstw.
+3901|Zaznacz robotnika i kliknij prawym przyciskiem złoże złota, by zbudować kopalnię i rozpocząć wydobycie. Złoto można też wydobywać, klikając prawym przyciskiem skałę ze złotem.
+3904|Zaznacz robotnika, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk budowy świątyni, by postawić budynek.
+3909|Zaznacz robotnika, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk budowy farmy, by postawić budynek.
+3914|Zaznacz robotnika i kliknij prawym przyciskiem złoże srebra, by zbudować kopalnię i rozpocząć wydobycie. Srebro można też wydobywać, klikając prawym przyciskiem skałę ze srebrem.
+3917|Zaznacz kuźnię i kliknij przycisk „Żelazna tarcza”, by zbadać ulepszenie. Zwiększa ono pancerz jednostek walczących wręcz.
+3920|Zaznacz robotnika i kliknij prawym przyciskiem skałę, ścianę jaskini lub stos kamieni, by wydobywać kamień.

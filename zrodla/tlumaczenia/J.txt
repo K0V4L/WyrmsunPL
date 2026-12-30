@@ -1,0 +1,226 @@
+727|Elfy z Wyrmsun łączą cechy elfów z mitologii nordyckiej i celtyckich wróżek. Odpowiada to połączeniu obu rodzajów istot w angielskim folklorze.
+948|W mitologii greckiej Hera zamieniła w żurawia piękną dziewczynę z ludu mitycznych Pigmejów. W Wyrmsun Pigmeje z mitologii greckiej są utożsamiani z gnomami, podobnie jak u Franza Hartmanna.
+1030|\"Demony wiedźm, jak słyszę, ludzie prawią,\nWydarły Adilsowi życie.\"\n- Thjodolf z Hvinu
+1032|\"Jak wam się widzi, wojowie Agnego?\nCzy znajdzie się znów wódz, co zechce\nPójść w ślady pana waszego\nI na drewnianym koniu ruszyć do piekła?\"\n- Thjodolf z Hvinu
+1034|\"Jakże nędznie Alf krwawym nożem\nPrzebił serce Yngvego, a ostrze Yngvego\nPowaliło Alfa na skrwawionym progu.\"\n- Thjodolf z Hvinu
+1036|\"Padł Alrik, przez Eryka zabity,\nKrew Eryka zrosiła równinę.\nBrat poległ z ręki brata.\"\n- Thjodolf z Hvinu
+1037|\"Spustoszono Varvę, a waśń\nSkończyła się wraz z życiem króla:\nWielki Dag poległ od wideł\nPodłego niewolnika!\"\n- Thjodolf z Hvinu
+1039|\"Lecz Domald ginie od krwawej broni,\nWzniesionej nie przez wrogów w wirze wojny,\nLecz ręką szwedzkiego lennika,\nBy krajowi przynieść urodzaj.\"\n- Thjodolf z Hvinu
+1041|\"Pytałem mędrców, by rzekli,\nGdzie Domar spoczywa, i wiedzieli dobrze.\nDomara na rozległych polach Fyris\nSpalono i złożono w kurhanie Yngvego.\"\n- Thjodolf z Hvinu
+1043|\"Bo córka Lokiego w swym domu\nZ rodu Yngvego chciała mieć męża;\nPrzeto ta sroga porwała\nDzielnego Dyggvego ze światła dnia.\"\n- Thjodolf z Hvinu
+1045|\"Jasnowłosy syn rodu Odyna,\nCo uszedł przed obliczem srogiego Tunnego,\nZginął od demonicznej bestii,\nCo błąka się po lasach Wschodu.\"\n- Thjodolf z Hvinu
+1047|\"Przez okrutną pychę srogich królów Wschodu\nGudlog dosiąść musi dzikiego konia,\nNajdzikszego, jakiego widziano:\nTo rumak Segura, drzewo szubienicy.\"\n- Eyvind Skaldaspiller
+1049|\"Ponura Hel porwała jego duszę;\nA tam, gdzie zatoka Vodle\nPrzyjmuje lodowaty strumień,\nStoi grób Eysteina, dobrego i mężnego!\"\n- Thjodolf z Hvinu
+1050|\"Szalejący ogień, pożeracz drzew,\nRzucił się w gniewie na króla;\nWpierw runęły belki dworu, potem\nKrokwie dachu: stos pogrzebowy Eysteina.\"\n- Thjodolf z Hvinu
+1052|\"A gdy przybył dzielny Frode, znalazł\nFiolnera, mrocznego wodza Szwecji, utopionego.\"\n- Thjodolf z Hvinu
+1054|\"Gudrod odszedł na długi spoczynek\nMimo całej swej wyniosłej dumy,\nWłócznia zdrajcy przebiła mu bok.\"\n- Thjodolf z Hvinu
+1055|\"Halfdan, czczony przez druhów i wrogów,\nDostąpił wreszcie głębokiego spoczynku:\nSędziwy mąż w końcu, choć późno,\nUległ w Thoten surowemu losowi.\"\n- Thjodolf z Hvinu
+1056|\"Na wezwanie Hel wielki król\nOdszedł na wiec Odyna:\nKról Halfdan, co niedawno mieszkał\nW Holtar, usłuchać musi ponurego losu.\"\n- Thjodolf z Hvinu
+1059|\"Na własnym palenisku wzniecił ogień,\nCzyn, który chwalili nawet wrogowie;\nTak z własnej ręki poległ\nI oddał życie za wolność.\"\n- Thjodolf z Hvinu
+1061|\"Jorund podróżował daleko i szeroko,\nLecz dosiąść musi tego samego konia,\nNa którym kazał jechać dzielnemu Gudlogowi.\nI on za naszyjnik musi nosić\nSrogi stryczek Hagberta, zawieszony w powietrzu.\"\n- Thjodolf z Hvinu
+1063|\"Długo ta gałąź z pnia Odyna\nByła mocną podporą królestwa Norwegii;\nDługo król Olaf ze słuszną dumą\nWładał rozległym Westfoldem.\"\n- Thjodolf z Hvinu
+1064|\"Wilk świątyni nad brzegiem jeziora\nPożera teraz ciało Olafa.\nTen, co karczował lasy, umarł\nW świątyni Odyna nad jeziorem.\"\n- Thjodolf z Hvinu
+1066|\"W Uppsali okrutny król\nZarżnął swych synów w świątyni Odyna,\nZarżnął swych synów srogim nożem,\nBy zyskać od Odyna długie życie.\"\n- Thjodolf z Hvinu
+1068|\"Albo też może lesista kraina,\nCo długo znosiła jego zdobywczą rękę,\nPowstała wreszcie w śmiertelnym boju\nI zdusiła znienawidzone życie Onunda.\"\n- Thjodolf z Hvinu
+1070|\"Od duńskiej broni śmiały bohater,\nOttar Mężny, leży zimny i sztywny.\nNa równinę Vendel zaniesiono ciało;\nSzarpią je orle szpony.\"\n- Thjodolf z Hvinu
+1072|\"Rognvald, co tak dobrze umiał wieść\nDzikie morskie konie przez fale:\n'Wysoki jak góra', takie dumne miano\nRozsławiło króla.\"\n- Thjodolf z Hvinu
+1074|\"Przez krasnoludzki ród Durina,\nCo krąży wśród skał i stroni od dnia,\nMężny Svegdir został zwiedziony:\nUwierzył król w fałszywe słowa krasnoluda.\nNieustraszony bohater ruszył naprzód\nI wszedł w rozwartą paszczę kamienia:\nRozwarła się, zamknęła i padł bohater\nW dworze Saekmimego, gdzie mieszkają olbrzymy.\"\n- Thjodolf z Hvinu
+1076|\"A Vanland w fatalnej godzinie\nPorwany został mocą córki Grimhildy.\"\n- Thjodolf z Hvinu
+1078|\"Czy wyjące, srogie języki ognistych psów\nChłeptały krew Visbura na jego własnym palenisku?\"\n- Thjodolf z Hvinu
+1080|\"Na brzegu Estlandii, nad szwedzkimi grobami,\nMorze Wschodnie śpiewa swą pieśń fal;\nŻałobną pieśnią króla Yngvara jest ryk oceanu,\nCo rozbrzmiewa na skalistym brzegu.\"\n- Thjodolf z Hvinu
+1086|W mitologii nordyckiej Durin pojawia się w <a href='literary_text:voluspo'>Voluspo</a> jako jeden z pierwszych krasnoludów i zastępca Modsognira.
+1089|W mitologii nordyckiej Modsognir pojawia się w <a href='literary_text:voluspo'>Voluspo</a> jako pierwszy i najpotężniejszy z krasnoludów.
+1510|\"Zaczął rosnąć i nabierać siły,\nWołami kierował i pługi szykował,\nDomy budował i stodoły wznosił,\nWozy robił i pługiem władał.\"\n- <a href='literary_text:rigsthula'>Rigsthula</a>
+1539|\"Glath i Gyllir, Gler i Skeithbrimir,\nSilfrintopp i Sinir,\nGisl i Falhofnir, Golltopp i Lettfeti:\nNa tych rumakach bogowie ruszają,\nGdy co dzień jadą sądzić\nPod jesion Yggdrasil.\"\n- <a href='literary_text:grimnismol'>Grimnismol</a> (Grimnir)
+1546|\"Więcej żmijów jest pod jesionem,\nNiż mógłby pomyśleć nierozumny głupiec.\"\n- Tradycyjna poezja krasnoludów
+1547|Smoki z mitologii nordyckiej, zwane też wężami, wyglądały inaczej niż smoki ze średniowiecznego folkloru. Nie miały skrzydeł i były całkowicie lub częściowo pozbawione kończyn. Najsłynniejsze z nich to Jormungand i Nidhogg. <a href='literary_text:grimnismol'>Grimnismol</a> wymienia inne znane smoki, w tym Svafnira. Gwiazdozbiór Draco („Smok”) przedstawia Ladona, olbrzymiego węża z mitologii greckiej.
+1556|\"Ha, ha! <a href='unit_type:unit_gryphon'>Gryfy</a> jako wierzchowce, toż to tylko legendy! Czy twoja głupota nie ma końca?\"\n- Relgorn, wódz <a href='faction:norlund_clan'>klanu Norlund</a>
+1559|W mitologii nordyckiej krasnoludy miały szczególny pociąg do metali i często mieszkały w górach.
+1563|\"Truhtîn\" to staro-wysoko-niemieckie słowo oznaczające „pana” lub „wodza”.
+1567|\"Krêg\" to staro-wysoko-niemieckie słowo oznaczające „upór”, a być może także „wojnę”.
+2811|W mitologii nordyckiej Alfheim był światem jasnych elfów. <a href='literary_text:alvissmol'>Alvissmol</a> wspomina, że elfy nazywają drewno „pięknokonarnym”. Według tego samego poematu „Rachmistrz Czasu” to elfie określenie księżyca, a „Piękne Koło” – słońca. <a href='literary_text:grimnismol'>Grimnismol</a> podaje, że inne bóstwa podarowały Alfheim nordyckiemu bogu Freyowi.
+2824|W mitologii nordyckiej Jotunheim był światem olbrzymów. <a href='literary_text:alvissmol'>Alvissmol</a> wspomina, że olbrzymi nazywają słońce „Wiecznie Jasnym”, a księżyc „Szybkim Wędrowcem”.
+2826|Muspelheim był w mitologii nordyckiej światem ognia. Ze spotkania jego żaru z chłodem Niflheimu powstał kosmos.
+2828|Nidavellir było w mitologii nordyckiej światem krasnoludów. Nazwa znaczy „Mroczne Pola” albo „Mroczne Turnie”. Nidavellir pojawia się w <a href='literary_text:voluspo'>Voluspo</a>. Według <a href='literary_text:alvissmol'>Alvissmol</a> krasnoludy nazywają księżyc „Lśniącym”, a słońce „Zwodzicielem Dvalina”.
+2830|Niflheim był w mitologii nordyckiej światem lodu. Ze spotkania jego chłodu z żarem Muspelheimu powstał kosmos. Hel stanowiła część Niflheimu.
+2900|Ludy zachodniogermańskie poznały pieniądz dzięki kontaktom z plemionami celtyckimi i Rzymianami. Wkrótce potem same zaczęły używać monet, a z czasem także je bić.
+2925|W <a href='literary_text:hovamol'>Hovamol</a> z Eddy poetyckiej Dvalin wymieniony jest jako ten, który przekazał krasnoludom wiedzę o runach.
+3211|Esel była bardzo bogatą kopalnią srebra pod Kuttenbergiem (Kutná Hora) w Czechach. Słynęła z tego, że nigdy jej nie zalało, a górnicy mawiali, że dopóki Eselu nie wypełni woda, wydobycie srebra pod Kuttenbergiem będzie kwitło. W 1540 roku woda nagle zaczęła zalewać Esel, a do 1554 roku kopalnia znalazła się w całości pod wodą. Przepowiednia górników się spełniła: wkrótce po zalaniu Eselu znaleziska srebra w okolicy Kuttenbergu zaczęły się kurczyć.
+3213|Šmitna była kopalnią srebra pod Kuttenbergiem (Kutná Hora) w Czechach. Podobno mieszkały w niej koboldy, które ostrzegały górników, gdzie kopanie jest niebezpieczne. W 1509 roku Šmitnę zalało i utonęło 18 górników. Według legendy koboldy ostrzegały ich, by nie kopali w pewnym miejscu, ale nikt ich nie posłuchał.
+3225|Welon Ślubny był kopalnią złota w Jilovej, należącą do praskiego mieszczanina Rotleva, który żył w czasach Karola IV. Kopalnia przynosiła wielkie zyski, ale zaczęła się wyczerpywać. Rotlev mocno wierzył, że kryje jeszcze dużo złota, więc wyprzedawał kolejne części majątku, by opłacać prace. W końcu nie zostało mu nic do sprzedania. Wtedy żona wyjęła złoty welon, który dał jej w prezencie ślubnym, i kazała mu go sprzedać. Zgodził się z wahaniem. W ciągu tygodnia prac opłaconych welonem odkryto w kopalni ogromne żyły złota. Rotlev był uratowany. Odkupił welon żony, a złota było tyle, że stał się jeszcze bogatszy niż przedtem. Tak kopalnia zasłynęła i wzięła nazwę od welonu, który ocalił jej właściciela. Za jej bogactwa Rotlev zbudował w Pradze wielki dom, który kupiła później korona i który stał się Carolinum.
+4605|Unię personalną Danii, Norwegii i Anglii, do której doprowadzili nordyccy królowie, historycy nazywają Imperium Morza Północnego. Ta frakcja przedstawia kolejny, hipotetyczny krok w jednoczeniu tych królestw: jedno państwo cesarskie.
+4624|W Ynglinga Sadze Asa (inna nazwa Asów) byli ludem Odyna, który mieszkał pierwotnie w Asalandzie (utożsamianym z Azją), krainie skupionej wokół miasta Asgard. Wyruszyli oni ze swojej ojczyzny do Skandynawii i północnej części Europy Środkowej i tam się osiedlili.
+4626|Według Gutasagi Thieluar (przez niektórych uczonych utożsamiany z mitycznym Thialfim) jako pierwszy odkrył wyspę Gotlandię. Zdjął ciążącą na niej klątwę, a jego ród władał wyspą przez wiele lat. Gdy wyspa rozkwitła, stała się przeludniona i część mieszkańców wyruszyła, by osiąść na kontynencie. Opowieść ta może mieć źródło w historycznej wędrówce ludów germańskich do ujścia Wisły.
+4631|W mitologii nordyckiej Hersir był wodzem, którego córka wyszła za Jarla.
+4634|W mitologii nordyckiej Thor (w towarzystwie Thialfiego) zabił na wyspie Hlesey grupę dzikich narzeczonych berserków.
+4640|W mitologii nordyckiej Jarl (w języku pragermańskim Erala) był jednym z synów boga Riga i przodkiem stanu wojowników. Inaczej niż pozostałym synom, Rig wyjawił Jarlowi, że jest jego ojcem, i nauczył go sztuki run i magii.
+4642|W mitologii nordyckiej Karl (w języku pragermańskim Karla) był jednym z synów boga Riga i przodkiem stanu chłopów.
+4645|W mitologii nordyckiej Thrall (w języku pragermańskim Thrahila) był jednym z synów boga Riga i przodkiem stanu niewolnych.
+4752|W mitologii nordyckiej słowem \"Brising\" określano krasnoludy w ogóle albo dokładniej te, które stworzyły naszyjnik Brisingamen. \"Brising\" znaczy w języku staronordyjskim „płomień”.
+4759|W mitologii nordyckiej Lyr był wspaniałym dworem, który Loki zbudował z pomocą krasnoludów Bariego, Dellinga, Doriego, Iriego, Jariego, Oriego, Uniego, Vara i Vegdrasila. Mieszkała w nim olbrzymka Menglad. \"Lyr\" znaczy w języku staronordyjskim „trzymający ciepło”.
+4762|\"To musi być jeden z tych surghańskich najemników. Założę się, że <a href='faction:shinsplitter_clan'>Łamignaty</a> wynajęły ich więcej. To dla nas zła wiadomość, bo to zabójczy, zahartowani w boju wojownicy.\"\n- <a href='character:baglur'>Baglur</a>, były wojownik <a href='faction:norlund_clan'>Norlundów</a>
+4920|Aelle jest pierwszym znanym królem Deiry.
+4947|W 654 roku n.e. Oswiu zjednoczył królestwa Bernicji i Deiry w Nortumbrię.
+4576|Nazwa Gumeningas zachowała się w nazwie miejscowej \"Gumeninga hearh\" (staroangielska nazwa Harrow on the Hill), która znaczy „święte miejsce Gumeningas”.
+5019|\"Bądź pozdrowiona, Ziemio, matko ludzi!\nBądź płodna w objęciach Boga,\nPełna pożywienia na ludzkie potrzeby.\"
+5023|\"Cont apes ut salui sint and in corda eorum.\"
+5027|\"Oto dziewięć ziół, co działają przeciw dziewięciu przeklętym duchom\"
+5029|\"Ruszam w drogę, przyjaciół znajdę,\nCałą otuchę aniołów dzięki naukom błogosławionych.\"
+5031|\"Idź potem w milczeniu, a choćby zjawiło się przy tobie coś strasznego albo jakiś człowiek, nie mów do niego ani słowa, aż dotrzesz do ziela, które naznaczyłeś poprzedniej nocy.\"
+5033|\"Zrób maść przeciw elfiemu rodowi\"
+5036|\"Jeśli ktoś ma elfią czkawkę, jego oczy będą żółte tam, gdzie powinny być czerwone.\"
+5039|\"Zabierz to zło i odejdź z nim precz.\"
+5042|\"Niech ten czyn zasłynie wśród ludzi\nPrzez Święty Krzyż Chrystusa. Amen.\"
+5044|\"Niech ten czyn stanie się wśród ludzi znany, per crucem Christi.\"
+5046|\"Geneon genetron genitul\ncatalon care trist pabist\"
+5048|\"I z dwóch jeden,\nA z jednego nic\"
+5050|\"Ecce dolgula medit dudum\"
+5052|\"Tigad tigad tigad\ncalicet aclu\"
+5054|\"Proszę cię, vinca pervinca, pożądana dla swych licznych zalet, byś przyszła do mnie radośnie, kwitnąc swymi cnotami, i obdarzyła mnie takimi przymiotami, bym był osłonięty, zawsze szczęśliwy i nietknięty przez trucizny ani gniew.\"
+5056|\"Aby przepędzić krasnoluda\"
+5058|\"By nigdy nie zaszkodziło to choremu\nAni temu, kto zdobędzie to zaklęcie,\nAni temu, kto potrafi je zaśpiewać.\"
+5060|\"Przeciw krasnoludowi napisz to wzdłuż ramion\"
+5062|\"Jeśli tkwi tu choć odrobina żelaza,\nDzieło wiedźm, niech się stopi!\"
+5064|\"Czyń, jak napominam: zostań przy swoim,\nA mnie zostaw moje; niczego twojego nie pragnę\"
+5065|\"Garmundzie, sługo Boży,\nZnajdź to bydło i przyprowadź to bydło\"
+5067|\"Contriue deus omnem malum et nequitiam, per uirtutem patris et filii et spiritus sancti.\"
+5069|\"Odśpiewaj nad tym dziewięć razy litanię, dziewięć razy Ojcze nasz i dziewięć razy to zaklęcie\"
+5072|\"Crux mihi uita et tibi mors inimico; alfa et o, initium et finis, dicit dominus.\"
+5074|\"Naborrede, unde uenisti\"
+5077|\"Zawsze nosiłam ze sobą tego wielkiego, silnego bohatera\"
+5079|\"In nomine domini summi sit benedictum.\"
+5083|\"Malignus obligavit, angelus curavit, dominus saluavit.\"
+5086|\"Tollam te artemesia, ne lassus sim in via.\"
+5089|\"Przeciw ukąszeniu węża niektórzy radzą nam wymówić jedno słowo\"
+5090|\"O pars et o rillia pars et pars iniopia est alfa et o initium.\"
+5094|\"Gdy ktoś ci coś ukradnie, napisz to w milczeniu\"
+5096|\"Giug farig fidig\ndelou delupih\"
+5098|\"Lilumenne, boli niewymownie, gdy się położy; stygnie, gdy na ziemi pali najsrożej; finit, amen.\"
+5100|\"Quando natus est Christus, fugit dolor.\"
+5102|\"Ecce dolgola nedit dudum\nbethecunda braethecunda\"
+5104|\"Ranmigan adonai eltheos mur.\"
+5106|\"Wokół ran owinąłem najlepsze z leczniczych amuletów,\nBy rany nie paliły ani nie pękały\"
+5108|\"Remedium facio ad ventris dolorem.\"
+5110|\"Guzie, guzie, mały guzku,\nTu nie będziesz budował ani miał mieszkania\"
+5112|\"Czyń tak przez dziewięć dni: wkrótce wyzdrowieje.\"
+5114|\"Tego dnia zaklęcie nie będzie miało mocy, by cię skrzywdzić.\"
+5116|\"Gonomil orgomil marbumil,\nmarbsairamum tofed tengo\"
+5119|\"Kimkolwiek jest ten elf, to wystarczy za lekarstwo\"
+5121|\"Siadajcie, panie zwycięstwa, opadnijcie na ziemię!\nNigdy nie odlatujcie do lasu!\"
+5225|W mitologii nordyckiej Thjodrorir był krasnoludem, który znał potężne zaklęcie. Śpiewał je przed drzwiami boga Dellinga, by przynieść bogom moc, elfom chwałę, a Odynowi mądrość. Thjodrorir pojawia się w <a href='literary_text:hovamol'>Hovamol</a>.
+5227|Brokk to krasnolud z mitologii nordyckiej, znakomity kowal. Jest bratem Eitriego.
+5229|Eitri to krasnolud z mitologii nordyckiej, znakomity kowal. Jest bratem Brokka.
+5231|Ivaldi to krasnolud z mitologii nordyckiej, którego synowie byli mistrzami kowalskimi.
+5233|Gandalf to krasnolud z mitologii nordyckiej. Jego imię znaczy „magiczny elf”.
+5235|Vindalf to krasnolud z mitologii nordyckiej. Jego imię znaczy „wietrzny elf”.
+5237|W mitologii nordyckiej Bafur był jednym z krasnoludów, którzy wykuli potężne pęta Gleipnir.
+5239|W mitologii nordyckiej Bifur był jednym z krasnoludów, którzy wykuli potężne pęta Gleipnir.
+5241|W mitologii nordyckiej Bombor był jednym z krasnoludów, którzy wykuli potężne pęta Gleipnir.
+5245|W mitologii nordyckiej Nain był jednym z krasnoludów, którzy wykuli potężne pęta Gleipnir.
+5247|W mitologii nordyckiej Nar był jednym z krasnoludów, którzy wykuli potężne pęta Gleipnir.
+5249|W mitologii nordyckiej Niping był jednym z krasnoludów, którzy wykuli potężne pęta Gleipnir.
+5251|W mitologii nordyckiej Nori był jednym z krasnoludów, którzy wykuli potężne pęta Gleipnir.
+5253|W mitologii nordyckiej Dvalin był krasnoludem, który nauczył swoich pobratymców wiedzy o runach.
+5255|W <a href='literary_text:alvissmol'>Alvissmol</a> Alvis to krasnolud o niezwykłej wiedzy, który pragnie poślubić córkę Thora. Jego imię znaczy „wszechwiedzący” lub „wszechmądry”.
+5260|W mitologii nordyckiej Regin był zdolnym krasnoludzkim kowalem i bratem smoka Fafnira.
+5263|W mitologii nordyckiej Eikinskjaldi to imię krasnoluda, który wywędrował ze Svarinshaug do Joruvellir. \"Eikinskjaldi\" znaczy w języku staronordyjskim „dębowa tarcza”.
+5336|\"Tam Modsognir stał się najmożniejszy\nZe wszystkich krasnoludów, a Durin po nim;\nWiele podobizn ludzkich stworzyły\nKrasnoludy w ziemi, jak Durin powiedział.\"\n- Tradycyjna poezja krasnoludów
+5337|W mitologii nordyckiej Modsognir, przywódca krasnoludów, pojawia się w <a href='literary_text:voluspo'>Voluspo</a> jako jeden z pierwszych i najpotężniejszy z nich.
+5358|\"Moc śpiewał bogom, a chwałę krasnoludom,\nI mądrość Hroptatyrowi mądremu.\"\n- Tradycyjna poezja krasnoludów
+5359|W <a href='literary_text:hovamol'>Hovamol</a> Thjodrorir był krasnoludem, który znał potężne zaklęcie, a Dvalin krasnoludem, który podobno nauczył swój lud sztuki run.
+5370|Miód pitny często pojawia się w mitologii germańskiej, z której wywodzą się krasnoludy. W jednym z mitów krasnoludy Fjalar i Galar zaprosiły mędrca Kvasira na wielką ucztę w swojej siedzibie, a potem go zamordowały i uwarzyły z jego krwi wyjątkowy trunek, ~<Miód Poezji~>. Tak jak liczyła bezlitosna para, wypicie miodu obdarzyło ich rozległą wiedzą Kvasira. <a href='literary_text:voluspo'>Voluspo</a> wspomina, że w Nidavellir istniał krasnoludzki dwór ze złota. Dwór Lyr pojawia się w <a href='literary_text:svipdagsmol'>Svipdagsmol</a>.
+5373|\"Odpowiedz mi, strażniku, o co zapytam,\nBo teraz prawdę chcę poznać:\nJak zowią ten dwór, otoczony tu\nMigotliwym magicznym płomieniem?\"\n- Tradycyjna poezja krasnoludów (Durin)
+5377|\"Tak zdobywamy jedzenie, chłopcze. Jesteśmy tu blisko powierzchni, więc przez szczeliny w stropie wpada trochę słońca. Jeśli chuchamy i dmuchamy na rośliny, zwykle starcza dla wszystkich. Smakują paskudnie, ale tak przetrwaliśmy te wszystkie długie lata.\"\n- Hamel, lord Knalgi
+5379|\"Głośno ryczą krasnoludy przy kamiennych wrotach,\nWładcy skał: czy chcecie wiedzieć więcej?\"\n- Tradycyjna poezja krasnoludów
+5381|Jednym ze śladów krasnoludzkiej obróbki drewna w mitologii nordyckiej jest opowieść o tym, jak synowie Ivaldiego wykonali statek Skidbladnir i włócznię do rzucania Gungnir. Skidbladnir pojawia się w <a href='literary_text:grimnismol'>Grimnismol</a>.
+5383|\"Śmiały sztandar krainy Untersberg\nNie z jej własnej ziemi pochodzi;\nZ Krasnoludzkiej Krainy, ponurej i starej,\nRęką kowala run stworzony.\"\n- <a href='literary_text:the_sceptre_of_fire'>Berło Ognia</a>
+5384|Jednym z głównych talentów krasnoludów w mitologii nordyckiej było kowalstwo. W wielu mitach krasnoludzcy kowale tworzą cudowne artefakty dla bogów, a czasem nawet dla śmiertelników.
+5386|W mitologii nordyckiej krasnoludy są silnie związane z kamieniem: mieszkają w skalistych wzgórzach i kamiennych jaskiniach. <a href='literary_text:voluspo'>Voluspo</a> nazywa je „władcami skał”.
+5398|Brama Thrymgjol i jej twórcy, synowie krasnoluda Solblindiego, pojawiają się w <a href='literary_text:svipdagsmol'>Svipdagsmol</a>, utworze z mitologii nordyckiej. Nazwa \"Thrymgjol\" znaczy „głośno szczękająca”.
+5399|\"To musi być jeden z tych <a href='faction:surghan_mercenaries'>surghańskich najemników</a>. Założę się, że <a href='faction:shinsplitter_clan'>Łamignaty</a> wynajęły ich więcej. To dla nas zła wiadomość, bo to zabójczy, zahartowani w boju wojownicy.\"\n- <a href='character:baglur'>Baglur</a>, były wojownik <a href='faction:norlund_clan'>Norlundów</a>
+5410|\"Thrymgjol ją zowią; zrobili ją trzej\nSynowie Solblindiego;\nI trzyma jak pęta wędrowca, który\nOdważy się unieść zasuwę.\"\n- Tradycyjna poezja krasnoludów (Strażnik)
+5419|\"Śmiały sztandar krainy Untersberg\nNie z jej własnej ziemi pochodzi;\nZ Krasnoludzkiej Krainy, ponurej i starej,\nRęką kowala run stworzony.\"
+5478|\"Jak wam się widzi wielkoduszna panna,\nCo z pomocą srogiej bogini losu\nPomściła ojca? Sprawiła, że król Szwecji\nZawisł w powietrzu na złotym stryczku.\"\n- Thjodolf z Hvinu
+5540|W okresie wędrówek ludów Germanie, w tym zachodni, używali w walce takich długich mieczy.
+5643|W Guta Sadze Hafthi był synem Thieluara i jako pierwszy osiadł na Gotlandii, którą odkrył jego ojciec.
+5645|W Guta Sadze Huitastierna była żoną Hafthiego. Razem jako pierwsi osiedli na Gotlandii.
+5647|W Guta Sadze Guti był najstarszym synem Hafthiego i Huitastierny i odziedziczył po nich północną jedną trzecią Gotlandii.
+5649|W Guta Sadze Graip był drugim synem Hafthiego i Huitastierny i odziedziczył po nich środkową jedną trzecią Gotlandii.
+5651|W Guta Sadze Gunfiaun był najmłodszym synem Hafthiego i Huitastierny i odziedziczył po nich południową jedną trzecią Gotlandii.
+5676|\"Włócznią potrząsał, tarczą wywijał,\nKonia spinał ostrogą, mieczem rąbał;\nWojny wzniecał i pole czerwienił,\nZabijał wojów i zdobywał ziemię.\"\n- <a href='literary_text:rigsthula'>Rigsthula</a>
+5677|\"Erala\" to pragermańskie słowo oznaczające „wojownika”. Hełm wojownika wzorowany jest na hełmach z Viksø z nordyckiej epoki brązu, których używano podczas ceremonii.
+5680|\"Kuni\" to pragermańskie słowo oznaczające „szlachetnie urodzonego”.
+5683|\"Druhtana\" to pragermańskie słowo oznaczające „dowódcę drużyny” i „księcia”.
+5685|\"Siedział tam pan domu, cięciwę do łuku skręcał,\nStrzały strugał i łuki kształtował.\"\n- <a href='literary_text:rigsthula'>Rigsthula</a>
+5686|\"Skutan\" to pragermańskie słowo oznaczające „łucznika”.
+5690|Przodkowie ludów germańskich z epoki brązu hodowali na swoich farmach różne rośliny i zwierzęta. Uprawiali między innymi pszenicę, proso i groch, a najczęściej trzymali owce i świnie. Ich zwierzęta były zwykle mniejsze od dzisiejszych, ale za to odporniejsze.
+5696|W Danii znaleziono wiele mieczy z epoki brązu. Mężczyźni używali ich nie tylko w walce, ale też jako symbolu pozycji społecznej.
+5699|W duńskich bagnach znaleziono wiele zachowanych tarcz z brązu, pochodzących z okresu archeologicznego zwanego nordycką epoką brązu (zdaniem wielu badaczy właśnie wtedy język praindoeuropejski przekształcił się w pragermański). Tarcz tych zapewne nie używano w walce, lecz w obrzędach związanych ze słońcem i porami roku.
+5710|\"Wiedz, pełzający robaku ziemi, żem jest Pypo, król gnomów.\"\n- Pypo, król Untersbergu
+5714|\"Nazywam się Adalga i jestem córką Bimbama I, króla gnomów. A ty czym jesteś?\"\n- Adalga, księżniczka Untersbergu
+5726|\"Z potężnym hukiem wielka góra pękła i wyszła z niej cała gromada maleńkich górskich gnomów, tańczących dziwacznie jak duszki z innego świata.\"\n- Gnomy z Gór Solnych
+5743|\"O głupi przybyszu, spętany tępymi zmysłami;\nW samym sobie musisz odnaleźć gnoma.\nPoznaj siebie, a przez to poznasz\nŻycie w górze i w świecie pod ziemią.\"
+5745|\"O, czymże jest ta tajemna tęsknota,\nCo wzbiera w moim sercu?\nNieznane moce, tłoczne i wezbrane,\nRozrywają lite skały.\"
+6139|\"O czynie strasznej sławy śpiewam,\nJak przez zdradliwą Berę, niegodziwą królową,\nUjrzano mordercze ręce braci,\nWzniesione jedna na życie drugiego.\"\n- Thjodolf z Hvinu
+6211|\"Jam jest Alvis, a pod ziemią\nMam dom swój wśród skał;\nZ woźnicą rydwanu chcę słowo zamienić,\nNiech bogowie nie łamią przysięgi.\"\n- Alvis
+6213|\"Bądź pozdrowiony, Sigurdzie! Zwyciężyłeś\nI Fafnira w walce zabiłeś;\nZe wszystkich ludzi, co stąpają po ziemi,\nTyś, zda mi się, najbardziej nieustraszony.\"\n- Regin
+6219|\"Tu wychowam nieustraszonego księcia,\nPrzybył do nas dziedzic Yngvego;\nNajszlachetniejszy bohater pod słońcem,\nNici jego losu oplatają wszystkie krainy.\"\n- Regin
+6222|\"Syn królów z wielkiego rodu Freya,\nPierwszy w bitwie, w walce, w łowach,\nSpadł z rumaka, a jego mózg\nLeży zmieszany z błotem równin Uppsali.\"
+6380|Wygląd ratusza wzorowany jest na ratuszu w Tallinnie, który wznieśli kupcy hanzeatyccy.
+6407|\"Że Hildebrand był moim ojcem,\na ja jestem Hadubrand.\nDawno temu odszedł na wschód,\nuchodząc przed nienawiścią Otachera\"\n- Hadubrand
+6409|Raz zasiadły Idisi, zasiadły tu i tam.\nJedne wiązały pęta, drugie wstrzymywały wojsko,\nInne kuły w okowy:\nWyrwij się z więzów, ujdź wrogom!
+6411|Członek do członka, jakby były sklejone.
+7289|Mitologia nordycka opisuje Brimira jako najlepszy z mieczy.
+7290|\"Ze wszystkich bogów Odyn jest największy,\nA Sleipnir najlepszy z rumaków;\nBifrost z mostów, Bragi ze skaldów,\nHobrok z jastrzębi, Garm z psów,\na Brimir z mieczy.\"\n- <a href='literary_text:grimnismol'>Grimnismol</a> (Grimnir)
+7292|W mitologii nordyckiej Laevatein („Raniąca Różdżka”) był mieczem, który Loki wykuł za pomocą run u wrót Niflheimu. Spoczywał pod dziewięcioma zamkami w skrzyni Laegjarna, a strzegła go Sinmora.
+7293|\"Jest tam Laevatein, który Lopt runami\nWykuł u wrót śmierci;\nW skrzyni Laegjarna leży u Sinmory,\nA dziewięć zamków mocno go trzyma.\"\n- <a href='literary_text:svipdagsmol'>Svipdagsmol</a> (Fjolsvith)
+7296|Nordowie nazywali pewną gwiazdę (lub asteryzm) „Pazurami Wilka”.
+7298|W mitologii nordyckiej Frey miał ostry, lśniący miecz, szczególnie potężny w walce z olbrzymami.
+7299|\"Daj mi więc konia, co idzie przez mrok\nI migotliwy magiczny płomień;\nI miecz, który sam walczy\nZ ponurymi olbrzymami.\"\n- <a href='literary_text:skirnismol'>Skirnismol</a> (Skirnir)
+7301|W mitologii nordyckiej Gram był mieczem, który Odyn dał Sigmundowi. Później pękł na kawałki, a Regin przekuł go dla Sigurda.
+7302|\"Z mieczem pośrodku trzy noce będziesz spał\nZ tą, którą zdobędziesz na żonę Gunnara.\"\n- <a href='literary_text:gripisspo'>Gripisspo</a> (Gripir)
+7304|W mitologii nordyckiej Hrotti („Kłujący”) był mieczem Fafnira, który zabrał Sigurd.
+7305|\"Znalazł tam Sigurd ogromny skarb złota i napełnił nim dwie skrzynie; zabrał hełm grozy, złotą kolczugę, miecz Hrotti i wiele innych drogocennych rzeczy.\"\n- <a href='literary_text:fafnismol'>Fafnismol</a>
+7307|W mitologii nordyckiej Rithil („Szybki”) był mieczem Regina, którym wyciął serce swojemu bratu Fafnirowi. Jedno ze źródeł podaje inną nazwę miecza: Refil („Wąż”).
+7308|\"Potem Regin podszedł do Fafnira i wyciął mu serce swoim mieczem, zwanym Rithil, a następnie pił krew z ran.\"\n- <a href='literary_text:fafnismol'>Fafnismol</a>
+7310|W mitologii nordyckiej Sigrljóma („Światło Bitwy”) była magicznym mieczem, którym Högni walczył z Sörlim Silnym.
+7314|\"To właśnie narzędzie, którym nasz najwybitniejszy kowal run wykonał Berło Ognia. Jest jednak pradawne, o wiele starsze od Thursagana; on tylko władał nim jako ostatni.\"\n- Angarthing
+7318|W mitologii słowiańskiej bóg Perun władał toporem do rzucania. Pod względem roli i pochodzenia często utożsamia się go z Mjollnirem, młotem Thora. Nazwa Toporik znaczy po rosyjsku „toporek”.
+7319|\"Mądry Vingthor\nMa dziewięciu synów:\nTrzech uderza, trzech grzmi,\nTrzech ciska błyskawice.\"\n- Tradycyjna poezja krasnoludów
+7321|W mitologii nordyckiej Svalin („Chłodząca”) była tarczą, która stała przed słońcem i chroniła góry i morze przed spłonięciem.
+7322|\"Przed słońcem stoi Svalin,\nTarcza lśniącego boga;\nGóry i morze stanęłyby w ogniu,\nGdyby sprzed słońca opadła.\"\n- <a href='literary_text:grimnismol'>Grimnismol</a> (Grimnir)
+7329|Nordowie nazywali pewną gwiazdę „Kopytem Alsvida”. Alsvid to w mitach nordyckich jeden z koni słońca.
+7332|Nordowie nazywali pewną gwiazdę „Uchem Arvaka”. Arvak to w mitach nordyckich jeden z koni słońca.
+7334|W mitologii nordyckiej Brisingamen („Naszyjnik Brisingów”) był złotym naszyjnikiem, który czterech krasnoludzkich kowali wykonało dla bogini Frei.
+7335|\"Wielka siedziba krasnoludów zadrżała\nI pękł potężny naszyjnik Brisingów.\"\n- Tradycyjna poezja krasnoludów
+7337|W mitologii nordyckiej Andvaranaut („Łup Andvariego”) był złotym pierścieniem Andvariego, który siłą odebrał mu Loki. Po kradzieży Andvari przeklął każdego, kto wejdzie w jego posiadanie. Pierścień miał moc tworzenia złota.
+7338|\"Teraz złoto, które niegdyś miałem,\nPrzyniesie śmierć dwóm wojownikom\nI nieszczęście ośmiu bohaterom;\nŻaden krasnolud nie zazna radości z mego bogactwa.\"\n- <a href='literary_text:reginsmol'>Reginsmol</a> (Andvari)
+7340|W mitologii nordyckiej Draupnir („Kapiący”) był złotym naramiennikiem, który krasnoludy Brokk i Eitri wykonały dla Asów. Co dziewiątą noc kapało z niego osiem pierścieni o tej samej wadze złota. Draupnira spalono na stosie pogrzebowym razem z Balderem, synem Odyna.
+7341|\"Pierścienia nie pragnę, choć spalono go\nPrzed laty z synem Hroptatyra;\nW moim domu nie brak złota\nWśród bogactw, którymi włada mój ojciec.\"\n- Tradycyjna poezja krasnoludów
+7345|W mitologii nordyckiej Gjall („Dźwięczny Róg”) był rogiem boga Heimdalla, który po zadęciu słychać było we wszystkich dziewięciu światach.
+7347|Na początku V wieku wykonano róg i wyryto na nim runami imię twórcy: Hlewagastiz.
+7348|\"Ja, Hlewagastiz z lasu, róg wykonałem.\"
+7349|W mitologii nordyckiej bohater Sigurd (przez uczonych utożsamiany z historycznym królem Franków Sigebertem) upiekł serce potwora Fafnira i po jego zjedzeniu zapewne zyskał siłę.
+7350|\"Siedzi tam Sigurd, krwią zbryzgany,\nI serce Fafnira piecze w ogniu\"\n- <a href='literary_text:fafnismol'>Fafnismol</a>
+7352|\"Może jednak, mając księgę i Młot, zdołamy znów szkolić i wtajemniczać kowali run.\"\n- Angarthing, krasnoludzki świadek
+7353|Kamienie Heimdalla to mistyczne miejsce, które w nordyckiej epoce brązu służyło do śledzenia ruchu gwiazd. Nazwę nadali mu współcześni archeolodzy. \"Haimadala\" to imię bóstwa oddane w języku pragermańskim, bliższym mowie tamtych czasów.
+7354|W anglosaskim poemacie \"Beowulf\" Heorot to dwór, który zbudował duński król Hrothgar.
+7356|\"Wszyscy do jaskiń i zabić tych, którzy są jeszcze w środku!\"\n- Durstorn, wódz Norlundów
+7359|\"Za dawnych dni synowie Ivaldiego\nPięknie zbudowali Skidbladnir,\nNajlepszy ze statków, dla jasnego boga Freya,\nSzlachetnego syna Njorda.\"\n- <a href='literary_text:grimnismol'>Grimnismol</a>
+7360|Skidbladnir pojawia się w mitologii nordyckiej jako statek, który synowie Ivaldiego zbudowali dla boga Freya. Podobno zawsze miał pomyślny wiatr i dawał się złożyć tak, że mieścił się w kieszeni. Nazwa statku znaczy w języku staronordyjskim „o drewnianych klepkach”.
+7362|\"Varvę spustoszono mieczem\nI wzięto pomstę za ptaka,\nMałego ptaka, co zwykł przynosić\nWieści do ucha wielkiego króla.\"\n- Thjodolf z Hvinu
+7363|Varva była w starożytności farmą na Jutlandii. Ynglinga Saga opowiada, że przyleciał tam kiedyś wróbel szwedzkiego króla Daga, który przynosił władcy wieści z dalekich krain. Wróbel zjadł trochę ziarna gospodarza, a ten zabił go, ciskając kamieniami. Gdy król odkrył, że wróbla zabito w Varvie, wysłał wojsko, by zemścić się na mieszkańcach farmy. Kiedy miał przeprawić się przez Bród Skiotana i wrócić do Szwecji, niewolnik cisnął w niego widłami do siana, trafił go w głowę i zabił.
+7368|\"Nový Hrad\" znaczy po czesku „nowy zamek”.
+7370|Klementinum to wielki zespół budynków wzniesiony w Pradze przez zakon jezuitów. Obejmował sześć dziedzińców, dwa kościoły i dwie kaplice. Jezuici opuścili go w 1773 roku, gdy papież rozwiązał ich zakon.
+7373|Daliborka była wieżą więzienną w Pradze, nazwaną od najsłynniejszego więźnia, Dalibora z Kozojed.
+7375|Biała Wieża była wieżą w Pradze.
+7377|Mihulka była wieżą w Pradze.
+7379|Ploskovice były warownią pod Litomierzycami.
+7381|Kościół Tyński to kościół w Pradze.
+7383|Ungelt, zwany też Dworem Tyńskim, był królewskim urzędem celnym w Pradze.
+7385|Sklep żelazny Rotta znajdował się w Pradze.
+7387|V Kotcich było targowiskiem w Pradze.
+7389|Lwi Dwór był zwierzyńcem w Pradze.
+7391|Pałac Czerniński zbudowano na placu Loretańskim w Pradze dla Humprechta Czernina z Chudenic, posła Świętego Cesarstwa Rzymskiego w Wenecji.
+7393|Synagoga Staronowa stoi w Pradze.
+7477|\"Co to ma być? Gryfy w moim zamku? Zabrać stąd te bestie!\" - Relgorn, wódz <a href='faction:norlund_clan'>klanu Norlund</a>

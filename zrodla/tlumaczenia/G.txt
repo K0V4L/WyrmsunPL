@@ -1,0 +1,151 @@
+3566|Nasza szlachta domaga się, byśmy rozszerzyli panowanie na wszystkie ziemie morawskie, w tym na leżącą na wschodzie Nitrę.
+3568|1 maja to Święto Pracy, obchodzone na cześć ludzi pracy na całym świecie.
+3598|Od dziesięcioleci Mercja cieszy się zwierzchnictwem nad Anglią. Król Wesseksu Egbert dostrzega okazję i pragnie uderzyć szybko i mocno na ziemie Mercji, by na zawsze złamać jej władzę nad pozostałymi królestwami południowej Anglii.
+3600|\"Thunresdæg\" to czwartek w języku staroangielskim. Nazwa oznacza „dzień Thora”.
+3603|\"Tiwesdæg\" to wtorek w języku staroangielskim. Nazwa oznacza „dzień Tiwa”.
+3627|Z biegiem lat opanowaliśmy znaczną część Morza Bałtyckiego. Zdobywając jeszcze kilka ziem, wyeliminujemy resztę rywali i zapanujemy nad całym tym morzem.
+3659|Ziemie estońskie to doskonały cel ekspansji za Bałtykiem, która umocni naszą pozycję na tym morzu.
+3661|Większość Skandynawii jest już pod naszym panowaniem. Jeśli zdobędziemy resztę, Skandynawia nareszcie będzie jednością!
+3663|Nasza władza nad rodzimymi ziemiami się umocniła, nadszedł więc czas na ambitniejsze przedsięwzięcie: podporządkowanie Norwegii.
+3665|\"Týsdagr\" to wtorek w języku staronordyjskim. Nazwa oznacza „dzień Tyra”.
+3673|Wódz Duńczyków, Fridfrode, zaprosił Fiolnera na wielką ucztę w swojej siedzibie. Czy przyjmiemy zaproszenie?
+3675|6 listopada to w Szwecji Dzień Gustawa Adolfa, święto słynnego króla, który uczynił z kraju mocarstwo.
+3678|Szwedzki król Svegdir chce wyruszyć na poszukiwanie drogi do Asgardu, krainy Odyna. Mówi się, że przejście leży na wschód od jego ojczyzny.
+3680|29 maja to w Szwecji Dzień Weterana.
+3683|Estonia jest mocno w naszych rękach, możemy więc użyć jej jako bazy do dalszej ekspansji na południe, do Inflant.
+3685|Skoro nasza władza w Skanii się umocniła, musimy spojrzeć na południe, za morze. Leży tam Pomorze, którego zdobycie da nam większy wpływ na sprawy kontynentu.
+3687|Skania na naszej południowej granicy dojrzała do podboju. Musimy nad nią panować, by nasze statki mogły swobodnie przepływać przez Sund.
+3689|Ynglingowie, wywodzący swój ród od boga Freya, stali się dynastią panującą Szwedów. Przez pokolenia będą prowadzić swój lud ku chwale i umacniać królestwo!
+3691|Mistrz budowlany zaproponował nam przebudowę dworu w Kopenhadze: w miejscu starej budowli stanąłby wspaniały nowy dwór. Będzie to oczywiście wymagało pewnej ilości zasobów.
+3693|Wielcy właściciele ziemscy proponują prawo zwane Stavnsbandet, które ograniczy mężczyznom swobodę przemieszczania się. Ma ono także ułatwić ocenę potencjalnych rekrutów do naszej armii.
+3696|Ragnar Lodbrok nie żyje. Podczas najazdu na angielskie wybrzeże król Nortumbrii Ella pojmał wielkiego wikinga i wrzucił go na śmierć do dołu z wężami. Krew synów wrze z gniewu na wieść o losie ojca i przysięgają zemstę. Postanawiają poprowadzić do Anglii wielką armię i dać Anglosasom lekcję, której nigdy nie zapomną.
+3698|Nasza arystokracja domaga się uchwalenia prawa zwanego Vornedskabet, które ograniczy chłopom swobodę przemieszczania się.
+3700|Siwowłosy starzec pragnie zbudować dla rodziny okazałe gospodarstwo i obiecuje pomocnikom hojną nagrodę.
+3701|Zaznacz robotnika, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk „Farma”, by postawić budynek potrzebny w tym zadaniu.
+3724|Nasi kapłani ogłaszają, że okolice Malmö to szczególnie pomyślne miejsce na świątynię boga Haimadali, i nalegają, byś rozpoczął jej budowę.
+3725|Zaznacz burę, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk „Świątynia”, by postawić budynek potrzebny w tym zadaniu.
+3733|Panowanie nad obróbką metalu jest niezbędne, by wódz utrzymał swoją pozycję. Budowa kuźni umocni twoją władzę nad metalem i zwiększy poparcie.
+3757|Wodzu, powinniśmy ufundować nową, wielką świątynię dla naszego ludu w pobliżu osady [site:stockholm.current_cultural_name]. Ludzie zyskają miejsce kultu, a mądrzy kapłani pomogą nam zbierać podatki.
+3762|Grupa rzemieślników przedstawia ci plany okrągłych tarcz z brązu, ozdobionych symbolami słońca i cyklu pór roku. Aby je zrealizować, potrzebuje jednak pieniędzy.
+3765|Krzepki chłop Thrahila nieśmiało sugeruje, by zebrać drewno, żeby nasi ludzie mogli się ogrzać i zbudować nowe domy.
+3766|Zaznacz burę i kliknij prawym przyciskiem drzewo lub stos drewna, by zacząć zbierać drewno.
+3773|Fryderyk Barbarossa, książę Szwabii, został wybrany na następcę swojego stryja, cesarza rzymskiego. Umocnienie władzy nad niezależnymi książętami Cesarstwa będzie jednak wyzwaniem.
+3775|Władza Barbarossy w Niemczech jest już pewna, ale we Włoszech wiele miast sprzymierzyło się przeciw niemu i utworzyło Ligę Lombardzką.
+3777|Henryk Lew, książę Saksonii i kuzyn cesarza Barbarossy, wszczął bunt. Cesarz musi teraz ruszyć, by przywrócić porządek w wielkim północnym księstwie.
+3854|Andvari, syn Oina, stoi teraz na czele swojego klanu. Niedawno odkryliśmy, że ukrywa sporo złota... Niektórzy możni sugerują napaść na siedzibę Andvariego, by jego złoto zasiliło nasz skarbiec.
+3856|Warownia Shorbear dzięki wąskim przejściom doskonale nadaje się do obrony. Nie możemy jednak polegać na samej naturze. Budowniczowie radzą wznieść tam bastion, by stała się naprawdę niezdobyta.
+3857|Zaznacz miodosytnię w osadzie Warownia Shorbear i kliknij przycisk „Ulepsz do: Bastion”, by zmienić ją w bastion.
+3859|Ivaldi i jego synowie zamierzają wykuć niezwykłą włócznię. Potrzebują do tego sporo materiałów.
+3861|Bracia Brokk i Eitri zasłynęli niezwykłymi zdolnościami kowalskimi. Gdyby pracowali dla nas, byłby to prawdziwy dar losu.
+3862|W miodosytni można zwerbować kilku bohaterów.
+3865|Mistrzowie kowalscy, bracia Brokk i Eitri, chcą stworzyć złoty pierścień, jakiego nikt z nas jeszcze nie widział. Proszą o potrzebne do tego złoto.
+3867|Mistrzowie kowalscy Brokk i Eitri mówią, że pragną wykuć wspaniały młot, silniejszy od wszystkich innych. Będą jednak potrzebowali mnóstwa metalu.
+3869|Klan krasnoludów pod wodzą Modsognira przybył do Svarinshaug w poszukiwaniu nowego domu. Czy zagrożony zewsząd przez wrogie siły natury przetrwa pierwszą zimę?
+3871|Pod wodzą Ariowista Swebowie przekroczyli Ren, by pomóc Sekwanom i Arwernom pokonać Eduów. Przywódca Swebów ma jednak większe ambicje, niż sądzą jego sojusznicy... pragnie podbić całą Galię.
+3922|Dom Wilczego Rodu.
+3936|Ukończ scenariusz „Dom na polach piasku”.
+3938|Osiągnij 100. poziom dowolną postacią.
+3940|Ukończ scenariusz „Potomstwo Haimadali”.
+3942|Osiągnij 20. poziom dowolną postacią.
+3944|Osiągnij 10. poziom dowolną postacią.
+3946|Awansuj Rugnura na kamiennego pana.
+3948|Pokonaj łupieżców w zadaniu „Zawarta umowa” na trudnym lub wyższym poziomie trudności.
+3950|Ukończ misję „Modry Dunaj”.
+3952|Ukończ misję „Wkroczenie do Galicji”.
+3954|Ukończ scenariusz „Pierwsze krasnoludy”.
+3956|Ukończ misje „Złupienie Iuvavum” i „Zburzenie Opitergium”.
+3958|Ukończ zadania „Ociekająca Sala”, „Głębia”, „Palący” i „Tkacz Snów”.
+3960|Osiągnij 10. poziom Modsognirem.
+3962|Ukończ misje „Zawarta umowa”, „Zamknięcie bram”, „W poszukiwaniu runotwórcy”, „Zbieranie materiałów”, „Wzgórza klanu Shorbear”, „Żmij” i „Jaskinie Płomienia”.
+3963|Ukończ scenariusze „Nad Vanaquisl”, „Wędrówka na zachód” i „Zasiedlenie Skandynawii”.
+3965|Ukończ zadania „Bracia mistrzowie kowalscy”, „Pierścień bogactw”, „Młot gromu” i „Wspaniała włócznia”.
+3967|Ukończ scenariusz „Saga o Gotach”.
+4801|Svarinshaug jest już za małe dla rosnącej ludności krasnoludów, więc klan Złotego Kopyta musi odejść i znaleźć nowy dom.
+4802|Młody wojownik Erala wierzy, że jego prawdziwym ojcem jest bóg Haimadala. Przekonany, że boskie pochodzenie przeznaczyło go do władania rozległymi ziemiami, wyrusza, by założyć dwór i zebrać drużynę...
+4804|Zebrawszy wielką armię, Asowie postanowili zaatakować lud Vanalandu i zagarnąć jego ziemie...
+4806|Klan krasnoludów pod wodzą Modsognira przybył do Svarinshaug w poszukiwaniu nowego domu. Czy przetrwa długo, otoczony przez wrogie siły?
+4807|Przerażeni straszliwą burzą rodzice oddali Thialfiego na służbę bogu piorunów Thunrazowi, gdy był jeszcze chłopcem. Teraz, już jako dorosły mężczyzna, usłyszał we śnie rozkaz bóstwa, by popłynąć na nieodkrytą wyspę...
+4808|Fryderyk Barbarossa, książę Szwabii, został wybrany na następcę swojego stryja, cesarza rzymskiego.\n\nCzy zdoła umocnić potęgę Cesarstwa i pomścić klęskę drugiej krucjaty?
+4809|Po długiej podróży Asowie docierają do ziem gotowych do zasiedlenia.
+4810|Heron z Aleksandrii wynalazł maszynę parową, a wkrótce kolejne odkrycia wstrząsnęły światem hellenistycznym. Na ziemiach greckich rozkwitła rewolucja przemysłowa, łącząca naukę z potęgą kosmicznych, mistycznych sił. Niebawem grecka pomysłowość sięgnęła jeszcze wyżej i powstały statki zdolne poruszać się w eterze...
+4812|Na rodzinnych stepach Asów brakuje żywności, więc muszą szukać drogi na zachód.
+4828|Przeczytaj wszystkie teutońskie dzieła literackie (dowolnym własnym bohaterem).
+4830|Przeczytaj wszystkie krasnoludzkie dzieła literackie (dowolnym własnym bohaterem).
+4893|Krasnoludzcy bracia Fjalar i Galar spiskują, by zabić mądrego boga Kvasira i uwarzyć z jego krwi potężny miód.
+4895|Skirnir, ludzki sługa boga Freya, musi dokonać dla swojego pana ważnych czynów.
+4897|Po wyniszczającym konflikcie z Rzymianami Marbod stara się poprowadzić plemię Markomanów na bezpieczniejsze ziemie.
+4898|Pod wodzą Ballomara Markomanowie toczą wojnę z potężnym Cesarstwem Rzymskim.
+4900|Czasy się zmieniają. Niezwyciężone niegdyś Cesarstwo Rzymskie padło ofiarą wewnętrznych kłopotów i zewnętrznego naporu. Grupa Swebów postanowiła skorzystać z okazji i wkroczyć do rzymskiej prowincji Galicja...
+4902|Do władzy doszedł frankijski wódz Chlodwig, który płonie żądzą powiększenia swoich ziem. Graniczy z zahartowanymi niedobitkami Rzymian i wojowniczymi plemionami, więc jego droga będzie musiała spłynąć krwią...
+4904|Uwięziony i upokorzony elfi książę Volund musi uciec swoim oprawcom...
+4906|Po śmierci króla Franków Chlotara I jego państwo podzielono między czterech synów: Chariberta, Chilperyka, Sigiberta i Guntrama. Ambitny Chilperyk pragnie powiększyć swoją część spadku kosztem braci, a jego zakusy na ziemie Sigiberta grożą wtrąceniem Francji w zaciekłą wojnę domową...
+4908|Grupa krasnoludów, rozbitków na odległej wyspie, staje do walki z kultem koboldów i ich pierwotnym bogiem!
+4910|Po śmierci Aelle z Deiry jego królestwo przejął władca Bernicji. Syn Aelle, Edwin, wtedy jeszcze dziecko, został potajemnie wywieziony do innego kraju, by ocalić życie. Po niemal dwudziestu latach wygnania zebrał armię, by odzyskać swoje dziedzictwo...
+4912|Gdy Halfdan Czarny miał zaledwie rok, jego ojca zamordowano, a matka musiała uciekać do Agder, królestwa swojego ojca. Teraz osiemnastoletni Halfdan odziedziczył ten kraj po dziadku...
+5272|Niebo nazywamy „ociekającą salą” z powodu wody, która czasem z niego spada. Mistrz wiedzy Alvis prosi, byś wyszkolił jeźdźca gryfa, dzięki któremu lepiej zbadamy przestworza.
+5273|Zaznacz dwór wojenny i kliknij przycisk szkolenia jeźdźca gryfa, by wyszkolić jednostkę potrzebną w tym zadaniu.
+5275|Nasz księżyc nazywamy „Lśniącym”, bo odbija światło, a słońce „Zwodzicielem Dvalina” – z powodu niebezpieczeństw, które czyhały na Dvalina za dnia poza bezpiecznymi podziemnymi domami. Mistrz wiedzy Alvis prosi, byś zachęcił mędrców do poznania tajemnic księżyca, słońca i gwiazd.
+5276|Zaznacz świątynię i kliknij przycisk badania astrologii, by poznać technologię potrzebną w tym zadaniu.
+5278|Spokój nazywamy „schronieniem dnia” – z powodu ciszy i bezpieczeństwa, którymi cieszymy się w domach pod ziemią. Mistrz wiedzy Alvis prosi, byś wsparł stworzenie pisma. Dzięki niemu będziemy mogli spisywać traktaty i lepiej poznać sztukę dyplomacji i zawierania pokoju.
+5279|Zaznacz bastion i kliknij przycisk „Zbadaj: Pismo runiczne”, by poznać technologię potrzebną w tym zadaniu.
+5281|Morze nazywamy „głębią”, bo jego wody są bezdenne. Mistrz wiedzy Alvis prosi, byś zbudował statek, dzięki któremu lepiej zbadamy morza.
+5282|Zaznacz przystań i kliknij przycisk budowy transportowca, by zbudować statek potrzebny w tym zadaniu.
+5284|Ogień nazywamy „palącym” z powodu ran, które zadaje ciału. Mistrz wiedzy Alvis prosi, byś zachęcił mędrców do odkrycia tajemnicy silnych łatwopalnych cieczy.
+5285|Zaznacz akademię i kliknij przycisk „Zbadaj: Alchemia”, by poznać technologię potrzebną w tym zadaniu.
+5287|Noc nazywamy „tkaczem snów”, bo gdy śpimy, snuje w naszych umysłach zwidy. Mistrz wiedzy Alvis prosi, byś zbudował świątynię, w której wyszkolimy kapłanów umiejących odczytywać wizje ze świata snów.
+5288|Zaznacz górnika, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk „Świątynia”, by postawić budynek potrzebny w tym zadaniu.
+5290|Krasnoludy z klanu Eikinskjaldi muszą odzyskać czaszkę Durahna Eikinskjaldiego, by udowodnić swoje prawa do władzy nad Joruvellir. Grobowiec Durahna padł jednak łupem bandy gnomich rabusiów...\n\nMapa: Grobowiec Durahna Eikinskjaldiego
+5292|Władca gnomów przybywa do małej placówki granicznej dowodzonej przez Rugnura i prosi, by jego klan wykuł mu wyjątkowe berło.\n\nMapa: Podnóże Chaincolt
+5294|Cofając się przed naporem łupieżców, Rugnur dociera do bram tuneli swojego klanu.\n\nMapa: Jaskinie Chaincolt
+5296|Wyprawa Rugnura dociera na północ i zaczyna szukać kowala run imieniem Thursagan – mędrca ognia.\n\nMapa: Północne Pustkowia
+5298|Rugnur i jego dzielni towarzysze spędzili dwa lata, zbierając materiały w tunelach wschodnich kopalń. Teraz zapuszczają się w samo serce ziem goblinów, by zdobyć ostatnie potrzebne składniki...\n\nMapa: Wschodnie Kopalnie
+5300|Durstorn, Rugnur i ich towarzysze ruszają na wzgórza klanu Shorbear. Szukają dostępu do wspaniałych narzędzi tego plemienia, bez których nie da się wykuć Berła Ognia.\n\nMapa: Wzgórza Shorbear
+5302|Krasnoludy Rugnura schodzą w głąb podziemnych jaskiń, próbując uciec przed klanem Łamignatów. Dotarły jednak do części starych wschodnich kopalń, która dawno temu stała się legowiskiem Svafnira... żmija.\n\nMapa: Legowisko Svafnira
+5304|Rugnur i jego towarzysze docierają w głąb Jaskiń Płomienia. Odnajdują tam starożytny krasnoludzki mechanizm, który może nie dopuścić, by berło wpadło w ręce Łamignatów.\n\nMapa: Jaskinie Płomienia
+5306|Gobliny zalewają krasnoludzkie osady w okolicy Jaskiń Płomienia. Trzeba obronić wulkaniczną kuźnię, by nie wykuły w niej niezwykłej broni, która zadałaby krasnoludom jeszcze większe straty.\n\nMapa: Legowisko Svafnira
+5308|Skarb Andvariego zagarnęły koboldy, które opiekują się żmijem Fafnirem. Jeśli ty i Regin chcecie odzyskać złoto, musicie wejść do niebezpiecznej siedziby Fafnira i zabić olbrzymią bestię.
+5310|Na surowej ziemi Nidavellir niewiele rośnie. Dawno temu nasz lud nauczył się uprawiać pożywne grzyby, dzięki czemu mogliśmy przetrwać i się rozmnożyć. Powinniśmy zbudować tu kilka farm grzybów, by się wyżywić.
+5311|Zaznacz górnika, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk farmy grzybów, by postawić budynek potrzebny w tym zadaniu.
+5313|Zniknął mędrzec z klanu Modsognira, porwany przez dwa krasnoludy: Fjalara i Galara. Modsognir posłał Durina, by wszedł do ich dworu, uratował mędrca – lub to, co z niego zostało – i wymierzył niegodziwej parze sprawiedliwość.\n\nMapa: Dwór Fjalara i Galara
+5315|Mistrz rzemiosła Ivaldi i jego synowie przygotowali plan wspaniałego okrętu o niezrównanej szybkości.
+5317|Skradziono naszyjnik, który czterej krasnoludzcy kowale wykonali dla żony Modsognira! Sprawcy, banda miejscowych krasnoludzkich złodziei, wymknęli się z nim zeszłej nocy do swojej kryjówki. Musimy odebrać naszyjnik bandytom!\n\nMapa: Aurvang
+5319|Odkryto, że w Svarinshaug żyje plemię koboldów, które zaatakuje krasnoludy, gdy tylko zobaczy je na swojej świętej ziemi. Klan Modsognira musi zabić koboldy i żmija, którego czczą: Grafvitnira.
+5321|Mądry Dvalin chce opracować system run i prosi nas o wsparcie. Twierdzi, że runy to nie tylko znaki o magicznym znaczeniu: pozwolą też utrwalić nasze myśli dla przyszłych pokoleń.
+5454|W królestwie Annwn wybuchła wojna domowa. Podstępny Hafgan sięgnął po tron króla Arawna. Wielu możnych przysięgło mu wierność, inni zaś dochowali jej królowi. Arawn rusza teraz ze swoimi zwolennikami, by zmierzyć się z Hafganem i jego poplecznikami...\n\nMapa: Annwn
+5653|Wodzu, nasze ziemie cieszą się dobrymi czasami, a lud przypisuje to tobie. Powinniśmy zbudować więcej farm, by wykorzystać tę pomyślność.
+5654|Zaznacz burę, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk „Farma”, by postawić budynek potrzebny w tym zadaniu.
+5656|Pracowity chłop Thrahila nieśmiało prosi o nową chatę dla siebie i rodziny. Zamieszkałby w niej z żoną, dwunastoma synami i dziewięcioma córkami, którzy doglądaliby w okolicy kóz i świń.
+5658|Młody chłop Karla, syn Abana i Ammon, szybko się uczy. Opanowuje właśnie budowę chat i gospodarstw i proponuje postawić nowe gospodarstwo, by dokończyć naukę.
+5660|Zawzięty wojownik Erala pragnie założyć własny dwór.
+5661|Zaznacz burę, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk „Dwór wodza”, by postawić budynek potrzebny w tym zadaniu.
+5663|Młody wojownik Erala szybko opanował sztukę miecza. Proponuje wyszkolić kilku dzielnych wojowników, by chronili naszą ojczyznę.
+5664|Zaznacz chatę wojowników i kliknij przycisk szkolenia erali, by wyszkolić jednostkę potrzebną w tym zadaniu.
+5666|Wódz naszego plemienia wywodzi swój ród od boga Haimadali. Powinniśmy zbudować świątynię na cześć tego potężnego bóstwa.
+5667|Zaznacz burę, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk „Świątynia”, by postawić budynek potrzebny w tym zadaniu. Gdy świątynia powstanie, kliknij ją, a zobaczysz przycisk „Czcij Haimadalę”. Aby Haimadala był dostępny, trzeba najpierw wybrać główne bóstwo (na przykład Wodanaza lub Thunraza).
+5669|Do uszu Erali dotarły pogłoski o świętym miejscu zwanym Kamieniami Haimadali. Wizyta tam mogłaby pozwolić mu lepiej poznać boga, którego uważa za ojca.
+5670|Aby dotrzeć do Kamieni Haimadali, Erala prawdopodobnie będzie potrzebował statku transportowego.
+5674|Dziki lud z Hlesey atakuje przepływające statki. Kapłani Thunraza wzywają nas, byśmy usunęli to zagrożenie i przywrócili bezpieczną żeglugę na tych wodach.
+5724|Zubożały krasnoludzki szlachcic szuka złota gnomów z Untersbergu.\n\nMapa: Untersberg
+5797|Jeden z głównych nakazów naszego boga Gathaarl mówi, że mamy się mnożyć, by przewyższyć wrogów liczebnie. Zbudujmy farmy, by wykarmić nasz lud... i zacznijmy pokrywać ziemię goblińską zielenią.
+5798|Zaznacz popychadło, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk „Farma”, by postawić budynek potrzebny w tym zadaniu.
+5800|Zakapturzona wiedźma Agniss uważa, że koniecznie musimy zbudować świątynię, by rozwinąć naszą mistyczną moc. Dodaje, że wyszkoleni w niej straszliwi szamani zasieją lęk w sercach wrogów i utrzymają w ryzach naszych ludzi.
+5801|Zaznacz popychadło, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk „Świątynia”, by postawić budynek potrzebny w tym zadaniu.
+5803|Bogaty pan kupiecki Dremac Paarsins chce wprowadzić wśród nas monety, by usprawnić wymianę towarów i usług. Będzie to jednak wymagało sporych nakładów.
+5804|Zaznacz twierdzę i kliknij przycisk „Zbadaj: Mennictwo”, by poznać technologię potrzebną w tym zadaniu.
+5806|Doświadczony taktyk Ioun oświadcza, że musimy szybko zbudować mesę, by szkolić żołnierzy i rozwijać wiedzę o taktyce. Mówi, że jeśli się z tym spóźnimy, możemy zginąć z rąk wrogów.
+5807|Zaznacz popychadło, naciśnij przycisk „Wznieś budowlę”, a potem kliknij przycisk „Mesa”, by postawić budynek potrzebny w tym zadaniu.
+5809|Uczony Orza Chahax uważa, że naszej cywilizacji sporo brakuje do wyrafinowania. Mówi, że powinniśmy wesprzeć stworzenie pisma, by łatwiej przekazywać wiedzę z pokolenia na pokolenie.
+5810|Zaznacz twierdzę i kliknij przycisk „Zbadaj: Pismo”, by poznać technologię potrzebną w tym zadaniu.
+6189|Młody Tror osiągnął pełnoletność i prosi, byś przyniósł mu broń jego ojca.
+6191|Wodzu, przynoszę smutną wieść o wróblu, którego tak pilnie tresowałeś. Kilka dni temu poleciał do gospodarstwa zwanego Varva w Reidgotalandzie. Chłop zobaczył ptaka przy swoich plonach, rzucił kamieniem i go zabił! Czy zemścimy się i spalimy Varvę do gołej ziemi?
+6193|W naszym królestwie jest wiele niezamieszkanych pustkowi, przez które długo się podróżuje. Jeśli mamy zasiedlić więcej ziem, powinniśmy budować drogi w całym kraju.
+6195|Ottar założył się z Argantyrem o całe swoje dziedzictwo, który z nich ma znakomitszy ród. Prosi teraz, byś zabrał go do wieszczki, która opowie mu o jego przodkach.
+6350|Pod wodzą Ariowista przekroczyliśmy Ren, by pomóc Sekwanom i Arwernom pokonać Eduów, a teraz ich armia zbliża się do sekwańskiej osady Magetobriga...\n\nMapa: Belfort
+6351|Po wyniszczającym konflikcie z Rzymianami Marbod stara się poprowadzić plemię Markomanów na bezpieczniejsze ziemie.\n\nMapa: Praga
+6353|Rzymskie miasto Iuvavum słynie z bogactwa zdobytego na handlu solą. Nasi wojownicy pragną tych skarbów... Złup to miasto do ostatniej monety!
+6354|Porada: najedź myszą na budynek, by zobaczyć nazwę jego osady.
+6356|Nadszedł czas, by oblec rzymskie miasto Opitergium i zdobyć ziemie i bogactwa północnej Italii.
+6357|Niemal dwa stulecia po Marbodzie wódz Markomanów Ballomar zjednoczył kilkanaście plemion germańskich w sojuszu, by najechać Cesarstwo Rzymskie.\n\nMapa: Salzburg
+6358|Zostawiając za sobą pas zniszczeń, Markomanowie dotarli do Italii i oblegają rzymskie miasto Opitergium.\n\nMapa: Oderzo
+6359|Czasy się zmieniają. Niezwyciężone niegdyś Cesarstwo Rzymskie padło ofiarą wewnętrznych kłopotów i zewnętrznego naporu. Grupa Swebów postanowiła skorzystać z okazji i wkroczyć do rzymskiej prowincji Galicja...\n\nMapa: Braga
+6360|Z czasem Markomanowie porzucili dawną nazwę i przyjęli nową: Bawarowie. Wygnani z Czech przez Longobardów, muszą teraz szukać domu nad Dunajem i w razie potrzeby stawić czoło siłom rozpadającego się Cesarstwa Rzymskiego.\n\nMapa: Ratyzbona

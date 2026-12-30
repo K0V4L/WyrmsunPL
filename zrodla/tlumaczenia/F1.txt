@@ -1,0 +1,154 @@
+1494|Orkowie uważają włócznie do rzucania za broń tchórzy, ale nawet oni – zwłaszcza młodzi i drobniejszej budowy – są na tyle praktyczni, by mimo to z nich korzystać. Orkowi oszczepnicy rzadko bywają dobrze wyposażeni i nie przechodzą żadnego szkolenia. Choć posługują się bronią nieudolnie, wciąż potrafi ona zabijać, a jej właściciele rzadko chodzą sami.
+1496|Podniesione z grobów szkielety to bezmyślni wojownicy, posłuszni nekromancie, który przywołał ich do nieżycia.
+1497|Zbieracze są główną siłą roboczą w krainach gnomów.
+1498|Robotnicy derro pracują w milczeniu w swoich podziemnych jaskiniach. Nie są szkoleni do walki, a jednak ich widok budzi czujność podróżnych: topory, którymi rąbią drewno, mogą wkrótce zacząć rąbać karki.
+1499|Elfy nie są z natury wojownicze, lecz w potrzebie dobrze im służą wrodzony wdzięk i zwinność, a także biegłość w rzemiośle. Elf opanowuje podstawy władania mieczem niezwykle szybko w porównaniu z innymi rasami i potrafi je skutecznie wykorzystać na polu bitwy.
+1501|Elfi robotnicy wykonują rozmaite prace potrzebne ich społeczności, takie jak doglądanie roślin i zbieranie drewna.
+1503|Wojownicy gnolli słyną z wytrzymałości i dzikości.
+1505|Golemy tworzą magowie biegli w sztuce przemiany, by strzegły ich przed wrogami.
+1508|Zdyscyplinowani i dobrze uzbrojeni hobgoblińscy wojownicy to groźni przeciwnicy.
+1509|Pracowici i krzepcy burowie są krwiobiegiem germańskiego społeczeństwa: uprawiają pola i wykonują większość prac fizycznych.
+1513|Dzięki drobnej budowie gobliny są znakomitymi złodziejami. Wiele z nich faktycznie trudni się tym fachem, przez co plaga goblińskich kradzieży nęka nie tylko okoliczne plemiona, ale nawet wsie krasnoludów i gnomów. Bandyci ci specjalizują się w zadawaniu śmiertelnych ciosów odwróconym plecami ofiarom i dlatego bywają wynajmowani przez przedsiębiorczych wodzów, którzy chcą sprawić wrogom niemiłą niespodziankę.
+1515|Życie goblińskich popychadeł nie jest godne pozazdroszczenia. Kto tylko może, stara się zostać wojownikiem, bo łupieżą można zdobyć znacznie lepsze jedzenie i przedmioty codziennego użytku.
+1519|Mały, brzydki, pomniejszy demon. Jego zębata paszcza zastygła w wiecznym złośliwym uśmiechu, a z łuskowatej czaszki szpetnie sterczą rogi.
+1526|Nietoperze to latające stworzenia nocne, które orientują się w przestrzeni dzięki dźwiękom.
+1528|Krwawe nietoperze zawdzięczają nazwę rdzawej barwie, w której niektórzy widzą znak ich ulubionego pożywienia. Są szybkie i potrafią wysysać krew z zaatakowanych ofiar.
+1530|Upiorne nietoperze to najbardziej zajadłe, drapieżne i groźne nietoperze w Nidavellir. Wysysają z ofiar nie tylko krew, lecz także samą energię życiową.
+1532|Niedźwiedzie to groźne i potężne zwierzęta.
+1534|Dziki żyją w lasach i często poluje się na nie dla mięsa.
+1536|Kozy to jedne z najpospolitszych zwierząt hodowlanych na Ziemi. Trzyma się je dla mleka i mięsa.
+1538|Konie ceni się za szybkość i wytrzymałość, dzięki którym są znakomitymi wierzchowcami. Stanowiły ważną część każdej armii i podstawę życia ludów eurazjatyckich stepów.
+1540|Szczury to średniej wielkości gryzonie o długich ogonach. Żyją zwykle w lasach lub w ludzkich domostwach. Budzą odrazę, bo roznoszą choroby.
+1542|Jednorożce zamieszkują lasy Alfheimu i często służą elfom za wierzchowce.
+1544|Wilki polują w stadach i żyją w lasach strefy umiarkowanej.
+1545|Te ogromne smocze stwory żyją w podziemiach Nidavellir i żywią się mięsem zarówno zwierząt, jak i istot rozumnych. Żmije są równie terytorialne, co rzadkie, i atakują wszystko, co uznają za zagrożenie. Koboldy oddają im cześć, wierząc, że są ich przodkami. Niektóre plemiona posuwają się nawet do życia w pobliżu legowiska żmija: nie rzucają mu się w oczy i dobrze go karmią, czasem nawet ofiarami z koboldów, by nie był groźny.
+1549|Żmije ogniste są bardzo podobne do zwykłych, z jedną istotną różnicą: zieją ogniem.
+1550|Yale to kozłowate stworzenia zamieszkujące Nidavellir. Mają mocne, złote kły i rogi, a ich sierść pokrywają złote cętki. Krasnoludy często używają ich jako wierzchowców lub zwierząt jucznych.
+1555|Tylko nieliczne krasnoludy potrafią nawiązać więź z potężnymi gryfami. Ci, którym się to uda, mogą zostać jeźdźcami gryfów i poznać podniebny świat z grzbietów tych latających bestii.
+1558|Górnicy wykonują najcięższą pracę w społeczeństwie krasnoludów. Wydobywają z ziemi cenne rudy, ale nigdy nie biorą udziału w wytwarzaniu broni i artefaktów. Doświadczenie czyni ich bardzo wydajnymi w kopalniach, lecz odbywa się to kosztem wprawy w pozyskiwaniu drewna.
+1560|Trolle od dawna niepokoją elfy. Mędrcy wciąż głowią się nad pochodzeniem tych stworzeń i siłą, która daje im nienaturalną żywotność i krzepę. Dorosły troll góruje nad elfem i nawet bez broni byłby w walce wielkim zagrożeniem. Wielkie maczugi, którymi trolle zwykle walczą, są przedłużeniem ich ramion i służą do tego samego: do miażdżenia ofiary, aż się podda.
+1562|Wodzowie Swebów słyną z nieustraszoności w boju.
+1566|Lekko opancerzeni, lecz niezwykle odważni miecznicy swebscy są w walce zaciętymi przeciwnikami.
+1569|Ci wysocy rangą miecznicy wyćwiczyli się w walce bardziej niż wielu ich towarzyszy.
+1570|W tym obozie stacjonuje kompania najemników, która oferuje swoje usługi za opłatą.
+1573|Ten obóz jest domem plemienia, które oddaje swoje umiejętności wojenne na usługi pana okolicznych ziem.
+1577|Jałowy świat karłowaty, pozbawiony życia, lecz bogaty w złoża minerałów.
+1580|Jałowy księżyc, pozbawiony życia, lecz bogaty w złoża minerałów.
+1583|Jałowy świat, pozbawiony życia, lecz bogaty w złoża minerałów.
+1586|Gazowy olbrzym, bogaty w zasoby gazu.
+1588|Gwiazda, która daje ciepło i światło okolicznym ciałom niebieskim.
+1597|W koszarach elfi wojownicy doskonalą się we władaniu mieczem i łukiem.
+1598|Elfie farmy dostarczają żywności osadom, starając się brać od ziemi jak najmniej.
+1599|Elfy słyną z wyrafinowanego kowalstwa. Szczególnie cenione są ich ostre, śmiercionośne miecze i lśniące klejnoty.
+1600|Ważne osady elfów często umacnia twierdza, która chroni je przed najazdami wrogów.
+1601|Ratusz to miejsce zgromadzeń w osadach elfów, gdzie omawia się najważniejsze bieżące sprawy.
+1602|Rzymscy szkutnicy mają kluczowe znaczenie dla panowania Rzymu nad Morzem Śródziemnym.
+1603|Doskonałe miejsce pod budowę.
+1606|Doskonałe miejsce pod budowę małego budynku.
+1608|Doskonałe miejsce na założenie osady.
+1609|Ludy germańskie miały zdolnych szkutników. Często mieszkały blisko brzegu i budowały solidne okręty zdolne żeglować po morzach.
+1610|W tych kuźniach germańscy rzemieślnicy przygotowują i wciąż doskonalą broń, którą wojownicy poniosą do boju.
+1611|Farmy są niezbędne do utrzymania ludności osady.
+1612|Gobliny są przebiegłymi szkutnikami. Ich stocznie stawiają na smukłe i szybkie okręty i budują wiele jednostek, których pobratymcy używają do piractwa.
+1614|Szkutnictwo to pradawne rzemiosło teutońskich wybrzeży. Już w starożytności budowano tu solidne okręty, zdolne atakować bezbronne brzegi na zachodzie. W średniowieczu rozkwitło jeszcze bardziej, gdy Hanza zdominowała handel na Bałtyku i Morzu Północnym.
+1616|W tych kuźniach teutońscy rzemieślnicy przygotowują i wciąż doskonalą broń, którą wojownicy poniosą do boju.
+1618|Choć krasnoludów żeglarzy jest niewielu, ich szkutnictwo to wyrafinowane rzemiosło. Budują solidne okręty, zdolne stawić czoło zarówno oceanom, jak i podziemnym rzekom.
+1619|W tym budynku trolle wojownicy szlifują swoją imponującą tężyznę.
+1620|Farma, na której trolle uprawiają pożywienie dla swojego ludu.
+1622|Yale chronią się w jaskiniach i pod urwiskami skalistego świata Nidavellir.
+1636|Złoża węgla kryją głębokie pokłady, które można z zyskiem wydobywać po postawieniu odpowiedniej infrastruktury.
+1638|Złoża miedzi kryją głębokie żyły kruszcu, które można z zyskiem wydobywać po postawieniu odpowiedniej infrastruktury.
+1640|Złoża złota kryją głębokie żyły kruszcu, które można z zyskiem wydobywać po postawieniu odpowiedniej infrastruktury.
+1642|Złoża żelaza kryją głębokie żyły rudy, które można z zyskiem wydobywać po postawieniu odpowiedniej infrastruktury.
+1644|Złoża mithrilu kryją głębokie żyły tego niezwykle cennego kruszcu, które można z zyskiem wydobywać po postawieniu odpowiedniej infrastruktury.
+1646|Złoża srebra często kryją głębokie żyły kruszcu, które można z zyskiem wydobywać po postawieniu odpowiedniej infrastruktury.
+1649|Złoża kamienia są cennym źródłem budulca na pomniki i fortyfikacje.
+1652|Miedź jest pospolitsza od złota i srebra i ma mnóstwo zastosowań. Służy nie tylko do przechowywania wartości i jako środek wymiany, lecz także do wyrobu naczyń i jako składnik brązu.
+1655|Żelazo jest dość pospolitym metalem, ale jego obróbka wymaga znacznie większej wiedzy o metalurgii niż praca z miedzią, srebrem czy złotem.
+1658|Kamieniołomy są cennym źródłem budulca na pomniki i fortyfikacje.
+2893|Kamieniarstwo to sztuka wznoszenia budowli z bloków spajanych zaprawą.\n\nEfekt: budynki: +20% punktów życia, +5 do pancerza i -25% do zwrotu z rozbiórki. Umożliwia budowę dróg i murów oraz ulepszanie wież obserwacyjnych do strażniczych i ratuszy do twierdz.
+2894|Rozwój architektury jako dziedziny wiedzy prowadzi do lepszych technik budowlanych.
+2896|Łuk refleksyjny powstaje z połączenia różnych materiałów, które wzmacniają jego moc.
+2897|Opanowanie długiego łuku wymaga sporego wysiłku, lecz jego wielki zasięg potrafi uczynić z niego na polu bitwy niszczycielską broń.
+2898|Dawniej handel polegał na wymianie jednego towaru na inny. Wprowadzenie pieniądza daje wygodniejszy środek wymiany.\n\nEfekt: kuźnie: +10% do przetwarzania miedzi, srebra i złota; targi: -5% do kosztu handlu.
+2904|Furor Teutonicus to określenie zaciekłości Teutonów w boju. Pierwotnie odnosiło się do plemienia Teutonów, z czasem zaczęto go używać także wobec średniowiecznych Niemców.
+2905|Materiał wybuchowy zwany prochem ma wiele możliwych zastosowań. Wczesna broń prochowa, taka jak hakownica, potrafi mocno wpłynąć na przebieg bitwy. Dalszy rozwój mógłby nawet zrewolucjonizować całą sztukę wojenną...\n\nEfekt: udostępnia piechotę z bronią palną.
+2907|Rozwój obróbki żelaza może zrewolucjonizować społeczeństwo: żelaza jest stosunkowo dużo, więc metalowe przedmioty mogą się upowszechnić.\n\nEfekt: udostępnia kopalnie żelaza i mithrilu. Kuźnie: +10% do przetwarzania żelaza i mithrilu.
+2908|Wynalazek żagli pozwala statkom pływać szybciej dzięki sile wiatru.
+2909|Nawigacja według gwiazd pozwala śmiało wypływać na otwarte morze, zamiast trwożliwie trzymać się brzegu.
+2911|Wynalazek kompasu pozwolił statkom pewniej żeglować po otwartym morzu.
+2912|Lampy oliwne dają światło, dzięki któremu nocą lepiej widać.
+2913|Nowe sposoby myślenia, które przyniósł rozwój filozofii, przyspieszają postęp techniczny i kulturowy.
+2914|U zarania rolnictwa ziarno po prostu rozrzucano po ziemi. Dzięki pługowi rolnicy łatwiej tworzą bruzdy, w których sadzą nasiona. Umożliwiło to uprawę cięższych gleb i obsiewanie większych obszarów.
+2915|Żelazny lemiesz znacznie wzmacnia pług i pozwala mu głębiej wchodzić w glebę.
+2917|Pługi wykonane w całości z żelaza znacząco zwiększają wydajność rolnictwa.
+2921|Strzemiona dają jeźdźcom większą stabilność, dzięki czemu mogą uderzać z większą siłą.
+2922|Wynalazek pisma ułatwia szerzenie i zachowywanie idei i tradycji.
+2924|Mówi się, że krasnoludzkie pismo runiczne wynalazł uczony krasnolud Dvalin.
+2928|Konie lipicańskie to słynna rasa hodowana ze względu na wytrzymałość.
+2930|Yale rasy Skynborg słyną z wytrzymałości i urody.
+2920|Chevauchée to zagon kawalerii na ziemie wroga, zwykle mający osłabić jego gospodarkę.
+3215|Ten miecz nosi imię pierwszej gwiazdy gwiazdozbioru Smoka i podobno czerpie z niej moc.
+3217|Ta tarcza nosi imię ósmej gwiazdy gwiazdozbioru Smoka i podobno czerpie z niej moc.
+3219|Ten hełm nosi imię trzeciej gwiazdy gwiazdozbioru Smoka i podobno czerpie z niej moc.
+3221|Ten amulet nosi imię drugiej gwiazdy gwiazdozbioru Smoka i podobno czerpie z niej moc.
+3223|Ten pierścień nosi imię siódmej gwiazdy gwiazdozbioru Smoka i podobno czerpie z niej moc.
+5322|Doświadczeni krasnoludzcy górnicy wydobywają metale wydajniej niż inni.
+5323|Krasnoludy, które osiągnęły mistrzostwo w górnictwie, wydobywają metale z niezwykłą wydajnością.
+5325|Krasnoludzcy kowale run słyną ze swego rzemiosła w całym Nidavellir. Wycinają w wykuwanej broni i pancerzach tajemne runy, które napełniają je mocą.
+5327|Mistrz run to najwyższa ranga, do jakiej może dojść runotwórca – chyba że ma niemal nadprzyrodzony talent.
+5329|Krasnoludzki arkanista to najpotężniejszy z runotwórców. Jego biegłość w kuciu run nie ma sobie równych, a glify, które wycina w broni i pancerzach, mają ogromną moc.
+5330|Gdy zbliża się wróg, krasnoludzcy górnicy chwytają broń z najbliższego składu i ruszają bronić ojczyzny.
+5331|Krasnoludzcy topornicy władają potężnymi toporami bojowymi, które czynią z nich groźnych przeciwników w zwarciu. Weterani często kupują sobie w miejscowej kuźni stalowe pancerze za odłożony żołd.
+5333|Bardziej doświadczeni krasnoludzcy stalowi wojownicy noszą ciężkie kolczugi i zbroje płytowe, z których słusznie słyną.
+5335|Odziane w lśniące zbroje krasnoludy wyglądają jak królowie spod gór. Po mistrzowsku władają toporem i choć poruszają się powoli, są żywym dowodem dzielności swego rodu. Kamienni panowie mają różną władzę: od miejscowych wodzów po władców całych krain. Jednym z pierwszych był Modsognir, legendarny wódz, który poprowadził swoje plemię przeciw niebezpieczeństwom Svarinshaug.
+5339|Krasnoludzcy gwardziści to pierwsza linia obrony ojczyzny. Dzięki solidnym tarczom często tworzą mur nie do przebycia.
+5341|Doświadczenie i ćwiczenia czynią z gwardzistów godnych żołnierzy. Niezłomni mają wyposażenie na miarę swych umiejętności i utrzymają pozycję przed każdym atakiem poza najbardziej zajadłym. Niebezpiecznie jest oddać im choćby skrawek terenu, bo nie da się go łatwo odzyskać.
+5343|Strażnicy to najlepsi spośród krasnoludzkich żołnierzy i ostoja ich szyku. Frontalny atak na linię, którą umacniają, zwykle nie wchodzi w grę: byłby nie tyle nieskuteczny, co samobójczy. To mistrzowie walki w zwarciu, którzy trzymają się swojego kawałka ziemi z uporem dębu.
+5344|Krasnoludzcy zwiadowcy wykorzystują swoją szybkość: wyprzedzają główne siły i donoszą o ruchach i rozstawieniu wojsk. Poza bitwami często przenoszą wieści między krasnoludzkimi społecznościami. Za szybkość płacą jednak słabszą ochroną, jaką daje lżejszy pancerz.
+5346|Te wytrwałe krasnoludy bywają długo poza swoimi jaskiniami, patrolując granice. Wypatrują najeźdźców i walczą z bandytami i złodziejami, którzy wdzierają się na krasnoludzkie ziemie. Ich zręcznie rzucane topory mogą się równać siłą i celnością ze strzałami gnomich strzelców.
+5348|Krasnoludzcy odkrywcy są niezrównani w sztuce przetrwania. Mając tylko to, co niosą, potrafią miesiącami przemierzać lasy i góry w poszukiwaniu nowych żył rudy i złóż minerałów. W zwarciu ustępują niektórym innym krasnoludom, ale w rzucaniu toporami, wyćwiczonym na górskich polowaniach, nikt im nie dorówna. Zwrotność czyni z nich groźnych i podstępnych przeciwników.
+5350|Wiele ras Nidavellir zdumiewa moc krasnoludzkich gromowładnych, którzy ciskają śmierć z daleka za pomocą dziwnych różdżek noszonych do boju. Ogłuszający huk tych „gromowych kijów” budzi trwogę, tym większą, że krasnoludy otaczają ich działanie tajemnicą.
+5352|Choć krasnoludy bardziej niż wiele innych ludów wolą walczyć pieszo, mają groźną kawalerię: jeźdźców yale'ów. Są oni zawzięci w boju, a ich wierzchowce z łatwością pokonują górzysty teren, na którym zwykle żyją krasnoludy.
+5355|Mało co budzi większą trwogę niż pan yale'ów, prowadzący tłum konnych krasnoludów do miażdżącej szarży. Ci władcy wzgórz najczęściej pochodzą z klanów żyjących na powierzchni.
+5357|Świadek jest oczami krasnoludzkiej historii – głębokiej wiedzy, którą krasnoludy niemal nigdy nie dzielą się z obcymi. Obecność świadka dodaje wojownikom ducha, bo wiedzą, że ich czyny (i ich śmierć) nie pójdą w niepamięć. Osoba świadka jest święta, dlatego świadkowie często posłują między klanami.
+5361|Krasnoludzcy kronikarze są historykami swojej starej i dumnej rasy. Jest ich niewielu, a inne ludy Nidavellir na ogół nawet o nich nie wiedzą.
+5363|Mistrzowie wiedzy to mędrcy krasnoludów. Wodzowie bardzo cenią ich rady, a zwykłe krasnoludy patrzą na nich z czcią, bo tylko oni zgłębili najgłębsze i najpilniej strzeżone tajemnice swego ludu. Mówi się, że gdzie stoi mistrz wiedzy, tam jest dusza krasnoludów.
+5364|Krasnoludy najchętniej oblegają wrogów ciężkimi balistami, które sieją spustoszenie wśród fortyfikacji.
+5366|Te statki żeglują po Głębokim Morzu i po podziemnych rzekach, a obsadzają je krzepkie krasnoludzkie załogi. Z każdej wyprawy wracają nowe opowieści: a to o plemieniu koboldów pożerających krasnoludy, a to o podstępnych goblińskich piratach...
+5368|Złożony mechanizm okrętów z balistą powstał dzięki znakomitemu rzemiosłu krasnoludzkich inżynierów.
+5369|Miodosytnia to serce każdej większej osady krasnoludów. Zbierają się tu, by omawiać sprawy społeczności i pić mocny miód. To w takiej sali Fjalar i Galar raczyli się miodem z krwi krasnoludzkiego mędrca, wierząc, że da im jego rozległą wiedzę. Jedna z najwspanialszych miodosytni, jakie zbudowano, stoi w Lyr.
+5372|Osada krasnoludów, która osiągnie pewną rangę, często wznosi bastion, by wzmocnić swoją obronę.
+5376|Od niepamiętnych czasów krasnoludy uprawiają pod ziemią grzyby. Z początku prymitywne metody pozwalały jedynie uzupełniać nimi dietę, dzięki czemu dłużej można było pozostać na jednym terenie przed dalszą wędrówką. Z czasem techniki uprawy rozwinęły się tak, że krasnoludy mogły założyć pierwsze stałe osady.
+5378|W dworze wojennym krasnoludy spotykają się, by ćwiczyć walkę toporem. Od dawna mierzą się z wieloma niebezpieczeństwami mrocznych równin i jaskiń Nidavellir, takimi jak gobliny czy wrogie klany. Aby odeprzeć te zagrożenia, klany stopniowo stworzyły organizację wojskową.
+5380|Kultura krasnoludów stawia na obróbkę kamienia i metalu, a zaniedbuje stolarkę. Mimo to w tartaku pracuje wielu rzemieślników biegłych w obróbce drewna, którzy starają się ulepszać jego produkcję i topory zwiadowców.
+5382|Kowalstwo jest wśród krasnoludów bardzo cenione, więc wielu poświęca się temu zawodowi. Ich kowale słyną z umiejętności, a ich wyroby przyciągają wielu obcych klientów. Największym prestiżem cieszą się kowale run.
+5385|Krasnoludy budują głównie z kamienia, dlatego warsztat kamieniarza jest w osadzie szczególnie ważny.
+5387|Podziemne krasnoludy stronią od walki konnej, ale ich dzicy krewni ze wzgórz czczą ją jako szlachetną tradycję. Yale dają ruchliwość niezbędną do przemierzania rodzinnych wzgórz i szczytów. Krasnoludy hodują je od niepamiętnych czasów, bo cenią je nie tylko jako wierzchowce, lecz także jako zwierzęta juczne.
+5388|Świątynie krasnoludów to podziemne krypty, w których przechowują swoje mistyczne teksty. Krypta ma wiele poziomów, a do najgłębszych wstęp mają tylko najwybitniejsi mędrcy.
+5389|Z tych solidnych wież krasnoludy wypatrują zagrożeń zbliżających się do osad.
+5390|Te wieże, często obsadzone przez zwiadowców, są ważną częścią mocnej obrony krasnoludzkiej osady.
+5392|Wieże z balistą to cud krasnoludzkiej inżynierii. Dzięki nim osady są niemal nie do zdobycia.
+5393|Gdy pojawił się proch, krasnoludzcy inżynierowie szybko wykorzystali go do obrony.
+5394|Handel jest ważną częścią codzienności krasnoludów. Wymienia się nie tylko rozmaite metale, lecz także drewno, niezbędne w podziemnych osadach.
+5396|Krasnoludy są mocno przywiązane do tradycji, ale mają też dociekliwe umysły. W ich akademiach uczeni próbują zrozumieć tajemnice natury.
+5397|Krasnoludy są mistrzami obróbki kamienia i chronią osady potężnymi murami. Mówi się, że najmocniejszą osłonę daje legendarna brama Thrymgjol, zbudowana przez synów krasnoluda Solblindiego.
+5400|Krasnoludzcy kowale ciężko pracują nad lepszą bronią dla żołnierzy. Doskonalenie technik kowalskich pozwala poszerzyć ostrza toporów.
+5402|Kolejne innowacje w kowalstwie krasnoludów pozwalają wykuwać topory mocniejsze, a często także o podwójnym ostrzu.
+5403|Dłuższe drzewce włóczni dają walczącym nimi żołnierzom większy zasięg.
+5404|Piki są znacznie dłuższe od wcześniejszych włóczni i potrafią być zabójcze w rękach zdyscyplinowanych oddziałów.
+5406|Wcześniejsze tarcze dawały niewielką ochronę. Dzięki tarczom rycerskim krasnoludzcy żołnierze mają większą szansę przeżyć bitwę.
+5409|Doskonalenie technik wyrobu tarcz umożliwiło stworzenie tarcz Thrymgjol. Ich nazwa pochodzi od niezdobytej bramy, dzieła synów krasnoluda Solblindiego, bo tak potężną dają ochronę.
+5412|Wraz z postępem rzemiosła krasnoludzcy rzemieślnicy potrafią nadać zwykłym toporom do rzucania ostrzejsze ostrza.
+5415|„Broda”, czyli wydłużona dolna część ostrza, to innowacja, dzięki której rzucane topory są bardziej zabójcze.
+5416|Najdawniejsze bełty do krasnoludzkich balist były niewiele więcej niż zaostrzonymi pniami drzew. Te mają szeroki metalowy grot, który tnie zarówno wrogów, jak i budowle.
+5417|Bełty z szerokim grotem cięły o wiele lepiej od wcześniejszych, ale wciąż były dalekie od ideału. Bełty przebijające nie tną celu, lecz skupiają całą siłę w jednym punkcie, dzięki czemu najlepiej przebijają mury wroga.
+5418|Gdy powstało pismo, obserwacje podstawowych substancji tworzących świat można było zapisywać i łatwiej przekazywać dalej. Tak narodziła się alchemia, łącząca ezoteryczne, naukowe i filozoficzne rozważania o żywiołach, z których składa się świat materialny.
+5473|Potężne ettiny panują nad Jotunheimem, siejąc postrach wśród mniejszych stworzeń, takich jak orkowie i ogry.
+5539|Rozwój obróbki żelaza umożliwił wykuwanie dłuższych mieczy.
+5556|W tym dziele kosmograficznym autor ubolewa, że wyspy na północ od Wielkiej Brytanii, przez 100 lat chętnie zamieszkiwane przez pustelników, opustoszały przez najazdy Normanów.
+5675|Plemiona germańskie słyną z zaciekłości w walce, a ci uzbrojeni w miecze wojownicy to potwierdzają.
+5679|Wysocy rangą wojownicy germańscy lepiej opanowali sztukę władania mieczem i są siłą, z którą trzeba się liczyć.
+5682|Germańscy wodzowie łączą sprawność bojową z umiejętnością dowodzenia i prowadzą do bitwy groźne zastępy.
+5684|Ci wojownicy wyspecjalizowali się w łucznictwie, którym zadają wrogom śmiertelne straty.
+5687|Germańscy kapłani odprawiają obrzędy swego ludu i wspierają go magią.

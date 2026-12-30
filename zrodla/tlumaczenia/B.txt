@@ -1,0 +1,188 @@
+531|Aby zaznaczyć wszystkie widoczne jednostki tego samego typu, przytrzymaj CTRL i wybierz jednostkę albo kliknij ją dwukrotnie.
+532|Im więcej robotników zbiera zasoby, tym szybciej rośnie twoja gospodarka.
+533|Więcej niż jedne koszary pozwolą ci szybciej szkolić jednostki.
+534|Używaj robotników do naprawy uszkodzonych budynków.
+535|Zbadaj okolicę na początku gry.
+536|Pilnuj, by wszyscy robotnicy pracowali. Bezczynnych znajdziesz skrótem ALT-I.
+537|Jednostki mogą rzucać czary automatycznie: zaznacz jednostkę i kliknij ikonę czaru, trzymając CTRL. Ponowne kliknięcie z CTRL wyłącza tę opcję.
+538|Trzymając SHIFT, możesz wydać jednostce rozkaz, który wykona po zakończeniu bieżącego.
+539|Aby wyznaczyć jednostkom punkty trasy, przytrzymaj SHIFT i klikaj prawym przyciskiem przy rozkazie ruchu.
+540|Robotnik postawi kilka budynków po kolei, jeśli będziesz je rozmieszczać, trzymając SHIFT.
+541|Ten sam budynek postawisz wiele razy, jeśli będziesz go rozmieszczać, trzymając ALT i SHIFT.
+542|Klawiszem TAB przełączasz tryby minimapy.
+543|Na większych mapach SHIFT-TAB powiększa i pomniejsza minimapę.
+544|W odróżnieniu od krasnoludów ludzie i gobliny nie mają latających jeźdźców. Ich łucznicy mają za to premię przeciw jednostkom latającym.
+545|Lepiej nie zbliżać się do goblińskiej machiny wojennej.
+546|Włócznicy zadają dodatkowe obrażenia jednostkom konnym.
+547|Żywe jednostki dystansowe mogą strzelać z wież, twierdz i statków transportowych, i to z większym zasięgiem.
+548|Kawaleria ma premię do szarży: zadaje tym większe obrażenia, im więcej pól przebyła przed atakiem.
+549|Latające jednostki walczące wręcz można atakować jak naziemne, gdy same atakują cele na ziemi.
+550|Świątynie przywracają zdrowie pobliskim żywym jednostkom.
+551|Mocno płonące budynki tracą wytrzymałość, dopóki nie zostaną naprawione.
+552|Buduj drogi między kopalniami a ratuszami, by przyspieszyć zbieranie zasobów.
+553|Zbadanie pisma pozwoli twojej frakcji przekształcić się z plemienia w państwo.
+554|Żywe jednostki mogą awansować na wyższe poziomy.
+555|Gdy jednostka awansuje, pojawia się nad nią wykrzyknik. Może wtedy zmienić typ na lepszy albo nauczyć się nowych zdolności.
+556|Trwali bohaterowie zachowują poziom doświadczenia, przedmioty i zdolności między scenariuszami i trybami gry.
+557|Ze ścian jaskiń można wydobywać kamień.
+558|Na złożach złota można budować kopalnie złota.
+559|Dostarczone srebro i złoto są przeliczane na miedź po kursie odpowiednio 200% i 400%.
+560|Dostarczone żelazo i mithril są przeliczane na miedź po kursie odpowiednio 100% i 800%. Ich wydobycie wymaga technologii obróbki żelaza.
+561|Robotnik uwięziony między drzewami lub skałami porzuci niesione zasoby, by wyrąbać sobie drogę.
+562|Dzikie gryfy to groźne drapieżniki.
+563|Ze zniszczonych stajni i zagród mogą uciec zwierzęta.
+564|Ranne jednostki mogą się leczyć miksturami i jedzeniem. Kliknij te przedmioty prawym przyciskiem, by je podnieść.
+565|Przedmioty leczące z ekwipunku są używane automatycznie, gdy jednostka ma za mało zdrowia.
+566|Trwali bohaterowie mogą nosić przedmioty, podobnie jak zwykłe żywe jednostki 3. poziomu.
+567|Budynki komputera i jednostki unikatowe upuszczają przedmioty po zniszczeniu lub śmierci.
+568|Szansa, że jednostka unikatowa upuści magiczny lub unikatowy przedmiot, zależy od jej poziomu.
+569|Złodzieje zadają dodatkowe obrażenia, atakując od tyłu.
+570|Obrażenia od ognia ignorują pancerz.
+571|Premia do wydajności przyspiesza szkolenie, badania i ulepszanie w budynku. Jeśli budynek daje zasoby, przyspiesza też ich wydobycie.
+572|Premie frakcji się nie sumują.
+573|Zwiększono zasoby!
+574|Odkryto mapę
+575|Odkryto mapę wszystkim graczom
+576|SZYBKOŚĆ TESTOWA: DUŻA
+577|SZYBKOŚĆ TESTOWA: NORMALNA
+578|Tryb boga wyłączony
+579|Tryb boga włączony
+580|Zdobyto technologie epoki brązu
+581|Gracz 
+582|- Doprowadź załadowane karawany gnomów i posła do swojej miodosytni
+583|- Rugnur musi przeżyć
+584|- Poseł gnomów musi przeżyć
+585|Wrogowie w tym scenariuszu mają więcej zasobów niż ty. Lepiej szybko zebrać wojsko do eskorty karawan, bo z czasem przeciwnik prawdopodobnie cię przytłoczy.
+586|- Zbadaj jak największą część jaskini
+587|- Rugnur, Baglur i Thursagan muszą przeżyć
+588|Klan Łamignatów
+589|- Stań na jednym z glifów w środku wulkanu
+590|- Zajmij Łamignatów walką, aż wybuch wulkanu ich zabije
+591|- Ustaw jednocześnie po jednej jednostce na każdym glifie
+592|- Rugnur i Baglur muszą przeżyć
+593|- Zbierz 10000 miedzi i 20000 węgla
+594|- Pokonaj Glonoina, przywódcę klanu Shorbear
+595|- Rugnur, Baglur, Thursagan, Durstorn i poseł gnomów muszą przeżyć
+596|Klan Shorbear
+597|- Zbierz wszystkich bohaterów w jaskiniach Shorbear (w środku mapy), gdy nie ma w nich wrogów
+598|- Doprowadź Rugnura do północno-wschodniego wejścia do jaskini
+599|- Doprowadź posła gnomów do południowej granicy, na wschód od rzeki
+600|- Rugnur, Baglur, Thursagan i poseł gnomów muszą przeżyć
+601|- Znajdź Thursagana i sprowadź go do swojej miodosytni
+602|- Znajdź i zabij Thjodrorira
+603|- Odzyskaj szczątki Thjodrorira
+604|- Postaw Fjalara i Galara przed sądem klanu
+605|- Durin musi przeżyć
+606|- Pokonaj bandytów
+607|- Modsognir musi przeżyć
+608|- Odzyskaj czaszkę Durahna Eikinskjaldiego
+609|- Durstorn i Baglur muszą przeżyć
+610|- Doprowadź wszystkich bohaterów do końca tunelu
+611|- Doprowadź Thursagana do kuźni
+612|- Broń Thursagana, dopóki nie ukończy Berła Ognia
+613|- Zabij Hafgana
+614|- Arawn musi przeżyć
+615|- Pokonaj krasnoludy
+616|- Pypo musi przeżyć
+617|- Zdobądź Bracara Augusta
+618|- Pokonaj Eduów
+619|- Pokonaj niedobitki Rzymian
+620|- Pokonaj Bojów
+621|- Znajdź wojowników innych plemion (opcjonalnie)
+622|- Marbod musi przeżyć
+623|- Zniszcz Opitergium
+624|- Nie pozostaw żadnego budynku
+625|- Pokonaj rywali
+626|- Zabij Greebo (opcjonalnie)
+627|- Zniszcz pruską twierdzę Ełk
+628|Awans
+629|Doświadczenie
+630|Trwali bohaterowie
+631|Bura
+632|Erala
+633|Skutan
+634|Dwór wodza
+635|Chata wojowników
+636|Warsztat cieśli
+637|Kuźnia
+638|Świątynia
+639|Krieger
+640|Miecznik
+641|Katapulta
+642|Wieża obserwacyjna
+643|Wieża strażnicza
+644|Górnik
+645|Topornik
+646|Zwiadowca
+647|Balista
+648|Miodosytnia
+649|Dwór wojenny
+650|Tartak
+651|Wieża wartownicza
+652|Zbieracz
+653|Rekrut
+654|Zielarz
+655|Machina wojenna
+656|Żmij
+657|Obóz najemników
+658|Skała ze złotem
+659|Złoże złota
+660|Skała ze srebrem
+661|Złoże srebra
+662|Skała z miedzią
+663|Złoże miedzi
+664|Złoże żelaza
+665|Złoże mithrilu
+666|Stos drewna
+667|Stos kamieni
+668|Kłoda
+669|Pień
+670|Dziura
+671|Jedzenie
+672|Mikstura leczenia
+673|Twoja jednostka awansowała! Kliknij przycisk \"Wybierz ulepszenie awansu\" w panelu poleceń, by wybrać dla niej ulepszenie.
+674|Twoje żywe jednostki zdobywają doświadczenie w walce. Po zabiciu wroga doświadczenie jest dzielone między pobliskie żywe jednostki. Gdy uzbiera się go dość, jednostka awansuje i może zmienić się w lepszy typ albo nauczyć nowej zdolności. Po wyczerpaniu dostępnych ulepszeń każdy awans daje +15 punktów życia.
+675|Każdy trwały bohater (poza stworzonymi przez gracza) ma własną ikonę. Zachowuje poziom doświadczenia, ekwipunek i zdolności między scenariuszami, a nawet trybami gry.
+676|Bura to robotnik cywilizacji germańskiej. Wznosi budowle, zbiera zasoby i naprawia budynki. Burów szkoli się w dworze wodza.
+677|Erala to piechota germańska walcząca wręcz i podstawowa jednostka wojskowa tej cywilizacji. Eralów szkoli się w chacie wojowników.
+678|Skutan to strzelec cywilizacji germańskiej, atakujący z dystansu. Można go szkolić w chacie wojowników, jeśli zbudowano warsztat cieśli.
+679|W dworze wodza szkoli się robotników. Tu także robotnicy znoszą zebrane zasoby. Można go zbudować tylko na miejscu pod osadę.
+680|W chacie wojowników szkoli się jednostki wojskowe.
+681|W warsztacie cieśli można badać niektóre technologie, a sam budynek daje 25% premii do przetwarzania drewna.
+682|W kuźni bada się technologie ulepszające piechotę i machiny oblężnicze.
+683|Krieger (lub Kregar) to piechota walcząca wręcz Anglosasów, Franków, Swebów i Teutonów. Zastępuje eralę.
+684|Miecznik to piechota walcząca wręcz Anglosasów, Franków, Nordów, Swebów i Teutonów. Zastępuje eralę.
+685|Katapulta to machina oblężnicza Teutonów. Atakuje z dużej odległości i zadaje obrażenia obszarowe. Można ją budować w koszarach, jeśli postawiono tartak i kuźnię.
+686|Wieża obserwacyjna daje szersze pole widzenia i może pomieścić jedną jednostkę. Jednostka dystansowa w wieży może z niej atakować.
+687|Wieża strażnicza daje szersze pole widzenia i mieści dwie jednostki. Jednostki dystansowe w wieży mogą z niej atakować.
+688|Górnik to robotnik krasnoludów. Wznosi budowle, zbiera zasoby i naprawia budynki. Górników szkoli się w miodosytni. Szybciej wydobywają metale, ale wolniej zbierają drewno.
+689|Topornik to piechota krasnoludów walcząca wręcz i ich podstawowa jednostka wojskowa. Toporników szkoli się w dworze wojennym.
+690|Zwiadowca to strzelec krasnoludów, atakujący z dystansu. Można go szkolić w dworze wojennym, jeśli zbudowano tartak.
+691|Balista to machina oblężnicza krasnoludów. Atakuje z dużej odległości i zadaje obrażenia obszarowe. Można ją budować w dworze wojennym, jeśli postawiono tartak i kuźnię.
+692|W miodosytni szkoli się robotników. Tu także robotnicy znoszą zebrane zasoby. Można ją zbudować tylko na miejscu pod osadę.
+693|W dworze wojennym szkoli się jednostki wojskowe.
+694|W tartaku można badać niektóre technologie, a sam budynek daje 25% premii do przetwarzania drewna.
+695|Wieża wartownicza daje szersze pole widzenia i może pomieścić jedną jednostkę. Jednostka dystansowa w wieży może z niej atakować.
+696|Zbieracz to robotnik gnomów. Wznosi budowle, zbiera zasoby i naprawia budynki. Zbieraczy szkoli się w ratuszu.
+697|Rekrut to piechota gnomów walcząca wręcz i ich podstawowa jednostka wojskowa. Rekrutów szkoli się w koszarach.
+698|Zielarz to kapłan gnomów. Potrafi leczyć i widzieć odległe miejsca.
+699|Machina wojenna to broń oblężnicza goblinów. Atakuje z dużej odległości i zadaje obrażenia obszarowe. Ma mniej PŻ niż machiny innych cywilizacji, ale umie walczyć wręcz. Można ją budować w koszarach, jeśli postawiono tartak i kuźnię Fugla.
+700|Żmije to niezwykle groźne stworzenia, zdolne powalić nawet grupę doświadczonych wojowników. Jeśli to możliwe, unikaj ich.
+701|W obozie najemników można wynająć złodziei i kompanie najemne.
+702|Ze skał ze złotem wydobywa się złoto, które po przetworzeniu jest przeliczane na miedź po kursie 400%.
+703|Złoża złota to jego najtrwalsze źródło. Zbuduj na złożu kopalnię, by wydobywać złoto, które po przetworzeniu jest przeliczane na miedź po kursie 400%.
+704|Ze skał ze srebrem wydobywa się srebro, które po przetworzeniu jest przeliczane na miedź po kursie 200%.
+705|Złoża srebra to jego najtrwalsze źródło. Zbuduj na złożu kopalnię, by wydobywać srebro, które po przetworzeniu jest przeliczane na miedź po kursie 200%.
+706|Ze skał z miedzią wydobywa się miedź.
+707|Złoża miedzi to jej najtrwalsze źródło. Zbuduj na złożu kopalnię, by wydobywać miedź.
+708|Złoża żelaza są źródłem żelaza. Zbuduj na złożu kopalnię, by wydobywać żelazo, które po przetworzeniu jest przeliczane na miedź po kursie 100%. Kopalnie żelaza wymagają technologii obróbki żelaza.
+709|Złoża mithrilu są źródłem mithrilu. Zbuduj na złożu kopalnię, by wydobywać mithril, który po przetworzeniu jest przeliczany na miedź po kursie 800%. Kopalnie mithrilu wymagają technologii obróbki żelaza.
+710|Ze stosów drewna można zbierać drewno. Zniszczony budynek może pozostawić po sobie stos drewna.
+711|Ze stosów kamieni można zbierać kamień. Zniszczony budynek, którego budowa wymagała kamienia, może pozostawić po sobie stos kamieni.
+712|Z kłód można pozyskać drewno.
+713|Jednostka może ukryć się przed wrogiem w pniu. Pnie można też porąbać na drewno.
+714|Jednostka może ukryć się przed wrogiem w dziurze.
+715|Jedzenie leczy jednostki. Mogą je nosić jednostki z ekwipunkiem, a pozostałe używają go od razu. Przedmioty leczące są używane automatycznie, gdy jednostka ma mało zdrowia.
+716|Mikstury leczenia znacznie zwiększają przeżywalność jednostek. Mogą je nosić jednostki z ekwipunkiem, a pozostałe używają ich od razu. Przedmioty leczące są używane automatycznie, gdy jednostka ma mało zdrowia.
+2509|Prawe oko Thiassiego
+2514|Lewe oko Thiassiego

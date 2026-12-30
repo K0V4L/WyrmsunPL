@@ -1,0 +1,537 @@
+0|min.
+1|maks.
+2|Wyrmsun – program startowy
+3|Start
+4|Wyślij mod
+5|Postęp
+6|Błąd
+7|Wyrmsun
+8|Pauza
+9|Głośność muzyki
+10|Włączone
+11|Poprzednie menu
+12|Głośność efektów
+13|Menu
+14|Osiągnięcia
+15|Scenariusze
+16|Frakcja
+17|Linia czasu
+18|Rok początkowy
+19|Opis
+20|Najwyższy ukończony poziom trudności
+21|Nieznane
+22|Poziom trudności
+23|Rozpocznij scenariusz
+24|Utwórz grę wieloosobową
+25|Świat
+26|Mapa
+27|Utwórz grę
+28|Twórcy
+29|Gra dowolna
+30|Twoja cywilizacja
+31|Zasoby
+32|Domyślne dla mapy
+33|Niskie
+34|Średnie
+35|Wysokie
+36|Przeciwnicy
+37|Typ gry
+38|Według ustawień mapy
+39|Starcie
+40|Każdy na każdego
+41|Góra kontra dół
+42|Lewa kontra prawa
+43|Człowiek kontra maszyna
+44|Rozpocznij grę
+45|Zmień opis
+46|Usuń własnego bohatera
+47|Własni bohaterowie
+48|Stwórz bohatera
+49|Encyklopedia
+50|Drzewo dynastii
+51|Budynki
+52|Cywilizacje
+53|Bóstwa
+54|Dynastie
+55|Frakcje
+56|Pojęcia z gry
+57|Bohaterowie
+58|Przedmioty
+59|Magiczne przedrostki
+60|Magiczne przyrostki
+61|Technologie
+62|Teksty
+63|Unikaty
+64|Jednostki
+65|Światy
+66|Opcje rozgrywki
+67|Język
+68|Brak
+69|Układ klawiszy
+70|Autozapis
+71|Cieniowanie pory dnia
+72|Pokazuj symbol bohatera
+73|Pokazuj pasek zdrowia
+74|Pokazuj komunikaty
+75|Pokazuj trasy
+76|Pokazuj okrąg w barwie gracza
+77|Pokazuj pasek zasobów
+78|Pokazuj porady
+79|Pokazuj granice na wodzie
+80|OK
+81|Dawne zadania
+82|Edytor map
+83|Wybierz mapę
+84|Edytuj mapę
+85|Gra jednoosobowa
+86|Gra wieloosobowa
+87|Opcje
+88|Wyjście
+89|Prawa autorskie © 2013–2021 Andrettin
+90|Nowa mapa
+91|Wczytaj mapę
+92|Nazwa
+93|Plik
+94|Gracze
+95|Rozmiar
+96|Mgła wojny
+97|Odkryj mapę
+98|Przeciwnicy komputerowi
+99|Cywilizacja
+100|Twórca
+101|Wolne miejsca
+102|Oczekiwanie na graczy...
+103|Gotowe
+104|Pseudonim
+105|Dołącz do gry
+106|Opis mapy
+107|Szerokość
+108|Wysokość
+109|Utwórz mapę
+110|Opcje obrazu i dźwięku
+111|Wyniki
+112|Gracz
+113|Miedź
+114|Drewno
+115|Kamień
+116|Zabici
+117|Zburzenia
+118|Ty
+119|Sojusznik
+120|Wróg
+121|Neutralny
+122|Kontynuuj
+123|Wczytaj grę
+124|Drzewo technologii
+125|Skala
+126|Rozmiar okna
+127|Pełny ekran
+128|Zamknij
+129|Zdobyto osiągnięcie!
+130|Anuluj
+131|Czy na pewno?
+132|Tak
+133|Nie
+134|Losuj
+135|Nazwisko
+136|Typ jednostki
+137|Cecha
+138|Kolor włosów
+139|Stwórz
+140|Czy na pewno? Tego nie można cofnąć.
+141|Dyplomacja
+142|Sojusz
+143|Wspólne pole widzenia
+144|Zakończ misję
+145|Zacznij misję od nowa
+146|Porzuć misję
+147|Wyjdź do systemu
+148|Wybierz frakcję
+149|Menu gry
+150|Pomoc
+151|Zapisz
+152|Wczytaj
+153|Wróć do gry
+154|Skróty klawiszowe
+155|Podaj adres IP serwera:
+156|Zagraj zadanie
+157|Dźwięk
+158|Ustawienia
+159|Ludność
+160|Typ
+161|Produkcja
+162|Pokazuj skróty klawiszowe
+163|Odwróć przewijanie kółkiem myszy
+164|Szybkość gry
+165|wolno
+166|szybko
+167|Szybkość przewijania myszą
+168|Szybkość przewijania klawiszami
+169|Zadanie ukończone
+170|Zadanie nieudane
+171|Zapisz grę
+172|Opcje dźwięku
+173|Usunięto jednostkę
+174|Edytor (%d %d)
+175|Tu nie można umieścić jednostki.
+176|Edycja symetryczna włączona: 2 strony
+177|Edycja symetryczna włączona: 4 strony
+178|Edycja symetryczna wyłączona
+179|Zmieniono właściciela jednostki
+180|Wybierz gracza nr %d
+181|Tryb zaznaczania
+182|Tryb jednostek
+183|Tryb pól
+184|Ustaw miejsce startu
+185|Wczytywanie skryptu \"%s\"...
+186|Wskaż cel
+187|Wskaż miejsce
+188|Kolejka szkolenia jednostek jest pełna
+189|To ulepszenie zostało już zdobyte
+190|Osiągnięto limit bohaterów
+191|Wymagania nie zostały spełnione
+192|Zdolność jeszcze się odnawia
+193|Neutralne frakcje pojawiają się same.
+194|Wczytywanie ikon... (0%)
+195|Wczytywanie ikon... (%d%%)
+196|Wiadomość: %s~!_
+197|Dźwięk włączony.
+198|Dźwięk wyłączony.
+199|Muzyka wyłączona.
+200|Muzyka włączona.
+201|Ustawiono domyślną szybkość gry
+202|Powiększona minimapa
+203|Pomniejszona minimapa
+204|Zapisano zrzut ekranu.
+205|Niezidentyfikowany
+206|Znajdź bezczynnego robotnika (~!.)
+207|Znajdź jednostkę gotową do awansu
+208|Zaznacz
+209|~<Wydarzenie: %s~>
+210|Cykl:
+211|Szybkość:
+212|Nie można budować w innym świecie
+213|%s nie może upuścić: %s.
+214|Posiadasz ~<%d~> × %s
+215|Posiadasz ~<%d~> × %s
+216|Wczytywanie interfejsu...
+217|Nie znaleziono pocisku %s\n
+218|Użyto kodu – trwałe dane nie będą już zapisywane w tej grze.
+219|Brak danych synchronizacji dla tej powtórki!
+220|Powtórka utraciła synchronizację (%lu)!
+221|Powtórka utraciła synchronizację!
+222|Koniec powtórki
+223|%s: przesłano błędne polecenie
+224|Utracono synchronizację sieci
+225|Oczekiwanie na gracza \"%s\": %d:%02d
+226|Przekroczono czas oczekiwania
+227|Wczytywanie grafik budowy...
+228|%s awansuje na: %s!
+229|%s zdobywa zdolność %s!
+230|%s: wybory przy awansie zostały cofnięte.
+231|%s rozpoznaje przedmiot: %s!
+232|–
+233|Unikatowy przedmiot na sprzedaż
+234|%s awansuje na wyższy poziom!
+235|%s: utrata ostatniego ratusza! Pozycje zostaną ujawnione za trzydzieści sekund!
+236|Straciłeś ostatni ratusz! Twoje pozycje zostaną ujawnione za trzydzieści sekund!
+237|%s: odbudowano ratusz, pozycje nie będą już ujawniane!
+238|Odbudowałeś ratusz, Twoje pozycje nie będą już ujawniane!
+239|Atak na: %s
+240|%s: ekwipunek jest pełny.
+241|Wczytywanie dekoracji...
+242|Pominięto typ jednostki '%s' bez animacji.\n
+243|Wczytywanie typów jednostek... (%d%%)
+244|Dziękujemy za grę 
+245|Inicjowanie mapy...
+246|Nanoszenie terenu szablonu mapy \"%s\"...
+247|Nanoszenie podszablonów \"%s\"...
+248|Generowanie stref \"%s\"...
+249|Dopasowywanie terenu szablonu mapy \"%s\"...
+250|Rozmieszczanie jednostek szablonu mapy \"%s\"...
+251|Nanoszenie losowych podszablonów \"%s\"...
+252|Generowanie losowego terenu szablonu mapy \"%s\"...
+253|Ponowne dopasowywanie terenu szablonu mapy \"%s\"...
+254|Nanoszenie zbudowanych podszablonów \"%s\"...
+255|Generowanie losowych jednostek szablonu mapy \"%s\"...
+256|%s nie może dotrzeć na miejsce budowy
+257|Za mało zasobów, by zbudować: %s
+258|Nie można zbudować więcej jednostek: %s
+259|Nie można postawić budynku: %s
+260|Tu nie można zbudować: %s
+261|Tu nie można zbudować: %s
+262|Potrzeba więcej zasobu do naprawy: %s!
+263|%s: badania ukończone
+264|Za mało zasobu: %s... %s więcej (%s).
+265|Wyczerpane: %s!
+266|%s – zasoby na ukończeniu!
+267|%s – złoże bliskie wyczerpania!
+268|%s: za mało many na czar: %s
+269|%s ma za mało many, by użyć zdolności %s.
+270|%s: czar nie jest jeszcze gotowy: %s
+271|%s: zdolność %s nie jest jeszcze gotowa.
+272|%s: za mało zasobów, by rzucić czar: %s
+273|Masz za mało zasobów, by %s mógł użyć zdolności %s.
+274|%s potrzebuje celu, by użyć zdolności %s.
+275|%s: nie można rzucić czaru: %s
+276|%s nie może użyć zdolności %s.
+277|Zdobyto: %d %s
+278|%s nie może użyć: %s
+279|Nie można wyszkolić: %s
+280|%s czyta %s: %s
+281|%s spożywa %s: %s
+282|%s odzyskuje %d PŻ
+283|%s traci %d PŻ
+284|%s odzyskuje %d many
+285|%s: spowolnienie
+286|Nie można rozebrać budynku podczas ataku wroga.
+287|Zapas się wyczerpał, poczekaj na uzupełnienie.
+288|Gracz \"%s\" opuścił grę
+289|Gracz \"%s\" został pokonany
+290|esc
+291|Rozwija się z
+292|Rozwija się w
+293|%s – nadeszła nowa epoka.
+294|Osiągnięto limit budynków
+295|Osiągnięto limit jednostek
+296|Za mało żywności, zwiększ jej zapas.
+297|Osiągnięto łączny limit jednostek
+298|Osiągnięto limit %d dla tego typu jednostki
+299|%s: jednostki zostały ujawnione!
+300|Twoje jednostki zostały ujawnione!
+301|%s zmienia nastawienie dyplomatyczne do nas na: szaleństwo
+302|Wymagania:\n
+303|Przyspieszenie wyłączone!
+304|Przyspieszenie włączone!
+305|Zamknij
+306|OK
+307|Mapa musi mieć co najmniej jednego gracza-człowieka.
+308|Zapisz mapę
+309|Anuluj
+310|Zapisz
+311|Plik istnieje. Czy na pewno?
+312|Tak
+313|Nie
+314|Najnowsze najpierw
+315|Właściwości gracza
+316|Typ:
+317|Cywilizacja:
+318|Frakcja:
+319|SI:
+320|Miedź:
+321|Drewno:
+322|Kamień:
+323|Właściwości mapy
+324|Nazwa mapy:
+325|Rozmiar:
+326|Menu edytora
+327|Zapisz mapę
+328|Właściwości mapy (~<F5~>)
+329|Właściwości gracza (~<F6~>)
+330|Wyjdź do menu
+331|Wróć do edytora (~<Esc~>)
+332|Właściwości jednostki
+333|Nazwa jednostki
+334|Cecha jednostki
+335|Przedrostek
+336|Przyrostek
+337|Dzieło
+338|Unikat
+339|SI
+340|Aktywna
+341|Zasoby:
+342|Punkty życia:
+343|Ilość zasobów musi być liczbą.
+344|Punkty życia muszą być liczbą.
+345|Cele
+346|Nie można zapisać gry do pliku:
+347|Zapisano grę
+348|Przetwarzanie miedzi:
+349|Przetwarzanie drewna:
+350|Przetwarzanie kamienia:
+351|Przetwarzanie żelaza:
+352|Obrażenia:
+353|Celność:
+354|Zasięg:
+355|Wzrok:
+356|Poziom:
+357|Cecha:
+358|Pancerz:
+359|Unik:
+360|Rozbierz ten budynek za 
+361|Rozwiąż tę jednostkę za 
+362|~<ALT~>+klik: broń jednostki
+363|~<SHIFT~>+klik: wyznacz punkty trasy
+364|~<CTRL~>+klik: utrzymaj pozycję po dotarciu
+365|Kliknij puste miejsce, by iść i atakować po drodze
+366|~<CTRL~>+klik: przełącz automatyczną naprawę budynków
+367|~<CTRL~>+klik: przełącz automatyczne rzucanie
+368|~<CTRL~>+klik: przełącz automatyczną sprzedaż zasobu
+369|Kliknij, by przejść do warstwy mapy, z którą łączy się ten budynek
+370|Porada: naciśnij ~<CTRL~>-~!L, by wrócić do poprzedniej warstwy mapy
+371|Wymagania: 
+372|Klasa:
+373|Maks. robotników:
+374|Zapas żywności:
+375|Premia do szybkości: 
+376|Odporność na ogień: 
+377|Garnizon: 
+378|Premia do zasięgu garnizonu: 
+379|Premia do wydajności: 
+380|Premia do szybkości badań: 
+381|Premia do zasięgu aury: 
+382|Składuje zasoby
+383|Składuje miedź
+384|Składuje srebro
+385|Składuje złoto
+386|Składuje żelazo
+387|Składuje mithril
+388|Składuje drewno
+389|Składuje kamień
+390|Składuje skórę
+391|Garnizon może atakować
+392|Szkolenie garnizonu
+393|Wymaga 1 punktu awansu
+394|~<SHIFT~>+klik: szkol 5
+395|Miejsce: 
+396|Osada: 
+397|Cecha: 
+398|Premia do wzroku w dzień:
+399|Premia do wzroku w nocy:
+400|Premia do szarży: 
+401|Premia do ciosu w plecy: 
+402|Premia przeciw piechocie: 
+403|Premia przeciw konnym: 
+404|Premia przeciw latającym: 
+405|Premia przeciw olbrzymom: 
+406|Premia przeciw smokom: 
+407|Premia przeciw budynkom: 
+408|Rabunek: 
+409|Łupienie: 
+410|Odporność na zimno: 
+411|Odporność na magię tajemną: 
+412|Odporność na błyskawice: 
+413|Odporność na powietrze: 
+414|Odporność na ziemię: 
+415|Odporność na wodę: 
+416|Odporność na kwas: 
+417|Odporność na cień: 
+418|Odporność na cięcia: 
+419|Odporność na kłucie: 
+420|Odporność na obuch: 
+421|Transport: 
+422|Premia do zasięgu garnizonu: +
+423|Premia do szybkości na torach: 
+424|Premia do zbierania: 
+425|Premia do wydobycia miedzi: 
+426|Premia do wydobycia srebra: 
+427|Premia do wydobycia złota: 
+428|Premia do wydobycia żelaza: 
+429|Premia do wydobycia mithrilu: 
+430|Premia do wyrębu drewna: 
+431|Premia do wydobycia kamienia: 
+432|Premia do wydobycia węgla: 
+433|Premia do wydobycia klejnotów: 
+434|Premia do wyrobu biżuterii: 
+435|Premia do wyrobu mebli: 
+436|Pojemność handlowa: 100
+437|Pojemność handlowa: 400
+438|Pojemność handlowa: 600
+439|Koszt żywności:
+440|Wiedza (magia): 
+441|Wiedza (wojskowość): 
+442|Wiedza (górnictwo): 
+443|Premia za desant
+444|Handluje z obcymi targami
+445|Handluje z obcymi przystaniami
+446|Przewożeni mogą atakować
+447|Prawy przycisk: edytuj właściwości
+448|Lewy przycisk: wyśrodkuj
+449|Środkowy przycisk: śledź
+450|Prawy przycisk: encyklopedia
+451|Obrażenia od ognia: 
+452|Obrażenia od zimna: 
+453|Obrażenia od magii tajemnej: 
+454|Obrażenia od błyskawic: 
+455|Obrażenia od powietrza: 
+456|Obrażenia od ziemi: 
+457|Obrażenia od wody: 
+458|Obrażenia od kwasu: 
+459|Obrażenia od cienia: 
+460|Obrażenia od cierni: 
+461|Odporność na ogień: +
+462|Odporność na zimno: +
+463|Odporność na magię tajemną: +
+464|Odporność na błyskawice: +
+465|Odporność na powietrze: +
+466|Odporność na ziemię: +
+467|Odporność na wodę: +
+468|Odporność na kwas: +
+469|Odporność na cień: +
+470|Odporność na cięcia: +
+471|Odporność na kłucie: +
+472|Odporność na obuch: +
+473|Leczenie: 
+474|Odnowienie many: 
+475|Prawy przycisk: załóż
+476|Prawy przycisk: zdejmij
+477|Prawy przycisk: użyj
+478|Prawy przycisk: przeczytaj
+479|Już przeczytane
+480|Prawy przycisk: spożyj
+481|Już spożyte
+482|Lewy przycisk: upuść
+483|Nie można upuścić
+484|Niezidentyfikowany (rozpoznanie wymaga: Wiedza (magia) 
+485|)
+486|Po założeniu zastępuje premie z technologii broni
+487|Po założeniu zastępuje premie z technologii tarcz
+488|Po założeniu zastępuje premie z technologii strzał
+489|Typ: 
+490|Unikatowy przedmiot
+491|Dzieło literackie
+492|Eliksir
+493|Rzuca czar: 
+494|Regeneracja: 
+495|Mana: 
+496|Szansa na cios krytyczny: 
+497|Każde 5 poziomów Wiedzy (magia) daje +1 do many
+498|Każde 5 poziomów Wiedzy (wojskowość) daje +1 PŻ
+499|Każde 25 poziomów Wiedzy (górnictwo) daje +1 do premii do wydobycia
+500|Zestaw: 
+501|Już zdobyte
+502|To już obecna frakcja
+503|Cywilizacja: 
+504|Premia frakcji: 
+505|Maks. budynków: 
+506|Wymagane osady:
+507|Premia dynastii: 
+508|~<CTRL~>+klik na przycisku: przełącz automatyczne rzucanie
+509|Limit: 
+510|Ludność: 
+511|Mieszkania: 
+512| Zatrudnienie: 
+513|Potencjał handlowy: 
+514|Można użyć
+515|Można założyć
+516|Świat: 
+517|Waluta: 
+518|Uzupełnienie:
+519|Zapas:
+520|Wydajność:
+521|Koszt handlu:
+522|Nowy towar za:
+523|Nowi bohaterowie za:
+524|Odporność na odwodnienie
+525|Aura regeneracji
+526|Aura przywództwa
+527|Aura nawodnienia
+528|Eteryczny wzrok
+529|Pozwala sprzedawać na targu włócznie oraz strzały i topory do rzucania
+530|Pozwala sprzedawać na targu miecze i topory, tarcze, narzędzia, rogi i biżuterię
+10000|Zatrudnienie
+10001|Dostępne nowe zadania
+10002|Za mało ludności: %s%s.
+10003|Kliknij, by przyjąć zadanie
+10004|Osada macierzysta: 
+10005|Nowe zadania/bohaterowie za:

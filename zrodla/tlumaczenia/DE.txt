@@ -1,0 +1,356 @@
+1557|Bastion i tartak
+1615|Warsztat cieśli/tartak
+2873|Twierdza/bastion
+2895|Pismo i kamieniarstwo
+2899|Kuźnia i monarchia/republika
+2910|Astronawigacja i inżynieria
+2916|Drewniany pług, obróbka żelaza i kuźnia
+2918|Drewniany pług z żelaznym okuciem i kuźnia
+2978|Kawaleria: +2 do obrażeń
+2980|Piechota: +2 do pancerza
+2982|Farmy: +1 do zapasu żywności
+2984|Kawaleria: +10 PŻ
+2986|Kawaleria: +2 do pancerza
+2988|Farmy: +1 do żywności
+2990|Łucznicy: +2 do pancerza
+2992|Klerycy: +30 many
+2994|Miecznicy: +2 do celności
+2996|Miecznicy: +2 do obrażeń
+2998|Miecznicy: +1 do obrażeń i +1 do celności
+2999|Łucznicy: +1 do obrażeń i +1 do celności
+3002|Łucznicy: +2 do celności
+3004|Przystanie: +2 do zapasu żywności
+3006|Budynki: +10% do szybkości badań
+3008|Miecznicy: -1 do obrażeń i +3 do pancerza
+3011|Łucznicy: +10 PŻ
+3013|Miecznicy: +3 do obrażeń i -1 do pancerza
+3015|Górnicy: +10 PŻ; Topornicy: +1 do obrażeń; Kuźnie: +50% do szybkości badań
+3017|Jeźdźcy yale'ów: +1 do obrażeń; Topornicy: +1 do pancerza
+3019|Jeźdźcy yale'ów: +2 do obrażeń
+3020|zagroda yale'ów
+3022|Topornicy: +1 do obrażeń i +1 do pancerza
+3023|Kuźnia i obróbka żelaza
+3025|Kuźnie: +5% do przetwarzania miedzi, srebra i złota
+3027|Topornicy: +2 do uniku
+3028|Świątynia i Loki
+3029|Topornicy: +3 do obrażeń i -1 do pancerza
+3030|Dwór wojenny i obróbka żelaza
+3031|Balisty: +12 do obrażeń
+3033|Gwardziści: +2 do obrażeń
+3034|Jeźdźcy yale'ów i zwiadowcy: +1 do obrażeń
+3036|Topornicy: -5 PŻ i +3 do obrażeń
+3038|Topornicy: +2 do obrażeń
+3040|Górnicy: +10 PŻ; Wieże: +5 do pancerza; Kuźnie: +50% do szybkości badań
+3044|Łucznicy: +2 do obrażeń
+3047|Mennictwo, inżynieria i chrześcijaństwo
+3049|Kregarowie: +2 do obrażeń
+3051|Kregarowie: +2 do celności
+3059|Włócznicy: +2 do obrażeń
+3054|Ritarowie: +1 do obrażeń i +1 do pancerza
+3056|Kregarowie: +3 do obrażeń i -1 do pancerza
+3057|Ritarowie: +10 PŻ
+3061|Ritarowie: +2 do pancerza
+3064|Ritarowie: +1 do celności i +1 do pancerza
+3066|Ritarowie: +2 do celności
+3069|Eralowie: +5 PŻ i +1 do obrażeń
+3071|Eralowie: +2 do obrażeń
+3073|Farmy: +1 do zapasu żywności
+3075|Eralowie: +1 do obrażeń i +1 do pancerza
+3077|Warsztaty cieśli: +5% do przetwarzania drewna
+3079|Eralowie: +1 do obrażeń i +1 do celności
+3084|Nabijacze: +1 do obrażeń i +5 PŻ
+3086|Nabijacze: +1 do obrażeń i +1 do pancerza
+3088|Machiny wojenne: +10 PŻ i +2 do pancerza
+3090|Łucznicy: -5 PŻ, +2 do obrażeń i +1 do celności
+3093|Szamani: +5 PŻ i +10 many
+3095|Nabijacze: -5 PŻ i +2 do obrażeń
+3097|Nabijacze: +1 do pancerza i +1 do uniku
+3166|Miecznicy: +2 do uniku
+3101|Tartaki i kuźnie Fugla: +50% do szybkości badań
+3103|Miecznicy: +50% do ciosu w plecy
+3107|Miecznicy: +1 do szybkości
+3110|Łucznicy: +2 do uniku
+3112|Miecznicy: +3 do obrażeń i -1 do uniku
+3113|Jeźdźcy: +10 PŻ
+3117|Włócznicy: +2 do uniku
+3121|Jeźdźcy: +1 do szybkości
+3123|Jednostki dystansowe: +2 do obrażeń
+3125|Targi: -5% do kosztu handlu
+3128|Miecznicy: +1 do obrażeń i +1 do pancerza
+3130|Miecznicy: +1 do obrażeń i +1 do celności
+3132|Długie okręty: +1 do szybkości
+3136|Twierdze: +100 PŻ; Wieże: +50 PŻ
+3138|Kapłani: +30 many
+3141|Statki: +1 do szybkości
+3143|Machiny oblężnicze: +12 do obrażeń
+3145|Kregarowie: +10 PŻ
+3147|Kregarowie: +1 do szybkości
+3150|Kregarowie: +1 do obrażeń i +5 PŻ
+3153|Kregarowie: +2 do pancerza
+3155|Kregarowie: +1 do obrażeń i +1 do pancerza
+3157|Kregarowie: +2 do uniku
+3159|Włócznicy: +10 PŻ
+3161|Włócznicy: +5 PŻ i +1 do obrażeń
+3163|Miecznicy: +10 PŻ
+3164|Łucznicy: +1 do szybkości
+3169|Miecznicy: +2 do pancerza
+3171|Tartaki: +5% do przetwarzania drewna
+3172|Kogi: +2 do pancerza
+3174|Klerycy: +10 PŻ
+3177|Rycerze: +10 PŻ
+3182|Rycerze: +2 do pancerza
+3184|Rycerze: +2 do obrażeń
+3190|Miecznicy: +5 PŻ i +1 do obrażeń
+3197|Żywe jednostki wojskowe: +2 do obrażeń
+3199|Kapłani: +20 many
+5353|Kuźnia i zagroda yale'ów
+5374|Dwór wojenny i kamieniarstwo
+5401|Szeroki topór i obróbka żelaza
+5408|Tarcza rycerska i obróbka żelaza
+5414|Ostry topór do rzucania i obróbka żelaza
+5535|Kuźnia i stajnie
+5538|Szeroki miecz
+5837|Mesa i kamieniarstwo
+5856|Tarcza z obręczą i obróbka żelaza
+5862|Strzała z zadziorami i obróbka żelaza
+6376|Warsztat cieśli/tartak, kuźnia i inżynieria
+6391|Warsztat cieśli/tartak i kamieniarstwo
+6394|Szeroki miecz i obróbka żelaza
+6395|Długa włócznia i obróbka żelaza
+6397|Tarcza z brązu i obróbka żelaza
+6399|Warsztat cieśli/tartak i inżynieria
+6401|Warsztat cieśli/tartak, granitowy pocisk do katapulty i obróbka żelaza
+7457|Kuźnia i proch strzelniczy
+7458|Tartak, kuźnia i inżynieria
+7461|Koszary i kamieniarstwo
+7462|Tartak i kamieniarstwo
+7463|Tartak, kuźnia, inżynieria i kamieniarstwo
+7464|Tartak, kuźnia, kamieniarstwo, inżynieria i proch strzelniczy
+7488|Tartak i inżynieria
+7492|Tartak, granitowy pocisk do katapulty i obróbka żelaza
+7494|Tartak, bełt do balisty z szerokim grotem i obróbka żelaza
+7496|Filozofia, matematyka i obróbka żelaza
+7499|Matematyka, kamieniarstwo i obróbka żelaza
+7504|Odyn, Thor lub Loki
+7505|Odyn, Thor, Loki lub Gathaarl
+3463|Naucz się: Mistrzostwo łuku
+3465|Naucz się: Mistrzostwo buławy
+3467|Naucz się: Mistrzostwo miecza
+3469|Naucz się: Mistrzostwo rzucania
+3471|Naucz się: Cios krytyczny
+3473|Naucz się: Zabójcza precyzja
+3475|Naucz się: Sokole oko
+3477|Naucz się: Zwiad
+3479|Naucz się: Ogłuszenie
+3481|Naucz się: Precyzyjny strzał
+3483|Naucz się: Przebicie
+3485|Naucz się: Aura przywództwa
+3487|Naucz się: Wytrzymałość
+3516|Awans: Kregar weteran
+3517|Awans: Truhtin
+3518|Łucznicy, twierdze i wieże strażnicze: +2 do obrażeń.
+3519|Łucznicy, twierdze i wieże strażnicze: +1 do zasięgu.
+3520|Kuźnie: +10% do przetwarzania miedzi, srebra i złota. Targi: -5% do kosztu handlu.
+3532|Rozwiń: Mur tarcz
+3533|Piechota: +2 do pancerza. Wyklucza się z: Svinfylking.
+3534|Rozwiń: Svinfylking
+3535|Piechota: +2 do obrażeń. Wyklucza się z: Mur tarcz.
+3536|Rozwiń: Chevauchée
+3537|Kawaleria: +50% do łupienia.
+3538|Kawaleria konna: +10 PŻ.
+3539|Jeźdźcy yale'ów: +10 PŻ.
+3540|Statki: +1 do szybkości.
+3541|Rozwiń: Palenie domów
+3542|Piechota: +20% do obrażeń przeciw budynkom.
+3545|Budynki: +1 do wzroku.
+3546|Kawaleria: +10% do szarży.
+3547|Rozwiń: Furor Teutonicus
+3548|Piechota: +2 do obrażeń.
+3549|Budynki: +10% do szybkości badań. Pozwala sprzedawać na targu zwoje i księgi.
+4838|Naucz się: Mistrzostwo broni palnej
+4840|Naucz się: Mistrzostwo topora
+4842|Naucz się: Mistrzostwo włóczni
+4844|Naucz się: Eteryczny wzrok
+4847|Naucz się: Leczenie
+4848|Naucz się: Precyzja
+4874|Farmy: +1 do zapasu żywności.
+4875|Zbadaj: Drewniany pług
+4876|Zbadaj: Drewniany pług z żelaznym okuciem
+4877|Zbadaj: Żelazny pług
+4878|Zbadaj: Kamieniarstwo
+4880|Targi: -5% do kosztu handlu.
+4881|Zbadaj: Matematyka
+4883|Zbadaj: Inżynieria
+4884|Budynki: +20% punktów życia, +5 do pancerza i -25% do zwrotu z rozbiórki.
+4885|Zbadaj: Architektura
+4886|Budynki: +25% do szybkości badań.
+4887|Zbadaj: Filozofia
+4889|Zbadaj: Proch strzelniczy
+5164|Zbadaj: Szeroki topór
+5165|Topornicy i jeźdźcy yale'ów: +2 do obrażeń. Pozwala sprzedawać na targu szerokie topory.
+5166|Zbadaj: Wielki topór
+5167|Topornicy i jeźdźcy yale'ów: +2 do obrażeń. Pozwala sprzedawać na targu wielkie topory.
+5168|Zbadaj: Tarcza rycerska
+5169|Topornicy, gwardziści i jeźdźcy yale'ów: +2 do pancerza. Pozwala sprzedawać na targu tarcze rycerskie.
+5170|Zbadaj: Tarcza Thrymgjol
+5171|Topornicy, gwardziści i jeźdźcy yale'ów: +2 do pancerza. Pozwala sprzedawać na targu tarcze Thrymgjol.
+5172|Zbadaj: Bełt do balisty z szerokim grotem
+5173|Balisty: +12 do obrażeń; Okręty z balistą i wieże z balistą: +5 do obrażeń.
+5174|Zbadaj: Przebijający bełt do balisty
+5175|Zbadaj: Długa włócznia
+5176|Gwardziści: +2 do obrażeń. Pozwala sprzedawać na targu długie włócznie.
+5177|Zbadaj: Pika
+5178|Gwardziści: +2 do obrażeń. Pozwala sprzedawać na targu piki.
+5179|Zbadaj: Ostry topór do rzucania
+5180|Zwiadowcy, jeźdźcy gryfów, bastiony i wieże strażnicze: +2 do obrażeń. Pozwala sprzedawać na targu ostre topory do rzucania.
+5181|Zbadaj: Brodaty topór do rzucania
+5182|Zwiadowcy, jeźdźcy gryfów, bastiony i wieże strażnicze: +1 do obrażeń. Pozwala sprzedawać na targu brodate topory do rzucania.
+5183|Zwiadowcy, jeźdźcy gryfów, bastiony i wieże strażnicze: +1 do obrażeń od ognia; Balisty i okręty z balistą: +4 do obrażeń od ognia. Nowe magiczne właściwości przedmiotów na targu. Pozwala sprzedawać na targu mikstury i eliksiry.
+5184|Zbadaj: Alchemia
+5185|Czcij Hroptatyra
+5186|Wybierz Hroptatyra jako główne bóstwo. Topornicy: +2 do obrażeń; udostępnia świadkom czar Daleki wzrok. Nowe magiczne właściwości przedmiotów na targu. Wyklucza się z wyborem Thora lub Lokiego.
+5187|Czcij Thora
+5188|Wybierz Thora jako główne bóstwo. Zwiadowcy: +2 do obrażeń; udostępnia świadkom czar Porażający dotyk. Nowe magiczne właściwości przedmiotów na targu. Wyklucza się z wyborem Hroptatyra lub Lokiego.
+5189|Czcij Lokiego
+5190|Wybierz Lokiego jako główne bóstwo. Topornicy: +50% do ciosu w plecy; udostępnia świadkom czar Spowolnienie. Nowe magiczne właściwości przedmiotów na targu. Wyklucza się z wyborem Hroptatyra lub Thora.
+5191|Czcij Tyra
+5192|Wybierz Tyra jako pomniejsze bóstwo. Topornicy: +2 do obrażeń; udostępnia świadkom czar Natchnienie. Nowe magiczne właściwości przedmiotów na targu. Wyklucza się z wyborem Hel.
+5193|Czcij Hel
+5194|Wybierz Hel jako pomniejsze bóstwo. +20 many; udostępnia świadkom czar Uwiąd. Nowe magiczne właściwości przedmiotów na targu. Wyklucza się z wyborem Tyra.
+5195|Wybierz Hroptatyra jako główne bóstwo swojego bohatera. Topornicy: +2 do obrażeń; udostępnia świadkom czar Daleki wzrok. Wyklucza się z wyborem Thora lub Lokiego.
+5196|Wybierz Thora jako główne bóstwo swojego bohatera. Zwiadowcy: +2 do obrażeń; udostępnia świadkom czar Porażający dotyk. Wyklucza się z wyborem Hroptatyra lub Lokiego.
+5197|Wybierz Lokiego jako główne bóstwo swojego bohatera. Topornicy: +50% do ciosu w plecy; udostępnia świadkom czar Spowolnienie. Wyklucza się z wyborem Hroptatyra lub Thora.
+5198|Wybierz Tyra jako pomniejsze bóstwo swojego bohatera. Topornicy: +2 do obrażeń; udostępnia świadkom czar Natchnienie. Wyklucza się z wyborem Hel.
+5199|Wybierz Hel jako pomniejsze bóstwo swojego bohatera. +20 many; udostępnia świadkom czar Uwiąd. Wyklucza się z wyborem Tyra.
+5200|Awans: Wprawny górnik
+5201|Awans: Mistrz górniczy
+5202|Awans: Kowal run
+5203|Awans: Mistrz run
+5204|Awans: Arkanista
+5205|Awans: Stalowy wojownik
+5206|Awans: Kamienny pan
+5207|Awans: Jeździec yale'a
+5208|Awans: Pan yale'ów
+5209|Awans: Niezłomny
+5210|Awans: Strażnik
+5211|Awans: Tropiciel
+5212|Awans: Odkrywca
+5213|Awans: Jeździec gryfa
+5214|Awans: Kronikarz
+5215|Awans: Mistrz wiedzy
+5216|Ulepsz do: Wieża strażnicza
+5217|Ulepsz do: Wieża z balistą
+5218|Ulepsz do: Wieża armatnia
+5480|Zbadaj: Spatha
+5481|Miecznicy: +2 do obrażeń. Pozwala sprzedawać na targu spathy.
+5482|Awans: Adal
+5483|Awans: Ritar
+5484|Awans: Heriro
+5577|Zbadaj: Szeroki miecz
+5578|Miecznicy: +2 do obrażeń. Pozwala sprzedawać na targu szerokie miecze.
+5579|Zbadaj: Tarcza z brązu
+5580|Piechota walcząca wręcz i kawaleria: +2 do pancerza. Pozwala sprzedawać na targu tarcze z brązu.
+5581|Włócznicy: +2 do obrażeń. Pozwala sprzedawać na targu długie włócznie.
+5582|Zbadaj: Strzała z zadziorami
+5583|Łucznicy, twierdze i wieże strażnicze: +2 do obrażeń. Pozwala sprzedawać na targu strzały z zadziorami.
+5584|Czcij Wodanaza
+5585|Wybierz Wodanaza jako główne bóstwo. Skutani: +2 do obrażeń; udostępnia gudjanom czar Daleki wzrok. Nowe magiczne właściwości przedmiotów na targu. Wyklucza się z wyborem Thunraza, Fraujaza lub Fraujon.
+5586|Czcij Thunraza
+5587|Wybierz Thunraza jako główne bóstwo. Eralowie: +2 do obrażeń; udostępnia gudjanom czar Porażający dotyk. Nowe magiczne właściwości przedmiotów na targu. Wyklucza się z wyborem Wodanaza, Fraujaza lub Fraujon.
+5588|Czcij Tiwaza
+5589|Wybierz Tiwaza jako pomniejsze bóstwo. Eralowie: +2 do obrażeń; udostępnia gudjanom czar Natchnienie. Nowe magiczne właściwości przedmiotów na targu. Wyklucza się z wyborem Haimadali lub Haljo.
+5590|Czcij Haimadalę
+5591|Wybierz Haimadalę jako pomniejsze bóstwo. Skutani: +1 do wzroku; udostępnia gudjanom czar Precyzja. Nowe magiczne właściwości przedmiotów na targu. Niedostępne dla Franków, Gotów, Swebów i Teutonów. Wyklucza się z wyborem Haljo lub Tiwaza.
+5592|Czcij Haljo
+5593|Wybierz Haljo jako pomniejsze bóstwo. +20 many; udostępnia gudjanom czar Uwiąd. Nowe magiczne właściwości przedmiotów na targu. Wyklucza się z wyborem Haimadali lub Tiwaza.
+5594|Wybierz Wodanaza jako główne bóstwo swojego bohatera. Skutani: +2 do obrażeń; udostępnia gudjanom czar Daleki wzrok. Wyklucza się z wyborem Thunraza lub Fraujaza.
+5595|Wybierz Thunraza jako główne bóstwo swojego bohatera. Eralowie: +2 do obrażeń; udostępnia gudjanom czar Porażający dotyk. Wyklucza się z wyborem Wodanaza lub Fraujaza.
+5596|Wybierz Tiwaza jako pomniejsze bóstwo swojego bohatera. Eralowie: +2 do obrażeń; udostępnia gudjanom czar Natchnienie. Wyklucza się z wyborem Haimadali lub Haljo.
+5597|Wybierz Haimadalę jako pomniejsze bóstwo swojego bohatera. Skutani: +1 do wzroku; udostępnia gudjanom czar Precyzja. Wyklucza się z wyborem Haljo lub Tiwaza.
+5598|Wybierz Haljo jako pomniejsze bóstwo swojego bohatera. +20 many; udostępnia gudjanom czar Uwiąd. Wyklucza się z wyborem Haimadali lub Tiwaza.
+5599|Awans: Kuni
+5600|Awans: Druhtana
+5703|Naucz się: Omen
+5705|Awans: Szermierz
+5706|Awans: Mistrz fechtunku
+5707|Awans: Kat
+5708|Awans: Strażnik cienia
+5746|Miecznicy: +2 do obrażeń. Pozwala sprzedawać na targu szerokie miecze.
+5747|Zbadaj: Długi miecz
+5748|Miecznicy: +2 do obrażeń. Pozwala sprzedawać na targu długie miecze.
+5749|Zbadaj: Tarcza z obręczą
+5750|Miecznicy i nabijacze: +2 do pancerza. Pozwala sprzedawać na targu tarcze z obręczą.
+5751|Zbadaj: Tarcza wytłaczana
+5752|Miecznicy i nabijacze: +2 do pancerza. Pozwala sprzedawać na targu tarcze wytłaczane.
+5753|Zbadaj: Granitowy pocisk do katapulty
+5754|Machiny wojenne: +12 do obrażeń; Okręty wojenne: +5 do obrażeń.
+5755|Zbadaj: Metalowy pocisk do katapulty
+5756|Nabijacze: +2 do obrażeń. Pozwala sprzedawać na targu długie włócznie.
+5757|Nabijacze: +2 do obrażeń. Pozwala sprzedawać na targu piki.
+5758|Łucznicy, twierdze i wieże strażnicze: +2 do obrażeń. Pozwala sprzedawać na targu strzały z zadziorami.
+5759|Zbadaj: Strzała z iglicą
+5760|Łucznicy, twierdze i wieże strażnicze: +2 do obrażeń. Pozwala sprzedawać na targu strzały z iglicą.
+5761|Łucznicy, twierdze i wieże strażnicze: +1 do obrażeń od ognia; Machiny wojenne i okręty wojenne: +4 do obrażeń od ognia. Nowe magiczne właściwości przedmiotów na targu. Pozwala sprzedawać na targu mikstury i eliksiry.
+5762|Czcij Gathaarl
+5763|Wybierz Gathaarl jako główne bóstwo. Nowe magiczne właściwości przedmiotów na targu. Miecznicy: +2 do obrażeń; udostępnia szamanom czar Przerażenie.
+5764|Wybierz Hel jako pomniejsze bóstwo. +20 many; udostępnia szamanom czar Uwiąd. Nowe magiczne właściwości przedmiotów na targu.
+5765|Wybierz Gathaarl jako główne bóstwo swojego bohatera. Miecznicy: +2 do obrażeń; udostępnia szamanom czar Przerażenie.
+5766|Wybierz Hel jako pomniejsze bóstwo swojego bohatera. +20 many; udostępnia szamanom czar Uwiąd.
+5767|Ulepsz do: Wieża z katapultą
+5768|Awans: Barbarzyńca
+5769|Awans: Watażka
+5770|Awans: Łowca głów
+5771|Awans: Cienisty łowca
+5867|Awans: Jeździec
+5868|Awans: Pan koni
+5945|Awans: Rzezimieszek
+5946|Awans: Czempion
+5965|Awans: Legionista weteran
+5966|Awans: Centurion
+6030|Czcij Odyna
+6031|Wybierz Odyna jako główne bóstwo. Łucznicy: +2 do obrażeń; udostępnia gudjanom czar Daleki wzrok. Nowe magiczne właściwości przedmiotów na targu. Wyklucza się z chrześcijaństwem oraz wyborem Thora, Lokiego, Freya lub Frei.
+6032|Wybierz Thora jako główne bóstwo. Piechota z mieczami: +2 do obrażeń; udostępnia gudjanom czar Porażający dotyk. Nowe magiczne właściwości przedmiotów na targu. Wyklucza się z chrześcijaństwem oraz wyborem Odyna, Lokiego, Freya lub Frei.
+6033|Wybierz Lokiego jako główne bóstwo. Piechota z mieczami: +50% do ciosu w plecy; udostępnia gudjanom czar Spowolnienie. Nowe magiczne właściwości przedmiotów na targu. Wyklucza się z chrześcijaństwem oraz wyborem Odyna, Thora, Freya lub Frei.
+6034|Wybierz Odyna jako główne bóstwo swojego bohatera. Łucznicy: +2 do obrażeń; udostępnia gudjanom czar Daleki wzrok. Wyklucza się z chrześcijaństwem oraz wyborem Thora, Lokiego lub Freya.
+6035|Wybierz Thora jako główne bóstwo swojego bohatera. Piechota z mieczami: +2 do obrażeń; udostępnia gudjanom czar Porażający dotyk. Wyklucza się z chrześcijaństwem oraz wyborem Odyna, Lokiego lub Freya.
+6036|Wybierz Lokiego jako główne bóstwo swojego bohatera. Piechota z mieczami: +50% do ciosu w plecy; udostępnia gudjanom czar Spowolnienie. Wyklucza się z chrześcijaństwem oraz wyborem Odyna, Thora lub Freya.
+6037|Wybierz Tyra jako pomniejsze bóstwo swojego bohatera. Piechota z mieczami: +2 do obrażeń; udostępnia gudjanom czar Natchnienie. Wyklucza się z wyborem Heimdalla lub Hel.
+6038|Czcij Heimdalla
+6039|Wybierz Heimdalla jako pomniejsze bóstwo swojego bohatera. Łucznicy: +1 do wzroku; udostępnia gudjanom czar Precyzja. Wyklucza się z wyborem Hel lub Tyra.
+6040|Wybierz Hel jako pomniejsze bóstwo swojego bohatera. +20 many; udostępnia gudjanom czar Uwiąd. Wyklucza się z wyborem Heimdalla lub Tyra.
+6041|Awans: Miecznik weteran
+6042|Awans: Hersir
+6262|Zbadaj: Żelazna tarcza
+6263|Piechota walcząca wręcz i kawaleria: +2 do pancerza. Pozwala sprzedawać na targu żelazne tarcze.
+6264|Katapulty: +12 do obrażeń; Długie okręty: +5 do obrażeń.
+6265|Włócznicy: +2 do obrażeń. Pozwala sprzedawać na targu piki.
+6266|Łucznicy, twierdze i wieże strażnicze: +1 do obrażeń od ognia; Katapulty i długie okręty: +4 do obrażeń od ognia. Nowe magiczne właściwości przedmiotów na targu. Pozwala sprzedawać na targu mikstury i eliksiry.
+6268|Wybierz chrześcijaństwo jako religię. +10 PŻ i +20 many; udostępnia klerykom czary Leczenie i Błogosławieństwo. Nowe magiczne właściwości przedmiotów na targu. Wyklucza bóstwa pogańskie.
+6269|Czcij Wodana
+6270|Wybierz Wodana jako główne bóstwo. Łucznicy: +2 do obrażeń; udostępnia gudjanom czar Daleki wzrok. Nowe magiczne właściwości przedmiotów na targu. Wyklucza się z chrześcijaństwem oraz wyborem Thunora.
+6271|Czcij Wodena
+6272|Wybierz Wodena jako główne bóstwo. Łucznicy: +2 do obrażeń; udostępnia gudjanom czar Daleki wzrok. Nowe magiczne właściwości przedmiotów na targu. Wyklucza się z chrześcijaństwem oraz wyborem Thunora.
+6273|Czcij Thunora
+6274|Wybierz Thunora jako główne bóstwo. Piechota z mieczami: +2 do obrażeń; udostępnia gudjanom czar Porażający dotyk. Nowe magiczne właściwości przedmiotów na targu. Wyklucza się z chrześcijaństwem oraz wyborem Wodana.
+6275|Wybierz Tyra jako pomniejsze bóstwo. Piechota z mieczami: +2 do obrażeń; udostępnia gudjanom czar Natchnienie. Nowe magiczne właściwości przedmiotów na targu. Wyklucza się z wyborem Heimdalla lub Hel.
+6276|Czcij Ziu
+6277|Wybierz Ziu jako pomniejsze bóstwo. Piechota z mieczami: +2 do obrażeń; udostępnia gudjanom czar Natchnienie. Nowe magiczne właściwości przedmiotów na targu. Wyklucza się z wyborem Helli.
+6278|Czcij Tiwa
+6279|Wybierz Tiwa jako pomniejsze bóstwo. Piechota z mieczami: +2 do obrażeń; udostępnia gudjanom czar Natchnienie. Nowe magiczne właściwości przedmiotów na targu. Wyklucza się z wyborem Heimdalla lub Hel.
+6280|Czcij Heimdalla
+6281|Wybierz Heimdalla jako pomniejsze bóstwo. Łucznicy: +1 do wzroku; udostępnia gudjanom czar Precyzja. Nowe magiczne właściwości przedmiotów na targu. Niedostępne dla Franków, Gotów, Swebów i Teutonów. Wyklucza się z wyborem Hel lub Tyra.
+6282|Wybierz Hel jako pomniejsze bóstwo. +20 many; udostępnia gudjanom czar Uwiąd. Nowe magiczne właściwości przedmiotów na targu. Wyklucza się z wyborem Heimdalla lub Tyra.
+6283|Czcij Hellę
+6284|Wybierz Hellę jako pomniejsze bóstwo. +20 many; udostępnia gudjanom czar Uwiąd. Nowe magiczne właściwości przedmiotów na targu. Wyklucza się z wyborem Ziu.
+6285|Czcij Halję
+6286|Wybierz Halję jako pomniejsze bóstwo. +20 many; udostępnia gudjanom czar Uwiąd. Nowe magiczne właściwości przedmiotów na targu. Wyklucza się z wyborem Tyra.
+6287|Wybierz chrześcijaństwo jako religię swojego bohatera. +10 PŻ i +20 many; udostępnia klerykom czary Leczenie i Błogosławieństwo. Wyklucza bóstwa pogańskie.
+6288|Wybierz Wodana jako główne bóstwo swojego bohatera. Łucznicy: +2 do obrażeń; udostępnia gudjanom czar Daleki wzrok. Wyklucza się z chrześcijaństwem oraz wyborem Thunora.
+6289|Wybierz Thunora jako główne bóstwo swojego bohatera. Piechota z mieczami: +2 do obrażeń; udostępnia gudjanom czar Porażający dotyk. Wyklucza się z chrześcijaństwem oraz wyborem Wodana.
+6290|Wybierz Ziu jako pomniejsze bóstwo swojego bohatera. Piechota z mieczami: +2 do obrażeń; udostępnia gudjanom czar Natchnienie. Wyklucza się z wyborem Helli.
+6291|Wybierz Heimdalla jako pomniejsze bóstwo swojego bohatera. Łucznicy: +1 do wzroku; udostępnia gudjanom czar Precyzja. Wyklucza się z wyborem Haljo lub Tiwaza.
+6292|Wybierz Hellę jako pomniejsze bóstwo swojego bohatera. +20 many; udostępnia gudjanom czar Uwiąd. Wyklucza się z wyborem Ziu.
+6293|Wybierz Halję jako pomniejsze bóstwo swojego bohatera. +20 many; udostępnia gudjanom czar Uwiąd. Wyklucza się z wyborem Tyra.
+6294|Awans: Watażka
+6295|Awans: Rycerz
+6296|Awans: Pan rycerski

@@ -1,0 +1,163 @@
+5688|Żeglarstwo było ważną częścią życia ludów germańskich, które pływały po całym Bałtyku i dalej. Okręt był symbolem pozycji, przedstawianym na wielu rysunkach, a jego kształt stał się wzorem dla „kamiennych okrętów”, grobów rozsianych po Skandynawii.
+5689|Dwór wodza jest zarówno siedzibą przywódcy germańskiego plemienia, jak i ośrodkiem jego życia politycznego.
+5691|Germańska chata wojowników to miejsce zgromadzeń zbrojnych plemienia.
+5692|Germańscy cieśle ciężko pracują, by zaspokoić wszystkie potrzeby osad związane z obróbką drewna.
+5693|W świętych miejscach Germanów kapłani odprawiają różne obrzędy, w tym składają ofiary z przedmiotów, zwierząt, a czasem nawet ludzi. Niektóre z tych miejsc służyły też do obserwacji ciał niebieskich i ich ruchów.
+5694|Handel przyniósł germańskim społecznościom wiele korzyści. Dzięki wymianie z celtyckimi sąsiadami z południa poznały nowe materiały, takie jak brąz.
+5695|Dawnymi krótkimi mieczami głównie pchano. Większa szerokość tych mieczy pozwoliła germańskim miecznikom zadawać druzgocące cięcia.
+5697|Dłuższe drzewce włóczni dają walczącym nimi żołnierzom większy zasięg.
+5698|Dawniejsze tarcze robiono z prostszych materiałów. Poznanie obróbki brązu pozwala germańskim rzemieślnikom wytwarzać dla wojowników tarcze, które lepiej ich chronią.
+5701|To ulepszenie zwykłej strzały o trójkątnym grocie. Strzałę z zadziorami znacznie trudniej wyciągnąć z rany.
+5725|Rekruci to zwykli żołnierze armii gnomów. Z powodu niskiego wzrostu wolą pchać mieczem niż nim ciąć: mierzą w czułe punkty, by zadać większe rany, niż pozwalałaby im na to siła przy rąbaniu.
+5728|Gnomi weterani opanowali szermierkę w niezwykłym stopniu, dzięki czemu są groźnymi przeciwnikami w pojedynku.
+5730|Zabójczo celny gnomi mistrz fechtunku to niezwykle trudny przeciwnik. Niejeden krasnoludzki wojownik lekceważył zdolności małego gnoma, by nie trafić go ani razu – aż w końcu śmiertelne pchnięcie przypieczętowało jego los.
+5731|Zielarze, kapłani gnomów, żyją w głębokiej więzi z naturą. Czczą dusze roślin, a zarazem warzą z nich silne mikstury i lekarstwa.
+5732|Tymi karawanami gnomy prowadzą handel, wożąc towary aż po Góry Serca.
+5733|Ratusz jest centrum życia osady gnomów.
+5734|Farmy gnomów żywią ich osady. W przeciwieństwie do krasnoludów gnomy wolą uprawiać warzywa niż grzyby, a do tego hodują zwierzęta.
+5735|Koszary gnomów to miejsce szkolenia i formowania oddziałów.
+5737|Zbiry derro są uzależnione od wywaru z trujących grzybów, który doprowadza je do obłędu. Piją go, by wpaść w szał bojowy, dzięki któremu walczą dalej mimo potwornych ran, tnąc i rechocząc z szaleńczą uciechą.
+5739|Wywar z trujących grzybów, który wprawia zwykłych mieczników derro w szał, ma wysoką cenę. Im więcej się go pije, tym bardziej cierpi umysł. Najbardziej obiecujących i zajadłych mieczników magistrowie poddają surowej kuracji. Po niej szaleństwo rzeczywiście zdaje się znikać. Znika jednak także większa część osobowości i zostaje niewiele więcej niż pusta skorupa, posłuszna rozkazom magistrów.
+5741|Katów, którzy dowiodą biegłości w walce i zaczną przejawiać chorobliwy spryt, magistrowie zabierają na dalsze szkolenie i indoktrynację. W bólach napełnia się ich pradawną magią, która wyniszcza i zarazem wzmacnia ciało – jeśli tylko przeżyją rytuał. Stają się wtedy ukrytą ręką kapłaństwa derro: strażnikami cienia. Nieliczni, którzy z nimi walczyli i uszli z życiem, często na wpół oszaleli opowiadają niestworzone historie o tańczących cieniach.
+5811|Słabo wyposażona i źle wyszkolona milicja goblinów to ostatnia linia obrony przed najazdami.
+5813|Syndykaty goblinów zawsze wypatrują okazji do zarobku. Ich przywódcy to głównie magnaci, niezwykle bogaci i obrotni kupcy, których skrupuły pozostawiają nieco do życzenia. Handlują z każdym i wszystkim, często balansując na granicy prawa.
+5814|Goblińscy miecznicy należą do najdzikszych ze swego gatunku. Z bronią w ręku radośnie rąbią ciała wrogów.
+5816|Goblińscy barbarzyńcy to dzicy wojownicy, którzy często łupią krasnoludy, gnomy i wrogie plemiona. Łączą biegłość we władaniu mieczem z żądzą walki, przez co są groźnymi przeciwnikami.
+5818|Goblińscy watażkowie prowadzą swoje plemiona do boju z dziką żądzą krwi. Ci straszni wojownicy starają się naśladować goblińskie bóstwo, Gathaarl, i jego umiłowanie walki.
+5820|Włócznia to wśród goblinów częsta broń. Łatwo ją zrobić, a jej długość pomaga trzymać większych wrogów na dystans.
+5822|Szybcy i zabójczy łucznicy goblinów doskonalą przede wszystkim sztukę zasadzki.
+5824|Goblińscy łowcy głów to zabójczo celni skrytobójcy, którzy napawają się cierpieniem ofiar.
+5826|Cieniści łowcy to najznakomitsi i najgroźniejsi z goblińskich łuczników. Szybko i po cichu dobijają cel z precyzją snajpera.
+5827|Gdy gobliny odkryły proch, szybko skleciły z niego prowizoryczną strzelbę, równie zabójczą dla strzelca, co dla celu. Z czasem jednak te toporne bronie stały się stabilniejsze – i groźniejsze dla tych, w których mierzą.
+5829|Ozdobieni czaszkami i kośćmi goblińscy szamani zgłębiają tajemnice życia i śmierci. Każdy musi wybrać własną drogę: albo okiełznać dziką siłę życia, albo parać się mroczną magią.
+5830|Jednym z powracających elementów goblińskiej architektury są kości. Nie inaczej jest z machinami oblężniczymi: machina wojenna goblinów ma z przodu czaszkę żmija, a po bokach jego żebra. Widać w niej typowe goblińskie rzemiosło: genialne plany i świetny zapał połączone z brakiem cierpliwości, by dopracować konstrukcję i wydobyć z niej pełnię możliwości. Machina poradzi sobie nawet z wojownikami wprawnymi w walce wręcz, bo ukryte w środku gobliny bez wahania przebiją ich włóczniami. Ma to jednak swoją cenę: upchnięcie katapulty i kilku goblinów na tak małej przestrzeni osłabia konstrukcję. Koboldy, które czczą pradawne bestie jako swoich przodków, uważają użycie kości żmija za profanację.
+5831|Szybowce, owoc goblińskiej pomysłowości, służą do zwiadu i ustalania pozycji wroga.
+5832|Smukłe statki handlowe goblinów spotkać można w niemal każdym porcie Głębokiego Morza. Pochodzenie ich ładunków nie zawsze jest uczciwe, bo goblińscy kupcy słyną z handlu towarem zrabowanym lub przemycanym. Szybkość czyni te statki doskonałymi do przełamywania blokad.
+5834|Goblińscy szkutnicy są bardzo dumni ze swojej pracy i starają się budować okręty wojenne równie szybkie, co zabójcze.
+5835|Ratusz jest centrum życia osady goblinów.
+5836|Gdy plemię goblinów dostatecznie się rozrośnie, wznosi w głównej osadzie twierdzę, by odpierać najazdy zazdrosnych pomniejszych plemion.
+1613|Farmy goblinów żywią ich osady. Ludność goblinów szybko rośnie, więc starają się one stawiać nowe farmy jak najprędzej, choć kosztem solidności. W przeciwieństwie do krasnoludów wolą uprawiać korzenie niż grzyby, a do tego hodują zwierzęta.
+5839|W mesach goblińscy wojownicy zbierają się, by szlifować umiejętności i planować napady na pobliskie osady.
+5840|Choć z zewnątrz goblińskie tartaki wyglądają topornie, ich piły są równie nowoczesne jak u innych ludów.
+5841|Gobliny budują kuźnie z czaszek olbrzymich ptaków żyjących w Nidavellir.
+5842|Goblińscy kamieniarze korzystają z obfitości kamienia w jaskiniach, w których zwykle mieszka ich lud, i używają go do różnych celów.
+5843|Świątynie goblinów wznosi się w miejscach, które zielonoskórzy uważają za szczególnie mistyczne, najchętniej na cmentarzyskach żmijów. Wokół ustawia się olbrzymie kamienie runiczne, by szamani mogli śpiewać tam swoje rytuały.
+5844|Gobliny wciąż obawiają się niespodziewanych ataków wrogich plemion lub karnych wypraw krasnoludów. Wieże obserwacyjne ostrzegają je, gdy zbliża się nieprzyjaciel.
+5845|Potężniejsze plemiona goblinów chronią osady, stawiając na ich obrzeżach wieże strażnicze. Stacjonujący w nich łucznicy witają wrogów śmiercionośnymi strzałami.
+5847|Zamiłowanie goblińskich inżynierów do niszczycielskich urządzeń przydaje się w obronie osad. Owocem tej pasji jest wieża z katapultą.
+5848|Gobliny słyną ze smykałki do handlu, a ich gildie kupieckie docierają bardzo daleko.
+5849|W tym budynku gobliny przeprowadzają szalone eksperymenty, próbując zrozumieć tajemnice życia i materii.
+5850|Goblińscy kamieniarze wznoszą solidne mury, które chronią osady przed atakami wroga.
+5851|Stworzone do szybkich i śmiertelnych ataków szerokie miecze goblinów pozostawiają w złupionych osadach gorzkie wspomnienia.
+5852|Niewiele widoków budzi w krasnoludzkich osadach na pograniczu większą trwogę niż szarżująca armia goblinów, w całości uzbrojona w te zabójcze długie miecze.
+5854|Metalowa obręcz znacznie poprawia zdolność drewnianej tarczy do odpierania ciosów mieczy i podobnej broni.
+5857|Dzięki umbu, metalowemu okuciu na środku, tarcza lepiej odbija ciosy.
+5858|Dłuższe drzewce włóczni dają walczącym nimi żołnierzom większy zasięg.
+5859|Piki są znacznie dłuższe od wcześniejszych włóczni i potrafią być zabójcze w rękach zdyscyplinowanych oddziałów.
+5860|To ulepszenie zwykłej strzały o trójkątnym grocie. Strzałę z zadziorami znacznie trudniej wyciągnąć z rany.
+5863|Strzały z iglicą skupiają nacisk w jednym punkcie, dzięki czemu znacznie lepiej przebijają pancerz.
+5864|Wraz z rozwojem sztuki oblężniczej kamienie z piaskowca zastępuje się granitowymi, co zwiększa obrażenia zadawane przez machiny wojenne.
+5865|Postępy w obróbce metalu pozwalają używać jako pocisków metalowych kul, co ogromnie zwiększa niszczycielską siłę machin wojennych.
+5866|Gdy powstało pismo, obserwacje podstawowych substancji tworzących świat można było zapisywać i łatwiej przekazywać dalej. Tak narodziła się alchemia, łącząca ezoteryczne, naukowe i filozoficzne rozważania o żywiołach, z których składa się świat materialny.
+5903|Budzący grozę na polu bitwy jeźdźcy goccy są w szarży niemal nie do powstrzymania.
+5905|Okryci wojenną chwałą goccy panowie koni prowadzą dzikie szarże na armie wrogów.
+5916|To dzieło opisuje rozmaite miejsca i ludy znanego świata.
+5918|To dzieło opisuje wydarzenia, które rozegrały się aż w Niderlandach.
+5960|Skryte i zawzięte opryszki to wojownicy koboldów. Krążą po tunelach Nidavellir i nie cierpią walki na otwartym terenie. Swoje miecze nazywają „kłami” na cześć potęgi ugryzienia żmija.
+5962|Koboldzkie rzezimieszki to zahartowani w boju szermierze walczący szablami, weterani dawnych konfliktów plemiennych, a nawet wielkich wojen.
+5964|Czempioni to elita wojowników koboldów. Dziki sposób walki mieczem pozwala im szybko pozbywać się wrogów.
+5995|Rzymska piechota słynie z dyscypliny i zdolności dostosowania się. Walczące w zwartym szyku legiony są siłą, z którą trzeba się liczyć.
+5997|Legiony rzymskie walczą na wielu frontach. Ocaleli legioniści hartują się w boju i uczą, jak najlepiej uniknąć śmierci z rąk wroga.
+5999|Centurion dowodzi centurią – oddziałem, który teoretycznie liczy stu legionistów, choć w praktyce ich liczba jest różna.
+6001|Rzymscy oszczepnicy skutecznie nękali wroga. Często ustawiano ich tak, by na początku bitwy zasypali go deszczem oszczepów.
+6003|Forum to główne miejsce zgromadzeń politycznych w społecznościach łacińskich.
+6004|W łacińskich koszarach szkolą się groźni legioniści.
+6005|Łacińskie kuźnie dostarczają legionistom oszczepów, mieczy i innego wyposażenia potrzebnego w boju.
+6006|Rzymskie stajnie dostarczają koni kawalerii, a także do innych celów, na przykład do pracy na roli.
+6011|To dzieło jest traktatem o wojnach galijskich.
+6013|Złożone z dwunastu ksiąg „Rozmyślania” Marka Aureliusza to czołowe dzieło rzymskiego stoicyzmu. Autor podkreśla wagę wypełniania obowiązku i surowego życia, co przypomina ideał rzymskiego żołnierza.
+6015|Ten podręcznik wojskowy opisuje między innymi oddziały germańskie, takie jak Brisigavi iuniores, Brisigavi seniores i Lentienses.
+6017|„Jak należy pisać historię” Lukiana z Samosat to znakomity traktat o rzemiośle historyka. Dzieło szczególnie krytykuje historyków, którzy towarzyszyli Lucjuszowi Werusowi w wyprawie partyjskiej.
+6020|„Principia Historiae” Marka Korneliusza Frontona o wyprawie Lucjusza Werusa przeciw Partom.
+6196|Nordyccy miecznicy to potężni wojownicy, których boją się wszystkie północne wybrzeża.
+6198|Hersirowie to nordyccy wodzowie, którzy ruszali do boju w lśniącym rynsztunku.
+6200|Długie okręty są postrachem Bałtyku, Morza Północnego i dalszych wód. Szybkie, eleganckie i zabójcze, często służą do błyskawicznych wypadów i łupieży.
+6201|Wznoszone przez potężnych wodzów dwory są ośrodkami nordyckich osad.
+6202|W tym budynku nordyccy wojownicy szkolą się do walki.
+6203|Tartak daje osadzie nowocześniejsze metody obróbki drewna. To tutaj stolarze starają się też ulepszać strzały i techniki budowlane.
+6204|W tych budynkach nordyccy kowale wykuwają miecze i inny oręż, który wojownicy zabierają do boju.
+6205|W nordyckich świątyniach oddaje się cześć bogom i odprawia tradycyjne obrzędy.
+6206|Nordyccy kupcy działają na całym Morzu Północnym i Bałtyku, przywożąc na targi najrozmaitsze towary.
+6207|Wartownicy w tych drewnianych wieżach wypatrują, czy nie zbliża się wróg.
+6208|Nordowie to lud żeglarzy w pełnym znaczeniu tego słowa. Ich zdolni szkutnicy są dumni z eleganckich okrętów, które pływają ku niezliczonym brzegom.
+6209|Palisady są tańsze i łatwiejsze do postawienia niż kamienne mury. Często bronią tymczasowego obozu albo osady, w której brakuje kamieniarzy.
+6215|Heimskringla, czyli kronika królów Norwegii, opowiada o legendarnych początkach norweskiej monarchii, a potem o losach długiego szeregu jej władców.
+6217|To dzieło opowiada historię osadnictwa Nordów w Winlandii, w Nowym Świecie.
+6221|Ynglingatal opisuje rodowód dynastii Ynglingów, legendarnych królów Szwecji.
+6254|Dumni i dzielni słowiańscy miecznicy z oddaniem szlifują swoje umiejętności, by przygotować się na nadchodzące bitwy.
+6363|Nieustraszeni miecznicy zachodniogermańscy sieją spustoszenie długimi mieczami i mało kto dorównuje im w walce.
+6364|Ci miecznicy należą do najlepszych w kraju i często służą w drużynach wodzów i królów.
+6365|Z włóczniami w ręku ci wojownicy niewzruszenie bronią ojczyzny.
+6366|Teutońscy łucznicy są groźni. Doskonale urządzają zasadzki w lasach swojej ojczyzny.
+6367|Dzięki wynalezieniu prochu teutońscy rzemieślnicy stworzyli potężną broń wojenną, niosącą ogień i zniszczenie.
+6369|Teutoni celują w walce konnej. Widok ich dobrze opancerzonej i wyszkolonej ciężkiej kawalerii na polu bitwy budzi strach w sercach wrogów.
+6371|Ciężkozbrojni teutońscy panowie, mający za sobą lata ćwiczeń w walce i jeździe konnej, przemierzają pole bitwy, kładąc wrogów pokotem.
+6373|Teutońscy klerycy dbają o duchowe potrzeby wiernych. Przechowują wiedzę religijną i świecką, w tym modlitwy i sposoby leczenia.
+6375|Te machiny wojenne świetnie nadają się do kruszenia wrogich fortyfikacji.
+6378|Koga, podstawowy statek Hanzy na Morzu Północnym, to solidna jednostka, która pomieści duży ładunek. Nadaje się zarówno do handlu, jak i do przewozu wojsk oraz walki na morzu.
+6379|Rathaus, czyli ratusz, to polityczne centrum teutońskich osad.
+6381|Te wysokie i solidne budowle stawia się w strategicznych miejscach, by łatwiej kontrolować i chronić okolicę.
+6382|Teutoni zawsze byli zawzięci, ale z biegiem wieków ich armie stawały się coraz bardziej zdyscyplinowane. W tych budynkach żołnierze szkolą się do nadchodzących bitew.
+6383|Kamieniarze obrabiają kamień zwieziony z kamieniołomów.
+6384|Zawzięci Teutoni słyną z ciężkiej kawalerii. Każdy ważny ośrodek wojskowy ma stajnie, które dostarczają jej rasowych koni.
+6386|Dawniej Teutoni czcili w swoich świątyniach wielu bogów, z których najważniejszy był Woden. Z czasem chrześcijańscy misjonarze rozszerzyli swoją wiarę na wszystkie ziemie teutońskie i wyparli dawne pogaństwo.
+6387|Średniowieczne jarmarki odbywały się w całej Europie i przynosiły miastom spore dochody.
+6388|Wraz z rozwojem społeczeństwa Świętego Cesarstwa Rzymskiego powstały jego pierwsze uniwersytety. Z początku kształciły w teologii i prawie, a z czasem objęły wiele innych dziedzin, takich jak nauki przyrodnicze.
+6389|Te drewniane wieże stawia się na pograniczu, by wypatrywać napastników.
+6390|Solidne kamienne wieże są niezbędne w każdym ważnym strategicznie umocnieniu, bo pozwalają łucznikom strzelać z góry.
+6392|Odkrycie nowych metod inżynierii pozwoliło zbudować wieżę z katapultą. Wzmacnia ona obronę osad, miotając ciężkie pociski, które miażdżą pobliskie grupy wrogów.
+6393|Teutońscy kamieniarze wznoszą solidne mury, które chronią miasta i twierdze przed atakami wroga.
+6396|Piki są znacznie dłuższe od wcześniejszych włóczni i potrafią być zabójcze w rękach zdyscyplinowanych oddziałów.
+6398|Rozwój obróbki żelaza umożliwia wyrób mocniejszych tarcz.
+6400|Wraz z rozwojem sztuki oblężniczej kamienie z piaskowca zastępuje się granitowymi, co zwiększa obrażenia zadawane przez katapulty.
+6402|Postępy w obróbce metalu pozwalają używać jako pocisków metalowych kul, co ogromnie zwiększa niszczycielską siłę katapult.
+6403|Gdy powstało pismo, obserwacje podstawowych substancji tworzących świat można było zapisywać i łatwiej przekazywać dalej. Tak narodziła się alchemia, łącząca ezoteryczne, naukowe i filozoficzne rozważania o żywiołach, z których składa się świat materialny.
+6405|W dziele „Austria i jej przyszłość” („Österreich und dessen Zukunft”) Victor Andrian-Werburg dowodzi, że cesarstwo jest niczym, a prowincje wszystkim, czym poruszył opinię wykształconych urzędników.
+6452|Ta księga opisuje podbój Brytanii przez Anglów i Sasów. Autor twierdzi, że doszło do niego przez niegodziwość brytońskich władców, i wzywa ich do pokuty przed Bogiem.
+6576|Gwiazdy Smoka to zbiór artefaktów, które podobno czerpią moc z gwiazdozbioru Smoka.
+7295|Ten miecz nosi imię gwiazdy i podobno czerpie z niej moc.
+7312|Mjollnir to potężny żelazny młot wykuty przez krasnoludzkich braci Brokka i Eitriego. Podobno podarowano go Thorowi, bogowi piorunów.
+7316|Gungnir to śmiercionośna włócznia, dzieło krasnoluda Ivaldiego i jego synów. Podobno podarowano ją Hroptatyrowi, najwyższemu z Asów.
+7324|Ten hełm nosi imię gwiazdy z egipskiego gwiazdozbioru Hipopotama i podobno czerpie z niej moc.
+7326|Ta korona jest relikwią królestwa Longobardów.
+7328|Te buty noszą imię gwiazdy i podobno czerpią z niej moc.
+7331|Ten amulet nosi imię gwiazdy i podobno czerpie z niej moc.
+7343|Legendarny elfi kowal Volund wykuł ten cudowny magiczny pierścień i podarował go żonie. Później pierścień skradł wrogi król, który oddał go swojej córce.
+7351|Księga Thursagana, spisana przez samego legendarnego arkanistę, zawiera ogrom wiedzy o runach. Zakon Mistrzów Wiedzy odnalazł ją w Knaldze w roku 550 i z trudem odczytał jej szyfr.
+7355|Ten okazały dwór stoi przy drodze i mieszka w nim razem siedem pokoleń ojców.
+7358|Skidbladnir to okręt zbudowany przez synów Ivaldiego dla Modsognira. Wspaniały żagiel dawał mu wielką szybkość. Niektórzy mówią, że potrafi podróżować między światami...
+7398|Wagoniki pozwalają wywozić z kopalń większe ilości zasobów.
+7399|Karawany służą do handlu wielu różnym kulturom.
+7405|Złoto ma ogromne znaczenie dla większości społeczeństw: trwale przechowuje wartość i jest środkiem wymiany, za który można dostać mnóstwo towarów i usług.
+7406|Srebro ma ogromne znaczenie dla większości społeczeństw: trwale przechowuje wartość i jest środkiem wymiany, za który można dostać mnóstwo towarów i usług. Choć nie tak cenne jak złoto, wciąż jest bardzo pożądane.
+7407|Spośród zamieszkanych światów mithril występuje tylko w Nidavellir, a i tam jest niezwykle rzadki. Lżejszy i odporniejszy od żelaza, jest bardzo pożądany do wyrobu broni i pancerzy, ale przez ogromną cenę mało kogo na niego stać.
+7408|Węgiel to cenny opał.
+7415|Zanim krasnoludy z Nidavellir poznały rolnictwo, żyły z polowań i zbieractwa. Jednym z głównych celów łowów były yale, które dawały mięso na posiłek i skórę na odzież.
+7417|Wejścia do jaskiń łączą różne poziomy.
+7419|Portale łączą różne światy, ale widzą je tylko ci, którzy dostroili się do tego, co magiczne.
+7467|Drogi pozwalają karawanom handlowym – i armiom – sprawniej się przemieszczać.
+7468|Tory kolejowe pozwalają używać niektórych pojazdów, takich jak wagoniki.\n\nUwaga: tory przyspieszają wszystkie jednostki lądowe, nie tylko szynowe.
+7472|Żaby to płazy, które żywią się owadami.
+7473|Adelobasileus był jednym z najwcześniejszych zwierząt podobnych do ssaków i być może wspólnym przodkiem wszystkich ssaków. Żył na drzewach i żywił się owadami.
+7474|Galerix był pradawnym małym ssakiem, który żywił się owadami.
+7475|Megacricetodon był prehistorycznym gryzoniem żyjącym w Europie. Był wszystkożerny, ale jadł głównie owady.
+7476|Gryfy żyją w Nidavellir, ojczystym świecie krasnoludów, i polują na mniejsze zwierzęta, takie jak yale. Wiele gryfów żyje dziko, ale krasnoludy od niepamiętnych czasów oswajają te bestie i ruszają na nich do boju. Największym lęgowiskiem dzikich gryfów jest Góra Gryfów.
+7478|Szlamy to bezkształtne żywe istoty, które można spotkać na mrocznych równinach i w jaskiniach Nidavellir. Niewiele wiadomo o ich budowie poza tym, że parzą kwasem.
+7479|Wrony to ptaki, które żywią się padliną.
+7482|Dłuższe drzewce włóczni dają walczącym nimi żołnierzom większy zasięg.
+7483|Piki są znacznie dłuższe od wcześniejszych włóczni i potrafią być zabójcze w rękach zdyscyplinowanych oddziałów.
+7495|Gdy powstało pismo, obserwacje podstawowych substancji tworzących świat można było zapisywać i łatwiej przekazywać dalej. Tak narodziła się alchemia, łącząca ezoteryczne, naukowe i filozoficzne rozważania o żywiołach, z których składa się świat materialny.
+7497|Nawet podstawowa znajomość matematyki przynosi cywilizacji duże korzyści, zwłaszcza w prowadzeniu rachunków handlowych.
+7498|Rozwój inżynierii pozwala tworzyć bardziej złożone mechanizmy.\n\nEfekt: udostępnia machiny oblężnicze, tory kolejowe i wagoniki.
+7507|Mur tarcz to prostokątny szyk piechoty, w którym żołnierze osłaniają się nawzajem uniesionymi tarczami.\n\nEfekt: piechota: +2 do pancerza.
+7509|Svinfylking to klinowy szyk piechoty, w którym żołnierze osłaniają się nawzajem uniesionymi tarczami. Dzięki kształtowi klina potrafi skutecznie rozbijać linie wroga.\n\nEfekt: piechota: +2 do obrażeń.

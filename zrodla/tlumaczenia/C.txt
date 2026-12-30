@@ -1,0 +1,1067 @@
+801|Kamieniarstwo
+802|Architektura
+803|Łuk refleksyjny
+804|Długi łuk
+805|Alchemia
+806|Proch strzelniczy
+807|Mennictwo
+808|Inżynieria
+809|Matematyka
+810|Maszyna parowa
+811|Broń biała I
+812|Broń biała II
+813|Obróbka żelaza
+814|Pojedynkowanie
+815|Tradycja wojskowa
+816|Łupienie
+817|Rasa wierzchowców
+818|Żeglarstwo
+819|Astronawigacja
+820|Kompas
+821|Lampa oliwna
+822|Filozofia
+823|Drewniany pług
+824|Drewniany pług z żelaznym okuciem
+825|Żelazny pług
+826|Pociski I
+827|Pociski II
+828|Tarcza z brązu
+829|Żelazna tarcza
+830|Pociski oblężnicze I
+831|Pociski oblężnicze II
+832|Długa włócznia
+833|Pika
+834|Strzemiona
+835|Pismo
+836|Prasa drukarska
+881|Asowie
+882|Neczeru
+883|Olimpijczycy
+884|Protogenoi
+885|Tytani
+886|Zdolności
+888|Celność i unik
+890|Cios w plecy
+892|Premia do szarży
+896|Oskrzydlanie
+900|Garnizonowanie
+902|Zbieranie zasobów
+905|Przemysł
+908|Wiedza
+910|Prawa
+912|Dobra luksusowe
+914|Najemnicy
+916|Łupienie i rabunek
+918|Handel
+920|Cechy
+922|Wojsko
+923|Łuki
+924|Broń drzewcowa
+925|Tarcze
+926|Handel i pieniądz
+927|Kultura
+928|Chemia
+929|Budownictwo
+930|Narzędzia rolnicze
+931|Mechanizacja
+932|Metalurgia
+933|Flota
+934|Nauki morskie
+935|Szkutnictwo
+1444|Prawdziwa historia
+1445|Jesień
+1446|Wiosna
+1447|Lato
+1448|Zima
+1449|Meblarstwo
+1450|Jubilerstwo
+1451|Kaznodziejstwo
+1452|Marynarstwo
+1453|Żołnierka
+1454|Dno jaskini
+1455|Ściana jaskini
+1456|Piasek pustyni
+1457|Ziemia
+1458|Droga gruntowa
+1459|Sucha ziemia
+1460|Sucha trawa
+1461|Zaschnięte błoto
+1462|Zaschnięte błoto (piekło)
+1463|Mur
+1464|Drzewo płomiennika
+1465|Drzewo płomiennika (śnieg)
+1466|Bród
+1467|Trawa
+1468|Szara płytka woda
+1469|Lód
+1470|Błoto
+1471|Błoto (piekło)
+1472|Palisada
+1473|Sosna
+1474|Sosna (śnieg)
+1475|Tory kolejowe
+1476|Droga
+1477|Skała
+1478|Skała (piekło)
+1479|Skała (śnieg)
+1480|Skaliste dno jaskini
+1481|Półsucha trawa
+1482|Płytka woda
+1483|Śnieg
+1484|Kosmos
+1485|Podziemny bród
+1486|Plac budowy
+1487|Ciało niebieskie
+1488|Konstrukt
+1489|Zwłoki
+1490|Nieumarły
+1491|Transportowiec eteryczny
+1492|Statek roboczy eteryczny
+1493|Oszczepnik
+1495|Szkielet wojownik
+1500|Robotnik
+1502|Wojownik
+1504|Gliniany golem
+1506|Piechur
+1507|Chłop
+1511|Brązowe włosy
+1512|Złodziej
+1514|Popychadło
+1516|Łysy
+1517|Nastroszone włosy
+1518|Szkarłatny czart
+1520|Wódz
+1523|Miecznik weteran
+1525|Nietoperz
+1527|Krwawy nietoperz
+1529|Upiorny nietoperz
+1531|Niedźwiedź
+1533|Dzik
+1535|Kozioł
+1537|Koń
+1541|Jednorożec
+1543|Wilk
+1548|Żmij ognisty
+1551|Niedźwiedź czarny
+1552|Niedźwiedź brunatny
+1553|Niedźwiedź polarny
+1554|Jeździec gryfa
+1564|Blond włosy
+1568|Kregar weteran
+1572|Obóz plemienny
+1575|Żelazna asteroida
+1574|Asteroida
+1576|Jałowy świat karłowaty
+1578|Żelazny jałowy świat karłowaty
+1579|Jałowy księżyc
+1581|Żelazny jałowy księżyc
+1582|Jałowy świat
+1584|Żelazny jałowy świat
+1585|Gazowy olbrzym
+1587|Gwiazda
+1589|Żółta gwiazda
+1590|Niebieska gwiazda
+1591|Biało-niebieska gwiazda
+1592|Brązowa gwiazda
+1593|Pomarańczowa gwiazda
+1594|Czerwona gwiazda
+1595|Biała gwiazda
+1596|Żółto-biała gwiazda
+1604|Duży plac budowy
+1605|Mały plac budowy
+1607|Miejsce pod osadę
+1621|Jaskinia yale'ów
+1623|Korona
+1624|Pisanka
+1625|Eliksir zręczności
+1626|Eliksir inteligencji
+1627|Eliksir siły
+1628|Eliksir żywotności
+1629|Czapka świąteczna
+1630|Hełm
+1631|Hełm rycerski
+1632|Mięso
+1633|Mikstura many
+1634|Skała z metalem
+1635|Złoże węgla
+1648|Złoże kamienia
+1651|Kopalnia miedzi
+1654|Kopalnia żelaza
+1657|Kamieniołom
+1660|Kwasowy
+1661|Czarny
+1662|Niebieski
+1663|Jaskrawobiały
+1664|Jaskrawożółty
+1665|Brązowy
+1666|Burgundowy
+1667|Cyjanowy
+1668|Ogień
+1669|Szary
+1670|Zielony
+1671|Limonkowy
+1672|Pomarańczowy
+1673|Różowy
+1674|Purpurowy
+1675|Radioaktywny
+1676|Czerwony
+1677|Morski
+1678|Fioletowy
+1679|Biały
+1680|Żółty
+1681|Klasyczna potyczka
+1682|Wyprawa do podziemi
+1683|Krew
+1684|Urok
+1685|Śmierć
+1686|Wróżbiarstwo
+1687|Sen
+1688|Iluzja
+1689|Życie
+1690|Księżyc
+1691|Trucizna
+1692|Słońce
+1693|Czas
+1694|Przemiana
+1695|Eter
+1696|Powietrze
+1697|Błyskawice
+1698|Metal
+1699|Woda
+1700|Drzewo
+2841|Epoka brązu
+2842|Epoka żelaza
+2843|Epoka wikingów
+2844|Epoka feudalna
+2845|Epoka zamków
+2846|Epoka prochu
+2847|Epoka przemysłowa
+2848|Modyfikatory wyprawy do podziemi
+2849|Cywilizacja anglosaska
+2850|Cywilizacja arabska
+2851|Cywilizacja celtycka
+2852|Cywilizacja krasnoludów
+2853|Cywilizacja egipska
+2854|Cywilizacja elfów
+2855|Cywilizacja angielska
+2856|Cywilizacja ettinów
+2857|Cywilizacja frankijska
+2858|Cywilizacja germańska
+2859|Cywilizacja gnolli
+2860|Cywilizacja gnomów
+2861|Cywilizacja goblinów
+2862|Cywilizacja gocka
+2863|Cywilizacja grecka
+2864|Cywilizacja koboldów
+2865|Cywilizacja łacińska
+2866|Cywilizacja nordycka
+2867|Cywilizacja słowiańska
+2868|Cywilizacja swebska
+2869|Cywilizacja teutońska
+2870|Cywilizacja trolli
+2871|Wolni robotnicy
+2872|Poddaństwo
+2874|Ambitny
+2875|Niezdarny
+2876|Zręczny
+2877|Tępy
+2878|Hojny
+2879|Geniusz
+2880|Żarłoczny
+2881|Chciwy
+2882|Inteligentny
+2883|Kulawy
+2884|Potężny
+2885|Szybki
+2886|Powolny
+2887|Silny
+2888|Słaby
+2889|Monarchia
+2890|Republika
+2891|Plemię
+2892|Chrześcijaństwo
+2906|Palenie domów
+2923|Pismo runiczne
+2926|Hodowla koni wierzchowych
+2927|Koń lipicański
+2929|Yale rasy Skynborg
+2931|Zimny
+2932|Mroźny
+2933|Lodowy
+2934|Kurupiry
+2935|Ognisty
+2936|Płonący
+2937|ognia
+2938|płomienia
+2939|Porażający
+2940|Burzowy
+2941|porażenia
+2942|błyskawic
+2943|rażenia prądem
+2944|burzy
+2945|Celny
+2946|Kruchy
+2947|Pogromca olbrzymów
+2948|Zardzewiały
+2949|Chyży
+2950|Wilczy
+2951|celności
+2952|dnia
+2953|elfów
+2954|naturalnego pancerza
+2955|nocy
+2956|ochrony
+2957|chyżości
+2958|wilka
+2959|Kora na skórze
+2960|Błogosławieństwo
+2961|Zabójcza precyzja
+2963|Unik
+2964|Daleki wzrok
+2965|Leczenie
+2966|Natchnienie
+2967|Precyzja
+2968|Regeneracja
+2969|Porażający dotyk
+2970|Przerażenie
+2971|Uwiąd
+2972|Święty zakon
+2973|Kompania najemników
+2974|Małe plemię
+2975|Państwo
+2976|Kompania handlowa
+2977|Dynastia Amelungów
+2979|Dynastia Skjoldungów
+2981|Dynastia Ynglingów
+2983|Dynastia Habsburgów
+2985|Dynastia Hohenstaufów
+2987|Frakcja rolnicza
+2989|Plemię Charudów
+2991|Plemię Gumeninga
+2993|Plemię Lindisfarów
+2995|Anglia
+2997|Bernicja
+3000|Anglia Wschodnia
+3003|Jutlandia
+3007|Anglia Środkowa
+3009|Nortumbria
+3012|Teutonia
+3014|Klan Brising
+3016|Klan Eikinskjaldi
+3018|Klan Złotego Kopyta
+3021|Klan Norlund
+3024|Klan Oinling
+3026|Klan Cienistego Uroku
+3032|Klan Białej Stali
+3041|Najemnicy z Surghan
+3042|Ziewające Yale
+3043|Anglia
+3046|Szkocja
+3048|Plemię Ampsywariów
+3050|Plemię Chamawów
+3052|Plemię Sugambrów
+3053|Austrazja
+3055|Batawia
+3058|Chattia
+3060|Wschodnia Francja
+3062|Francja
+3063|Neustria
+3068|Plemię Asów
+3070|Plemię Eralingów
+3072|Plemię Karlingów
+3074|Plemię Skeldungów
+3076|Plemię Thrahilingów
+3080|Plemię Acthna
+3081|Plemię Derro
+3082|Plemię Sagan
+3083|Plemię Aelak
+3085|Plemię Issudru
+3087|Plemię Mabom
+3089|Plemię Sigre
+3091|Plemię Aurvanglingów
+3092|Plemię Straszliwej Czaszki
+3094|Plemię Khag
+3096|Plemię Lggi
+3098|Plemię Dumnego Ostrza
+3099|Plemię Dzikiego Kła
+3106|Plemię Gepidów
+3108|Plemię Silingów
+3109|Plemię Turcylingów
+3111|Bastarnia
+3120|Wizygocja
+3122|Frakcja łowiecka
+3124|Frakcja kupiecka
+3126|Plemię Sitonów
+3127|Dania
+3131|Morze Północne
+3133|Norwegia
+3134|Szwecja
+3135|Frakcja obronna
+3137|Frakcja religijna
+3139|Frakcja jeździecka
+3140|Frakcja żeglarska
+3142|Frakcja oblężnicza
+3144|Plemię Alamanów
+3146|Plemię Burów
+3148|Galicja
+3156|Swebia
+3158|Plemię Chauków
+3165|Badenia
+3167|Bawaria
+3168|Brabancja
+3170|Brandenburgia
+3173|Karyntia
+3176|Frankonia
+3178|Fryzja
+3179|Hesja
+3180|Holandia
+3181|Święte Cesarstwo Rzymskie
+3183|Lombardia
+3185|Meklemburgia
+3186|Niderlandy
+3188|Prusy
+3189|Saksonia
+3191|Szwabia
+3192|Szwajcaria
+3193|Turyngia
+3194|Westfalia
+3195|Wirtembergia
+3196|Natchniona armia
+3198|Żarliwość religijna
+3200|Wieczny dzień
+3201|Cykl jowiszowy
+3202|Cykl księżycowy
+3203|Cykl marsjański
+3204|Cykl merkuriański
+3205|Cykl neptuński
+3206|Cykl saturniański
+3207|Cykl ziemski
+3208|Cykl uraniański
+3209|Cykl wenusjański
+3214|Smoczy Ogon
+3216|Smocza Szczęka
+3218|Smocza Głowa
+3220|Smocze Oko
+3222|Smoczy Język
+3224|Welon Ślubny
+3226|Eteryczny statek transportowy
+3227|Kawaleria
+3228|Bohaterska kawaleria
+3229|Kawaleria pustynna
+3230|Bohaterska kawaleria pustynna
+3231|Kawaleria włóczników
+3232|Bohaterska kawaleria włóczników
+3233|Szybowiec
+3234|Maszyna latająca
+3235|Latający jeździec
+3237|Piechota z bronią palną
+3238|Milicja
+3239|Piechota
+3240|Piechota weteranów
+3241|Bohaterska piechota
+3242|Włócznik
+3243|Włócznik weteran
+3244|Bohaterski włócznik
+3245|Piechota morska
+3246|Mag
+3247|Mag weteran
+3248|Arcymag
+3249|Geomanta
+3250|Wagonik górniczy
+3251|Karawana
+3252|Kapłan
+3253|Kapłan weteran
+3254|Arcykapłan
+3255|Strzelec
+3256|Strzelec weteran
+3257|Bohaterski strzelec
+3258|Machina oblężnicza
+3259|Wprawny górnik
+3260|Mistrz górniczy
+3261|Czeladnik kowalski
+3262|Mistrz kowalski
+3263|Arcymistrz kowalski
+3264|Kupiec
+3265|Bohaterski kupiec
+3266|Okręt oblężniczy
+3267|Statek transportowy
+3268|Statek roboczy
+3269|Ratusz
+3270|Forteca
+3271|Farma
+3272|Koszary
+3273|Warsztat kamieniarza
+3274|Wieża armatnia
+3275|Sztandar
+3276|Chata łowców yale'ów
+3277|Przystań
+3278|Ciężka wieża
+3279|Targ
+3280|Kopalnia złota
+3281|Kopalnia srebra
+3282|Kopalnia mithrilu
+3283|Kopalnia węgla
+3284|Kopalnia diamentów
+3285|Kopalnia szmaragdów
+3286|Stajnie
+3287|Twierdza
+3288|Uniwersytet
+3289|Popołudnie
+3290|Świt
+3291|Zmierzch
+3292|Wczesna noc
+3293|We wnętrzu
+3294|Późna noc
+3295|Południe
+3296|Północ
+3297|Ranek
+3298|Podziemia
+3562|Imperium asyryjskie
+3563|Wojna austriacko-pruska
+3564|Teodoryk Wielki
+3565|Księstwo Nitrzańskie
+3567|Święto Pracy
+3597|Upadek Mercji
+3622|Druga wojna punicka
+3658|Księstwo Estonii
+3660|Zjednoczenie Skandynawii
+3662|Wicekrólestwo Norwegii
+3672|Uczta Fridfrode
+3674|Dzień Gustawa Adolfa
+3677|Podróż Svegdira
+3679|Szwedzki Dzień Weterana
+3682|Dominium Inflant
+3684|Dominium Pomorza
+3686|Dominium Skanii
+3688|Saga o Ynglingach
+3695|Wielka armia pogan
+3699|Dom Siedmiu Ojców
+3723|Kamienie Haimadali
+3732|Mistrz metalu
+3749|Zabij Geirroda
+3755|Odkrycie Gotlandii
+3756|Wielka świątynia
+3759|Saga o Gotach
+3760|Zasiedlenie Skandynawii
+3761|Słoneczne tarcze
+3763|Świątynia Thunraza
+3764|Wyrąb Thrahili
+3772|Rządy Barbarossy
+3774|Liga Lombardzka
+3776|Lew Saksonii
+3853|Złoto Andvariego
+3855|Warownia Shorbear
+3858|Wspaniała włócznia
+3860|Bracia mistrzowie kowalscy
+3863|Zabij Kvasira
+3864|Pierścień bogactw
+3866|Młot gromu
+3868|Skalisty dom
+3870|Ambicja Ariowista
+3921|Dom Wilczego Rodu
+3925|Węgiel
+3926|Meble
+3927|Biżuteria
+3928|Przywództwo
+3929|Skóra
+3930|Siła robocza
+3931|Olej
+3932|Prestiż
+3933|Badania
+3934|Srebro
+3935|Dom na polach piasku
+3937|Półbóg
+3939|Potomstwo Haimadali
+3941|Legenda
+3943|Ideał
+3945|Odwaga Rugnura
+3947|Bezpieczne przejście
+3949|Modry Dunaj
+3951|Podbój Galicji
+3953|Pierwsze krasnoludy
+3955|Pierwsza wojna markomańska
+3957|Pieśń o Alvisie
+3959|Najpotężniejsze dzieło
+3961|Berło Ognia
+3964|Skarby Svarinshaug
+3966|Sługa Thunraza
+4201|Cudownie!
+4204|Doskonale!
+4208|Przeklęci głupcy...
+4211|Nieźle!
+4245|Ciekawe doświadczenie
+4252|Inspirujące!
+4316|Napełnienie mocą
+4317|Precyzyjny strzał
+4318|Przebicie
+4319|Ogłuszenie
+4473|Uczniowie ciesielscy
+4474|Czeladnicy ciesielscy
+4475|Mistrzowie ciesielscy
+4476|Wprawni drwale
+4477|Mistrzowie drwalscy
+4478|Wprawni górnicy
+4479|Mistrzowie górniczy
+4480|Kapłani
+4481|Wprawni kamieniarze
+4482|Mistrzowie kamieniarscy
+4483|Marynarze
+4484|Uczeni
+4485|Uczniowie kowalscy
+4486|Czeladnicy kowalscy
+4487|Mistrzowie kowalscy
+4488|Żołnierze
+4489|Robotnicy
+4505|Wieczne lato
+4506|Wieczna zima
+4793|Górnicy
+4794|Duchowni
+4795|Wojownicy
+4796|Szamani
+4798|Kalendarz anglosaski
+4799|Kalendarz nordycki
+4800|Kalendarz poatlantydzki
+4803|Nad Vanaquisl
+4805|Bitwa w Lesie Teutoburskim
+4811|Wędrówka na zachód
+4816|Mistrzostwo topora
+4817|Mistrzostwo łuku
+4818|Sokole oko
+4819|Mistrzostwo broni palnej
+4820|Mistrzostwo buławy
+4821|Omen
+4822|Zwiad
+4823|Mistrzostwo włóczni
+4824|Mistrzostwo miecza
+4825|Mistrzostwo rzucania
+4826|Wytrzymałość
+4892|Miód poezji
+4894|Posłaniec Freya
+4896|Ojczyzna Bojów
+4899|Wkroczenie do Galicji
+4901|Założenie państwa Franków
+4903|Ucieczka Volunda
+4905|Walka Sigiberta
+4907|Wyspa boga koboldów
+4909|Powrót dziedzica
+4911|Halfdan Czarny
+5018|Lek na chorą ziemię
+5020|O pismach magicznych
+5021|Na zatamowanie krwi
+5022|Lek na pole
+5024|Zalety gagatu
+5026|Zaklęcie dziewięciu ziół
+5028|Zaklęcie na podróż
+5030|Na elfią chorobę
+5032|Przeciw rodowi elfów
+5034|Przeciw elfowi i urokom
+5035|Na elfią czkawkę
+5037|Na opuchnięte oczy
+5038|Na świerzb
+5040|Na krwotok z nosa
+5041|Na utratę bydła
+5043|Na kradzież bydła
+5045|Na odciski
+5047|Na guzek
+5049|Na guzki
+5051|Na czarne wrzody
+5053|Przeciw opętaniu
+5055|Przeciw karłowi III
+5057|Przeciw karłowi
+5059|Przeciw karłowi II
+5061|Na nagłą kolkę
+5063|Przeciw napaściom złego
+5066|Przeciw zarazie
+5068|Na zarazę
+5070|Na ból głowy
+5071|Na różę
+5073|Na zwichnięcie u konia
+5075|Na ukąszenie pająka
+5076|Na opóźniony poród
+5078|Przeciw febrze
+5080|Na febrę
+5081|Przeciw czarownicy
+5082|Na ból w członkach
+5084|Przeciw inkubowi
+5085|Na długą podróż
+5087|Na obłęd
+5088|Przeciw ukąszeniu węża
+5091|Na opuchliznę
+5092|Na nagły pomór świń
+5093|Przeciw kradzieży
+5095|Przeciw kradzieżom
+5097|Na ból zęba
+5099|Na dziwną opuchliznę
+5105|Na chorobę wodnych elfów
+5107|Na ból trzewi
+5109|Przeciw naroślom
+5111|Na narośle
+5113|Przeciw urokowi wiedźmy
+5115|Na robaka
+5118|Na elfi postrzał
+5120|Przeciw rojowi pszczół
+5122|Na najuporczywsze gorączki
+5271|Ociekająca Sala
+5274|Lśniący
+5277|Schronienie Dnia
+5280|Głębia
+5283|Palący
+5286|Tkacz Snów
+5289|Grobowiec Durahna Eikinskjaldiego
+5291|Zawarta umowa
+5293|Zamknięcie bram
+5295|W poszukiwaniu runotwórcy
+5297|Zbieranie materiałów
+5299|Wzgórza klanu Shorbear
+5301|Żmij
+5303|Jaskinie Płomienia
+5305|Ostatni bastion przy kuźni
+5307|Skarb Fafnira
+5309|Grzybowe pola
+5312|Miód mądrości
+5314|Smukły okręt
+5316|Naszyjnik Brisingów
+5318|Zabicie Grafvitnira
+5320|Runy Dvalina
+5324|Kowal run
+5326|Mistrz run
+5328|Arkanista
+5332|Stalowy wojownik
+5334|Kamienny pan
+5338|Gwardzista
+5340|Niezłomny
+5342|Strażnik
+5345|Tropiciel
+5347|Odkrywca
+5349|Gromowładny
+5351|Jeździec yale'a
+5354|Pan yale'ów
+5356|Świadek
+5360|Kronikarz
+5362|Mistrz wiedzy
+5365|Transportowiec
+5367|Okręt z balistą
+5371|Bastion
+5375|Farma grzybów
+5391|Wieża z balistą
+5395|Akademia
+5405|Tarcza rycerska
+5407|Tarcza Thrymgjol
+5411|Ostry topór do rzucania
+5413|Brodaty topór do rzucania
+5420|Księga Thursagana
+5421|Przygody Horusa i Seta
+5422|Księga Jaskiń
+5423|Księga Niebiańskiej Krowy
+5424|Księga Umarłych
+5425|Księga Bram
+5426|Księga Ziemi
+5427|Księga Fajum
+5428|Księga Amduat
+5429|Księga Nut
+5430|Księga Dwóch Dróg
+5431|Wielki hymn do Nilu
+5432|Hymn do Amona
+5433|Hymn do Atona
+5434|Naos z Ismailii
+5435|Proroctwo Neferti
+5436|Opowieść o bogu morza
+5437|Opowieść o duchu
+5438|Opowieść o dwóch braciach
+5439|Nauki Aniego
+5440|Nauki dla Merikare
+5441|Teksty Piramid
+5442|Teksty Sarkofagów
+5453|Dwaj królowie Annwn
+5652|Dobre czasy
+5655|Chata Thrahili
+5657|Gospodarstwo Karli
+5659|Dwór Erali
+5662|Drużyna Erali
+5665|Świątynia Haimadali
+5668|Wyprawa do Kamieni Haimadali
+5671|Podporządkuj Karlingów
+5672|Unieszkodliw Hersingów
+5673|Wybij Dziki Lud na Hlesey
+5700|Strzała z zadziorami
+5723|Złoto Pypa
+5727|Szermierz
+5729|Mistrz fechtunku
+5736|Zbir
+5738|Kat
+5740|Strażnik cienia
+5742|O głupi obcy
+5744|Tęsknota Adalgi
+5796|Dzieci Gathaarl
+5799|Mistycyzm Agniss
+5802|Bogactwo Dremaca
+5805|Taktyka Iouna
+5808|Uczoność Orzy
+5812|Magnat
+5815|Barbarzyńca
+5817|Watażka
+5819|Nabijacz
+5821|Łucznik
+5823|Łowca głów
+5825|Cienisty łowca
+5828|Szaman
+5833|Okręt wojenny
+5838|Mesa
+5846|Wieża z katapultą
+5853|Tarcza z obręczą
+5855|Tarcza wytłaczana
+5861|Strzała z iglicą
+5902|Jeździec
+5904|Pan koni
+5915|Geografia
+5959|Opryszek
+5961|Rzezimieszek
+5963|Czempion
+5994|Legionista
+5996|Legionista weteran
+5998|Centurion
+6000|Oszczepnik
+6002|Forum
+6007|Anabaza
+6010|O wojnie galijskiej
+6012|Rozmyślania
+6016|Jak należy pisać historię
+6188|Dziedzictwo Trora
+6190|Wróbel wodza
+6192|Budowniczy dróg
+6194|Ród Ottara
+6199|Długi okręt
+6210|Ballada o Alvisie
+6212|Ballada o Fafnirze
+6218|Ballada o Reginie
+6349|Bitwa pod Magetobrigą
+6352|Złupienie Iuvavum
+6355|Zburzenie Opitergium
+6361|Nie dopuść do supremacji Chilperyka
+6362|Odeprzyj najazd Awarów
+6368|Rycerz
+6370|Pan rycerski
+6372|Kleryk
+6377|Koga
+6385|Kościół
+6404|Austria i jej przyszłość
+6406|Pieśń o Hildebrandzie
+6453|Cztery gałęzie Mabinogi
+6556|Serce Fafnira
+6557|Dłutujący
+6558|Rąbiący
+6559|Okrutny
+6560|Zanikający
+6561|Gaszący
+6562|Olbrzyma
+6563|Przebijający
+6564|Niezdobyty
+6565|Pracowity
+6566|Dżinna
+6567|Przeszywający
+6568|Tłumiący
+6569|Odnawiający
+6570|Piłujący
+6571|Solidny
+6572|Zajadły
+6573|Podatny
+6574|Raniący
+6575|Gwiazdy Smoka
+6577|Gwiazdy Słonecznych Koni
+6578|bobra
+6579|zdrady
+6580|ciesielstwa
+6581|zimna
+6582|kolosa
+6583|pilności
+6584|eterycznego wzroku
+6585|gaszenia
+6586|kruchości
+6587|dżinna
+6588|przebicia
+6589|obfitości
+6590|mocy
+6591|regeneracji
+6592|odnowienia
+6593|węża
+6594|rzezi
+6595|powolności
+6596|kowalstwa
+6597|ślimaka
+6598|snigilla
+6599|szybkości
+6600|siły
+6601|cierni
+6602|podstępu
+6603|zwycięstwa
+6604|widzenia
+6605|podatności
+6606|dzięcioła
+6607|Aedi
+6608|Ergi
+6609|Os
+6610|Othola
+6611|Sigel
+6612|Thurs
+6613|Przedmiot
+6614|Krótki miecz
+6615|Długi miecz
+6616|Miecz kolny
+6617|Topór bojowy
+6618|Szeroki topór
+6619|Wielki topór
+6620|Maczuga
+6621|Młot
+6622|Młot kowala run
+6623|Kilof
+6624|Krótka włócznia
+6626|Topór do rzucania
+6627|Hakownica
+6628|Drewniana tarcza
+6629|Tarcza migdałowa
+6630|Tarcza swebska
+6631|Okrągła tarcza
+6632|Okrągła tarcza Brisingów
+6633|Drewniana tarcza z Joruvellir
+6634|Róg
+6635|Buty
+6636|Wełniane buty
+6637|Futrzane buty z wełny
+6638|Amulet
+6639|Strzały
+6640|Strzały z zadziorami
+6641|Strzały z iglicą
+6642|Zwój
+6643|Księga
+6644|Ser
+6645|Marchew
+6646|Serce żmija
+6750|Szmaragdy
+6751|Diamenty
+6752|Wapień
+7253|Rozpadlina
+7254|Podłoga
+7255|Dywan
+7256|Stos złota
+7257|Mur lochu
+7258|Skała wapienna
+7259|Pięknokonarne drzewo
+7260|Współczujący
+7261|Obowiązkowy
+7262|Surowy
+7263|Bystry
+7264|Krótkowzroczny
+7265|Stary
+7266|Pobożny
+7267|Lekkomyślny
+7268|Odporny
+7269|Mądry
+7294|Wilczy Pazur
+7297|Miecz Freya
+7313|Młot Thursagana
+7323|Głowa hipopotama
+7325|Żelazna Korona Lombardii
+7327|Kopyta Alsvida
+7330|Ucho Arvaka
+7342|Pierścień Volunda
+7346|Róg Hlewagastiza
+7365|Zamek Žebrák
+7366|Zamek Praski
+7371|Pałac Schwarzenbergów
+7374|Biała Wieża
+7380|Kościół Tyński
+7388|Lwi Dwór
+7390|Pałac Czerniński
+7392|Synagoga Staronowa
+7394|Klasztor Na Slovanech
+7395|Jednostka
+7396|Budynek
+7397|Istota rozumna
+7400|Zniszczone miejsce 2x2
+7401|Zniszczone miejsce 3x3
+7402|Zniszczone miejsce 4x4
+7403|Złoże
+7404|Kopalnia
+7409|Złoże diamentów
+7410|Złoże szmaragdów
+7411|Skała z diamentami
+7412|Skała ze szmaragdami
+7413|Legowisko
+7414|Chata łowiecka
+7416|Wejście do jaskini
+7418|Portal
+7420|Grzyb
+7421|Kępa grzybów
+7422|Kwiaty
+7423|Duży kwiat
+7424|Paproć
+7425|Gałązki
+7426|Kości
+7427|Szkielet żmija
+7428|Małe skały
+7429|Stalagmity
+7430|Krater wulkanu
+7431|Glif
+7432|Schody
+7433|Drzwi
+7434|Półka
+7435|Ozdoba zewnętrznej ściany
+7436|Ozdoba wewnętrznej ściany
+7437|Ozdoba podłogi
+7438|Berło Ognia
+7439|Złote monety
+7440|Worek złota
+7441|Skrzynia
+7442|Stół alchemiczny
+7443|Stół
+7444|Krzesło
+7445|Łóżko
+7446|Mikstura rozkładu
+7447|Mikstura powolności
+7448|Beczka
+7449|Beczka prochu
+7450|Pióro gryfa
+7451|Kolczatki
+7452|Pułapka
+7453|Wędrująca mgła
+7454|Miazmat
+7455|Ujawniacz
+7456|Eteryczny ujawniacz
+7459|Statek
+7460|Statek kosmiczny
+7465|Morski ork
+7466|Miecznik z długim mieczem
+7469|Zwierzę
+7470|Drobne zwierzę
+7471|Młody snigill
+7480|Broń biała 1
+7481|Broń biała 2
+7484|Pociski 1
+7485|Pociski 2
+7486|Pociski oblężnicze 1
+7487|Granitowy pocisk do katapulty
+7489|Bełt do balisty z szerokim grotem
+7490|Pociski oblężnicze 2
+7491|Metalowy pocisk do katapulty
+7493|Przebijający bełt do balisty
+7500|Dziecko
+7501|Młoda pszczoła
+7502|Młody gryf
+7503|Młody żmij
+7506|Mur tarcz
+10006|Plemię Chattów
+10007|Plemię Ubiów
+10008|Drewno wyrzucone na brzeg
+10009|Plemię Hermundurów
+10010|Plemię Kwadów
+10011|Plemię Warynów
+852|Górnicy Złotego Kopyta
+853|Zwiadowcy Złotego Kopyta
+854|Jeźdźcy yale'ów Złotego Kopyta
+855|Świadek Złotego Kopyta
+5471|Kompania Chciwego Kamienia
+5717|Plemię Cubital
+5792|Kartel Zielonoskórych
+5794|Skryte Miecze
+5957|Kompania Sellscale
+7235|Wzgórza Shorbear

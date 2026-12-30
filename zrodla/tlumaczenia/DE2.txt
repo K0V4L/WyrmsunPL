@@ -1,0 +1,125 @@
+1571|Trzeba zbudować na placu budowy
+1637|Węgiel to zasób potrzebny w zadaniach.
+1639|Miedź jest podstawową walutą.
+1641|Złoto jest przeliczane na miedź po kursie 400%.
+1643|Żelazo jest przeliczane na miedź po kursie 100%.
+1645|Mithril jest przeliczany na miedź po kursie 800%.
+1647|Srebro jest przeliczane na miedź po kursie 200%.
+1650|Z kamienia wznosi się budowle obronne.
+1653|Trzeba zbudować na złożu miedzi
+1656|Trzeba zbudować na złożu żelaza
+1659|Trzeba zbudować na złożu kamienia
+3045|Mennictwo, inżynieria i chrześcijaństwo; nie może istnieć inna frakcja anglosaska ani angielska
+3115|Miecznicy i włócznicy: premia za desant
+6374|Dowolne bóstwo lub religia
+7287|tylko
+3464|Mistrzostwo łuku to zdolność bierna, która zwiększa obrażenia zadawane łukami o 2.
+3466|Mistrzostwo buławy to zdolność bierna, która zwiększa obrażenia zadawane buławami o 2.
+3468|Mistrzostwo miecza to zdolność bierna, która zwiększa obrażenia zadawane mieczami o 2.
+3470|Mistrzostwo rzucania to zdolność bierna, która zwiększa obrażenia zadawane oszczepami i toporami do rzucania o 2.
+3472|Cios krytyczny to zdolność bierna, która daje 10% szans na zadanie w walce podwójnych obrażeń.
+3474|Zabójcza precyzja to zdolność bierna, która zwiększa szansę na cios krytyczny o 10%.
+3476|Sokole oko to zdolność bierna, która zwiększa celność o 2.
+3478|Zwiad to zdolność bierna, która zwiększa zasięg wzroku o 1.
+3480|Ogłuszenie to zdolność aktywna: atak, który na chwilę paraliżuje cel.
+3482|Precyzyjny strzał to zdolność aktywna, która zadaje cios krytyczny. Działa tylko z bronią dystansową.
+3484|Przebicie to zdolność aktywna, która na pewien czas wywołuje krwawienie celu. Działa tylko z bronią białą, którą można pchnąć.
+3486|Aura przywództwa zwiększa obrażenia pobliskich sojuszniczych jednostek o 10%.
+3488|Wytrzymałość to zdolność bierna, która daje +10 PŻ.
+3489|Ustaw punkt zbiórki
+3490|Pokaż możliwe frakcje neutralne
+3491|Pokazuje listę neutralnych frakcji, które mogą pojawić się na tym placu budowy.
+3492|Anuluj (~<Esc~>)
+3493|Rozbierz budynek (~<Del~>)
+3494|Wejdź na warstwę mapy
+3495|Wybierz ulepszenie
+3496|Otwórz ekwipunek
+3497|Rozwiąż jednostkę (~<Del~>)
+10012|Zadanie
+3498|Wytwarzaj biżuterię
+3499|Pozwala robotnikom przerabiać w tym budynku miedź na biżuterię.
+3500|Pokaż ludność
+10013|Wybierz zadanie
+3501|Załóż frakcję
+3512|Dalej (~<PgDwn~>)
+3513|Wstecz (~<PgUp~>)
+3502|Wybierz dynastię
+3503|Uchwal prawo
+3504|Handel
+3505|Handluj z obcymi targami
+3506|Handluj z obcymi przystaniami
+3507|Wyładuj
+3508|Napraw
+3509|Zbieraj zasoby
+3510|Wróć z zasobami
+3511|Wznieś budowlę
+3521|Ustanów plemię
+3522|-10% do kosztu piechoty.
+3523|Ustanów monarchię
+3524|-25% do kosztu kawalerii. Znosi plemię i republikę.
+3525|Ustanów republikę
+3526|Kuźnie: +10% do przetwarzania miedzi, srebra i złota. Znosi plemię i monarchię.
+3527|Uwolnij robotników
+3528|Znosi poddaństwo.
+3529|Wprowadź poddaństwo
+3530|Robotnicy: -100 do kosztu w miedzi i -1 do tempa zbierania. Znosi wolnych robotników.
+3531|Udostępnia kopalnie żelaza i mithrilu. Kuźnie: +10% do przetwarzania żelaza i mithrilu.
+3550|Porażający dotyk
+3551|Zadaje jednostce w zwarciu obrażenia od błyskawic i ogłusza ją na kilka sekund.
+3552|Natchnienie
+3553|Natchniona żywa jednostka zadaje o 50% większe obrażenia.
+3554|Napełnienie mocą
+3555|Zwiększa obrażenia jednostki od magii tajemnej o 4.
+3556|Precyzyjny strzał
+3557|Atak, który zawsze jest ciosem krytycznym. Działa tylko z bronią dystansową.
+3558|Ogłuszenie
+3559|Atak, który na chwilę paraliżuje cel.
+3560|Przebicie
+3561|Na pewien czas wywołuje krwawienie celu. Działa tylko z bronią białą, którą można pchnąć.
+4831|Atakuj teren
+4832|Kup przedmioty
+4833|Pokaż garnizon
+4834|Przekaż osadę frakcji
+4835|Anuluj ulepszenie (~<Esc~>)
+4836|Anuluj szkolenie jednostki (~<Esc~>)
+4837|Anuluj budowę (~<Esc~>)
+4839|Mistrzostwo broni palnej to zdolność bierna, która zwiększa obrażenia zadawane bronią palną o 2.
+4841|Mistrzostwo topora to zdolność bierna, która zwiększa obrażenia zadawane toporami o 2.
+4843|Mistrzostwo włóczni to zdolność bierna, która zwiększa obrażenia zadawane włóczniami o 2.
+4845|Eteryczny wzrok to zdolność bierna, dzięki której jednostka widzi eteryczne obiekty, takie jak portale między światami.
+4846|Leczenie to zdolność aktywna, która leczy żywą jednostkę.
+4849|Precyzja to zdolność aktywna, która podwaja celność żywej jednostki podczas walki.
+4850|Odkrywa obszar
+4851|Daleki wzrok
+4852|Żywa jednostka ucieka w przerażeniu
+4853|Przerażenie
+4854|Leczy żywą jednostkę
+4855|Leczenie
+4856|Spowalnia wskazaną jednostkę
+4857|Spowolnienie
+4858|Żywa jednostka zadaje o 50% mniejsze obrażenia
+4859|Uwiąd
+4860|Pobłogosławiona żywa jednostka zadaje o 50% większe obrażenia i ma o 50% lepszy unik
+4861|Błogosławieństwo
+4862|Podwaja celność żywej jednostki podczas walki
+4863|Precyzja
+4864|Zbuduj karawanę
+4865|Kup
+4866|Wytwarzaj meble
+4867|Pozwala robotnikom przerabiać w tym budynku drewno na meble
+4868|Wytwarzaj skórę
+4869|Pozwala robotnikom pozyskiwać w tym budynku skórę
+4870|Sprzedaj drewno
+4871|Sprzedaj kamień
+4872|Kup drewno
+4873|Kup kamień
+4879|Budynki: +20% punktów życia, +5 do pancerza i -25% do zwrotu z rozbiórki. Umożliwia budowę dróg i murów oraz ulepszanie wież wartowniczych do strażniczych i miodosytni do bastionów.
+4882|Udostępnia machiny oblężnicze, tory kolejowe i wagoniki.
+4888|Udostępnia piechotę z bronią palną.
+4890|Udostępnia piechotę z bronią palną i zmienia wieże z balistą w wieże armatnie.
+4891|Kup miksturę leczenia
+5163|Atakuj
+5702|Leczenie ziołami (za 1 PŻ)
+5704|Omen
+6267|Przejdź na chrześcijaństwo
+3020|Zagroda yale'ów
